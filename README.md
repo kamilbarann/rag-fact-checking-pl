@@ -1,6 +1,6 @@
 # Weryfikacja alarmistycznych twierdzeń
 
-Materiały do pracy magisterskiej Kamila Barana „Od werdyktów Demagoga do automatycznej weryfikacji: system weryfikacji alarmistycznych twierdzeń w mediach społecznościowych” (AGH, Wydział Humanistyczny, 2026).
+Materiały do pracy magisterskiej „Od werdyktów Demagoga do automatycznej weryfikacji: system weryfikacji alarmistycznych twierdzeń w mediach społecznościowych” (AGH, Wydział Humanistyczny, 2026).
 
 `src/`, `tests/` — implementacja i testy; `config/`, `prompts/` — parametry i prompty badawcze; `docs/kodeks_kwalifikacji.md`, `data/eval/` — kwalifikacja i zbiory; `data/runs/`, `data/reports/` — dzienniki, oceny i wyniki; `data/index/eksport/manifest.json` — opis historycznego indeksu; `notebooks/` — trzy pliki obsługi Colaba wymagane przez testy.
 
