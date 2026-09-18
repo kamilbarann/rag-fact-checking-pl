@@ -48,7 +48,3 @@ PY
 ```
 
 Sumy dotyczą treści ładunków i bajtów macierzy wektorów, nie plików GZIP/NPY. Nowe pobrania nie gwarantują historycznej identyczności: strony zmieniają się, moduł Wikipedii wybiera najnowszy zrzut (badanie: 2026-09-01), a wersje modeli i środowisko obliczeń wpływają na wektory. Niezgodność sum oznacza inny indeks.
-
-## Znacznik i proweniencja
-
-Tag `konfiguracja-testowa-v2` oznacza publiczną migawkę. Oryginalny manifest w `data/runs/freezes/konfiguracja-testowa-v2/` zachowuje historyczny commit `e7903d889a413b97a0692a5b0c7b67d901a153f2`; 89 plików konfiguracji i promptów zachowano bajtowo. Nowy commit i tag nie spełniają oryginalnego `verify_freeze`; nie dołączono także wskazanego tam pliku dowodów. Migawka dokumentuje wykonany eksperyment, bez ponownego zamrażania jego wyników.
