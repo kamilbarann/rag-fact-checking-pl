@@ -1,0 +1,469 @@
+{
+  "proposal": {
+    "status": "approved",
+    "seed": 20260906,
+    "rng": "random.Random/MT19937/shuffle",
+    "python": "3.14.2",
+    "rule": "largest-remainder verdict quotas, smallest reachable whole-group count >= quota",
+    "quotas": {
+      "obalone": 30,
+      "potwierdzone": 10
+    },
+    "ids": {
+      "main_development": [
+        "dmg-0f2466747f1b",
+        "dmg-12b3873aa0a9",
+        "dmg-1455467494b0",
+        "dmg-17a6e8f8524f",
+        "dmg-17dad0d96b7a",
+        "dmg-1d4904f4086f",
+        "dmg-1fda01d5834b",
+        "dmg-3ded972219b3",
+        "dmg-45be48a98172",
+        "dmg-481063cbfe26",
+        "dmg-48cc88d9a99d",
+        "dmg-4cd9f5c0dee1",
+        "dmg-51c7a87cd792",
+        "dmg-563ec2614c9e",
+        "dmg-5bf3e11b0711",
+        "dmg-61226bd66bec",
+        "dmg-622215921502",
+        "dmg-63fcab98c96a",
+        "dmg-6615f213ec86",
+        "dmg-683b1c26ce58",
+        "dmg-6d40adb46d5b",
+        "dmg-7c20864cb936",
+        "dmg-7eaff8c90d43",
+        "dmg-801bec4861bd",
+        "dmg-88ecb6f8d64e",
+        "dmg-8dc922acda28",
+        "dmg-99adfa23a4ca",
+        "dmg-a06db55a92b7",
+        "dmg-b3053d5c4a99",
+        "dmg-b911c9885437",
+        "dmg-cf08b21096f7",
+        "dmg-d5caf2bceb6b",
+        "dmg-e0af1b563e49",
+        "dmg-e7c89db819b9",
+        "dmg-efb5d04c13c6",
+        "dmg-f0d0b71bd16b",
+        "dmg-f54a6204c701",
+        "dmg-f5d6275daa91",
+        "dmg-f83f686c67bb",
+        "dmg-fa1402c3d7bd"
+      ],
+      "main_test": [
+        "dmg-016fa9d7814b",
+        "dmg-056f2bb7def4",
+        "dmg-06bc274cb130",
+        "dmg-07670ec17bdf",
+        "dmg-08daf8865560",
+        "dmg-0ba37dc58fa2",
+        "dmg-1421ae11e933",
+        "dmg-207c4d24590a",
+        "dmg-2425183e43c4",
+        "dmg-24761a8eef62",
+        "dmg-25a772e9ba7d",
+        "dmg-2603552c5ef0",
+        "dmg-2652fc063161",
+        "dmg-27b4bbe2baf7",
+        "dmg-2852af5272ee",
+        "dmg-2be7be73d72e",
+        "dmg-2c86ae0c2251",
+        "dmg-2d6e4f105b13",
+        "dmg-3040e452d29d",
+        "dmg-323ada7b94c9",
+        "dmg-36b3d48ca216",
+        "dmg-3d006a468d0e",
+        "dmg-3ef66cc00456",
+        "dmg-42cbfffd7bae",
+        "dmg-46b406e4170d",
+        "dmg-4798de986629",
+        "dmg-4a4e15ccf7ff",
+        "dmg-4c132f42e887",
+        "dmg-4dca34316cd9",
+        "dmg-4f1e955c0902",
+        "dmg-53a831c54046",
+        "dmg-562eb508e36c",
+        "dmg-5643226a6ef8",
+        "dmg-62bf114bbfdf",
+        "dmg-688013cbb3a4",
+        "dmg-69c7623a6f87",
+        "dmg-6d005ee52816",
+        "dmg-711959ae701e",
+        "dmg-7a9b934d57b1",
+        "dmg-8af3da1071b2",
+        "dmg-8f21928a34d6",
+        "dmg-91c9dc30fec9",
+        "dmg-92c0b7accab7",
+        "dmg-93d2fbe56000",
+        "dmg-a1ffb0ce40e4",
+        "dmg-a57c38984be5",
+        "dmg-a5ed54db33be",
+        "dmg-a6adfb5c068d",
+        "dmg-a78e57c9e318",
+        "dmg-aa7fc76b21cd",
+        "dmg-ab74fd3c837a",
+        "dmg-ae26f01beca7",
+        "dmg-af34f7d71a32",
+        "dmg-bbd9e7514f27",
+        "dmg-bdd55729c52b",
+        "dmg-bf98cc0f58c2",
+        "dmg-c120ba98df5a",
+        "dmg-c50373271b78",
+        "dmg-c9034522278f",
+        "dmg-d421fd926ef4",
+        "dmg-d83e322f5aa7",
+        "dmg-dbd19a027d8b",
+        "dmg-dece76a99449",
+        "dmg-e03a3a6085df",
+        "dmg-e16c3cca011a",
+        "dmg-e1e866aaa623",
+        "dmg-e39db0c9c71f",
+        "dmg-eb07212b7313",
+        "dmg-eb7bb2bfa43d",
+        "dmg-ede0a7d619ff",
+        "dmg-ede72ad8f861",
+        "dmg-f163307bf812",
+        "dmg-f2fcf3b00662",
+        "dmg-f4d6ab4b5baa",
+        "dmg-f6aab7418ffe",
+        "dmg-f7f9348cdac6",
+        "dmg-fb67b532c6cc"
+      ],
+      "reference_development": [],
+      "reference_test": [
+        "dmg-0dfafe53fd12",
+        "dmg-0ee9f0c366f6",
+        "dmg-147c0815cc2a",
+        "dmg-20a9482cefa1",
+        "dmg-23ee5427ff92",
+        "dmg-2420f0db236c",
+        "dmg-248484ea109a",
+        "dmg-266d1e103208",
+        "dmg-2d190ddbd41a",
+        "dmg-37f8d28baba5",
+        "dmg-3c2c807e1bc8",
+        "dmg-407ed0ecdbb0",
+        "dmg-41a0e32a2270",
+        "dmg-46ec7c78994d",
+        "dmg-58448c34b826",
+        "dmg-5c1dcbda44da",
+        "dmg-5d3bdf1b8b66",
+        "dmg-5db3dcd8b06d",
+        "dmg-5e50506d7f6c",
+        "dmg-6066fadaf2ec",
+        "dmg-6add425aee52",
+        "dmg-6fe5b7cbafc7",
+        "dmg-7210abf99b3f",
+        "dmg-789a1a037e37",
+        "dmg-7bf6ba687e61",
+        "dmg-8341e75922b3",
+        "dmg-87bd3d64f079",
+        "dmg-8e38a587632a",
+        "dmg-91f61bb4972d",
+        "dmg-9944d4f65379",
+        "dmg-9c8558885876",
+        "dmg-9e7c17e77c44",
+        "dmg-9ea7231118d9",
+        "dmg-aa2a91cb6618",
+        "dmg-ab378394e6af",
+        "dmg-acadde394d3d",
+        "dmg-adc0dc5d2961",
+        "dmg-b5b23a286153",
+        "dmg-bb3e28b82534",
+        "dmg-ce08948a4db3",
+        "dmg-cf1e29816542",
+        "dmg-d4c66e8ffe34",
+        "dmg-def44feb94fd",
+        "dmg-e02e7854d87c",
+        "dmg-e11157776a01",
+        "dmg-e8ae45ed1a62",
+        "dmg-eb1903a43e21",
+        "dmg-eb626f1d6a4b",
+        "dmg-eed6e74db013",
+        "dmg-f3ca8e11bbc1",
+        "dmg-f49713943652",
+        "dmg-faa80e47a08f"
+      ],
+      "exploratory_development": [],
+      "exploratory_test": [
+        "dmg-0ac5a7d31526",
+        "dmg-191bf45bd50a",
+        "dmg-253eb86528bf",
+        "dmg-33afdd714df3",
+        "dmg-413eaad7369e",
+        "dmg-43c346f1abe3",
+        "dmg-49f8720972aa",
+        "dmg-57d670a7ea67",
+        "dmg-78607ba2082c",
+        "dmg-808625d1bf5f",
+        "dmg-88fcce39c208",
+        "dmg-9b5e55d57e28",
+        "dmg-9c5525c4971c",
+        "dmg-ad1d34fb4e50",
+        "dmg-b2bab5a0cddf",
+        "dmg-ba58c7e6132c",
+        "dmg-c105e44fa175",
+        "dmg-c6aac9c89936",
+        "dmg-cc0c2fe475dc",
+        "dmg-d8ed6296d436",
+        "dmg-e646f821d356",
+        "dmg-ed76aaa5f345",
+        "dmg-f6abadca3ffa",
+        "dmg-f7a4ecf18e59",
+        "dmg-ff5a89b1f39c"
+      ]
+    },
+    "summaries": {
+      "main_development": {
+        "claims": 40,
+        "articles": 40,
+        "group_sizes": {
+          "1": 40
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 5,
+          "ekologia_regulacyjna": 2,
+          "instytucje_europejskie": 7,
+          "procesy_wyborcze": 2,
+          "ratownictwo_kryzysowe": 1,
+          "zdrowie_publiczne": 23
+        },
+        "verdicts": {
+          "falsz": 30,
+          "prawda": 10
+        },
+        "mapped_verdicts": {
+          "obalone": 30,
+          "potwierdzone": 10
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "falsz": 4,
+            "prawda": 1
+          },
+          "ekologia_regulacyjna": {
+            "falsz": 1,
+            "prawda": 1
+          },
+          "instytucje_europejskie": {
+            "falsz": 7
+          },
+          "procesy_wyborcze": {
+            "falsz": 2
+          },
+          "ratownictwo_kryzysowe": {
+            "falsz": 1
+          },
+          "zdrowie_publiczne": {
+            "falsz": 15,
+            "prawda": 8
+          }
+        }
+      },
+      "main_test": {
+        "claims": 77,
+        "articles": 77,
+        "group_sizes": {
+          "1": 77
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 10,
+          "ekologia_regulacyjna": 9,
+          "instytucje_europejskie": 13,
+          "procesy_wyborcze": 1,
+          "ratownictwo_kryzysowe": 3,
+          "zdrowie_publiczne": 41
+        },
+        "verdicts": {
+          "falsz": 59,
+          "prawda": 18
+        },
+        "mapped_verdicts": {
+          "obalone": 59,
+          "potwierdzone": 18
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "falsz": 8,
+            "prawda": 2
+          },
+          "ekologia_regulacyjna": {
+            "falsz": 5,
+            "prawda": 4
+          },
+          "instytucje_europejskie": {
+            "falsz": 10,
+            "prawda": 3
+          },
+          "procesy_wyborcze": {
+            "prawda": 1
+          },
+          "ratownictwo_kryzysowe": {
+            "falsz": 3
+          },
+          "zdrowie_publiczne": {
+            "falsz": 33,
+            "prawda": 8
+          }
+        }
+      },
+      "reference_development": {
+        "claims": 0,
+        "articles": 0,
+        "group_sizes": {},
+        "largest_group": 0,
+        "domains": {},
+        "verdicts": {},
+        "mapped_verdicts": {},
+        "domain_by_verdict": {}
+      },
+      "reference_test": {
+        "claims": 52,
+        "articles": 52,
+        "group_sizes": {
+          "1": 52
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 8,
+          "ekologia_regulacyjna": 8,
+          "instytucje_europejskie": 13,
+          "nadzor_finansowy": 1,
+          "procesy_wyborcze": 3,
+          "ratownictwo_kryzysowe": 2,
+          "zdrowie_publiczne": 17
+        },
+        "verdicts": {
+          "prawda": 52
+        },
+        "mapped_verdicts": {
+          "potwierdzone": 52
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "prawda": 8
+          },
+          "ekologia_regulacyjna": {
+            "prawda": 8
+          },
+          "instytucje_europejskie": {
+            "prawda": 13
+          },
+          "nadzor_finansowy": {
+            "prawda": 1
+          },
+          "procesy_wyborcze": {
+            "prawda": 3
+          },
+          "ratownictwo_kryzysowe": {
+            "prawda": 2
+          },
+          "zdrowie_publiczne": {
+            "prawda": 17
+          }
+        }
+      },
+      "exploratory_development": {
+        "claims": 0,
+        "articles": 0,
+        "group_sizes": {},
+        "largest_group": 0,
+        "domains": {},
+        "verdicts": {},
+        "mapped_verdicts": {},
+        "domain_by_verdict": {}
+      },
+      "exploratory_test": {
+        "claims": 25,
+        "articles": 25,
+        "group_sizes": {
+          "1": 25
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 2,
+          "ekologia_regulacyjna": 8,
+          "instytucje_europejskie": 4,
+          "nadzor_finansowy": 1,
+          "zdrowie_publiczne": 10
+        },
+        "verdicts": {
+          "brak_kontekstu": 2,
+          "czesciowa_prawda": 3,
+          "manipulacja": 20
+        },
+        "mapped_verdicts": {
+          "exploratory": 25
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "manipulacja": 2
+          },
+          "ekologia_regulacyjna": {
+            "czesciowa_prawda": 3,
+            "manipulacja": 5
+          },
+          "instytucje_europejskie": {
+            "manipulacja": 4
+          },
+          "nadzor_finansowy": {
+            "manipulacja": 1
+          },
+          "zdrowie_publiczne": {
+            "brak_kontekstu": 2,
+            "manipulacja": 8
+          }
+        }
+      }
+    },
+    "article_overlap_development_test": 0,
+    "overlap_earlier_articles": 0,
+    "exact_text_overlap_with_earlier": {
+      "main": [],
+      "reference": [],
+      "exploratory": []
+    },
+    "exact_text_overlap_dev_test": [],
+    "event_equivalence_review": "not_established_by_URL_or_exact_text_checks"
+  },
+  "inputs_sha256": {
+    "config/audyt_zbioru.yaml": "63a725e2f39e1e543975fdab9a18df5d45d2c9e6a0eac576994fb5c1d2db01d1",
+    "config/domeny_demagog.yaml": "86d031b14b25af6516ef046626137ab1f5a39e255a2c0393ac201c40b7386e96",
+    "config/zbior.yaml": "3ed140fc5e78334358e2c6769102dec51f5ea7469ea40073a3cf3f88ed2328e8",
+    "data/corpus/demagog_records.jsonl": "06ff54c3baf2a517d9123097666e11309be7cca1fbf1d07df8160e5147da8f72",
+    "data/evidence/dowody-kontrolny-001.jsonl": "e8c95cfd20e6657f70725e4e3e2fa8a38ea0974efe9428afc588f103c8256d87",
+    "data/pilot/klasyfikacja_1200.csv": "52f364eec938cd2cf1aa2844bd997553622368a5a96c59f952a8899e71a34c8a",
+    "data/pilot/klucz_kodowanie_reczne_400_czesc3.csv": "31d9ef9f5c60ab05780dfbe43dd4c9cbf6f60f2b9fce6c1d931f9fa01433b379",
+    "data/pilot/klucz_kodowanie_reczne_500_czesc1.csv": "646f2f75855635bf50b7cf5b96306017ca67903c2578560bc1921dc8ce2e8e9d",
+    "data/pilot/klucz_kodowanie_reczne_500_czesc2.csv": "905964e669b1a510f0444585eff36370e4157df4354cce7bdf00a56a0dd92a2e",
+    "data/pilot/kodowanie_kodowanie_reczne_400_czesc3_p1.csv": "c2b36f062aeedb97d70603bf23f4a624253fe9cb897fcb7198155f07bb9d54ba",
+    "data/pilot/kodowanie_kodowanie_reczne_500_czesc1_p1.csv": "df2e3141f981e9c242b3c7e392be239f1073aeca9b1b4cc9879f421326c6570c",
+    "data/pilot/kodowanie_kodowanie_reczne_500_czesc2_p1.csv": "7d49a9d4b3279e2aefd1d7da39137f845777fc84d885af2dfdcb40239e2077e1",
+    "data/pilot/kodowanie_reczne_400_czesc3.csv": "91d6dea56b99ed53ba569f7db6cc35fdf6b104b67eafe84043e4de81008e64c7",
+    "data/pilot/kodowanie_reczne_500_czesc1.csv": "f30482a5f01e3f2a7a88139a975e7c6045969786fd6643420ecac547fe28c76a",
+    "data/pilot/kodowanie_reczne_500_czesc2.csv": "4c6a0331ab288184f03c37b0fc60648acdf2739032fb499fd9a92bc9b1dd55c5",
+    "data/pilot/odrzucone_30.csv": "25fbd97ed43c2748c0fdfedae92820a36572395b574a192d8f26490250e49305",
+    "data/pilot/probka_30.csv": "724d1d3c443cfdb37ae2c7c6272879eeb8d7ce16de22505c98312bf1859b31a1",
+    "data/pilot/walidacja_120.csv": "126ec42ad2a5b9f22b60b6cbb9464fc7bc5ecbd0d3b81456d7479ee9819b9433",
+    "data/runs/h3-probe-20260908/journal.jsonl": "a48d3c3b679586edfe68aae28681429c135d17949eb7fd1fdd5757e8fe65eb66",
+    "data/runs/kontrolny-001.jsonl": "8bd0892ad5fe7698e39e6fe1dc673f5d6539aee5ce951733c62ff753188f39e0",
+    "data/runs/kontrolny-dowody-001.jsonl": "a30c5b381e25c0edd9a325570945655ea696419bf57a06c9e48b9c01ed0ed514",
+    "data/runs/kontrolny-v2-001.jsonl": "20095cf5faf5fbbb7b93f1e6ff94c4c9d9c01adabe6b257fc5a48c53a7c097dc",
+    "data/runs/kontrolny-v3-001.jsonl": "c7a19ff5bee2045a4eac284729becde345a356bafe2a899fafa9a55caafef574",
+    "data/runs/kontrolny-wejscie.jsonl": "40eeab32a3069ae92d91973fb8677fd457bb5664797fcdca6e8af6c297ad148f",
+    "docs/decyzje.md": "57dad077ff0420a622868b28d0d7790ea383f98a710108a8f6b4985f44a51218",
+    "docs/kodeks_kwalifikacji.md": "e0059f20149296b03e24f92637c7e9c13a6ee52e5b6c098ff2f1499d438b6ffd",
+    "src/index/kontrola.py": "9ca5adc34255ab674286355a3fc4d706057290572f0d0da29608be447f037cd4"
+  },
+  "coding_provenance": {
+    "assessment_origin": "researcher_independent",
+    "basis": "Author declaration, 2026-09-10: Wszystkie samodzielnie",
+    "codebook_version": 3,
+    "codebook_version_confirmed": true,
+    "review_history": "not_recorded"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/",
+    "title": "Wskaźniki cen towarów i usług konsumpcyjnych (pot. inflacja)",
+    "date_tokens_in_body": [],
+    "date_tokens_in_url": [],
+    "structured_date_markers": false,
+    "cache_file": "data/raw/gov/8b5aa102f19c0f2fa3d67d0f.html",
+    "raw_sha256": "8bc4b13a3822c069703b8cb4e61a7c174f78ea5352bd6290ef719e3c271bfbff"
+  },
+  {
+    "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/roczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych/",
+    "title": "Roczne wskaźniki cen towarów i usług konsumpcyjnych od 1950 r.",
+    "date_tokens_in_body": [],
+    "date_tokens_in_url": [],
+    "structured_date_markers": false,
+    "cache_file": "data/raw/gov/77328e1425234a10b0de1e16.html",
+    "raw_sha256": "b5340a02b550f40e31269655a03eb9b39747cfcf9c09c343e98b0a7f17655c6a"
+  },
+  {
+    "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/polroczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-w-latach-1989-2014/",
+    "title": "Półroczne wskaźniki cen towarów i usług konsumpcyjnych od 1989 r.",
+    "date_tokens_in_body": [],
+    "date_tokens_in_url": [],
+    "structured_date_markers": false,
+    "cache_file": "data/raw/gov/26aa6e4caff48a01b6a79dbe.html",
+    "raw_sha256": "60820abb9b8403e592f615dbfded23cd80c591ed71054a7debe6ff833653c515"
+  },
+  {
+    "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/kwartalne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1995-roku/",
+    "title": "Kwartalne wskaźniki cen towarów i usług konsumpcyjnych od 1995 r.",
+    "date_tokens_in_body": [],
+    "date_tokens_in_url": [],
+    "structured_date_markers": false,
+    "cache_file": "data/raw/gov/fa7f4d569783b60fbf1ddebf.html",
+    "raw_sha256": "a2a949c41f52ec191a113bab843774dad03c2df1e1e3a5faad1f82fe4fa466a6"
+  },
+  {
+    "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-pot-inflacja-/miesieczne-wskazniki-cen-towarow-i-uslug-konsumpcyjnych-od-1982-roku/",
+    "title": "Miesięczne wskaźniki cen towarów i usług konsumpcyjnych od 1982 r.",
+    "date_tokens_in_body": [],
+    "date_tokens_in_url": [],
+    "structured_date_markers": false,
+    "cache_file": "data/raw/gov/2b69dd7e3f84b26695028b89.html",
+    "raw_sha256": "956d6b078b34867109c28f3e023475495732b3171af1f0a459adb67a1e11a1e9"
+  },
+  {
+    "url": "https://stat.gov.pl/obszary-tematyczne/ludnosc/ludnosc/ludnosc-piramida/",
+    "title": "Piramida wieku ludności Polski od 1970 roku (wraz z prognozą)",
+    "date_tokens_in_body": [],
+    "date_tokens_in_url": [],
+    "structured_date_markers": false,
+    "cache_file": "data/raw/gov/725c4d01e08163e3f30cae21.html",
+    "raw_sha256": "3a9c7a9875b8d2db394c496db9d0ffa6412364821032f3a6e342f5593f5199a6"
+  }
+]

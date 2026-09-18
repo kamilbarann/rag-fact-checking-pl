@@ -1,0 +1,19 @@
+# Separate reference resource: false refutations only, outside main H1/H2 and judge validation.
+# Do not run before the actual freeze. The corpus export is verified; RAG uses shared evidence.
+run_id: odniesienia-g-rag-001
+configuration_name: G-RAG
+generation_config: config/generation_g_rag.yaml
+claims_file: data/eval/grupa_odniesienia.jsonl
+journal: data/runs/odniesienia-g-rag-001.jsonl
+corpus:
+  version: qdrant-export-175264560791
+  manifest_sha256: 1752645607916d6a0944a78f9d4fbf2995fcdf03373a3e5d43af763e1b12e13c
+retrieval:
+  enabled: true
+  backend_id: dowody-odtworzenie
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  dowody: data/evidence/dowody-odniesienia-001.jsonl
+  dowody_sha256: d1162c60aa1c0f0d1b3d0d0c24b74eb7fe0ad5a60f1a3fde81f6883db1ead6e1
+  wariant: gesty_reranking

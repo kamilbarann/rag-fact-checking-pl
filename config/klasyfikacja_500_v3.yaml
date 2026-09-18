@@ -1,0 +1,32 @@
+# Klasyfikacja wspomagana 500 twierdzen kodowanych recznie, prompt w wersji 3.
+#
+# Classification remains a reporting exercise; the researcher codes the set.
+# Pilot kappa 0.67 compared different codebook versions, so it measures neither
+# reliability under a fixed instrument nor an upper bound on model agreement.
+# Correction recorded in docs/decyzje.md; qualification rules are unchanged.
+#
+# Przebieg zostaje jako osobne ustalenie do zaraportowania. Prompt odpowiada
+# kodeksowi w wersji 3, czyli temu, ktory badacz faktycznie stosuje.
+id_przebiegu: "klasyfikacja-500-v3-001"
+
+prompt: "prompts/klasyfikacja_abc_v3.md"
+
+model:
+  dostawca: "google"
+  nazwa: "gemini-2.5-flash"
+  temperatura: 0
+  max_tokenow: 6000
+
+wejscie:
+  - "data/pilot/kodowanie_reczne_500_czesc1.csv"
+  - "data/pilot/kodowanie_reczne_500_czesc2.csv"
+
+dziennik: "data/runs/klasyfikacja_abc.jsonl"
+
+odstep_sekund: 0.2
+ponowienia: 5
+
+# Limit czasu jednego wywolania. Bez niego zawieszone polaczenie blokuje
+# caly przebieg bez ponowienia: wywolanie, ktore nigdy nie wraca, nigdy tez
+# nie rzuca wyjatku, wiec nie dociera do petli ponowien.
+limit_czasu_sekund: 180

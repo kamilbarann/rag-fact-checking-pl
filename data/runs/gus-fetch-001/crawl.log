@@ -1,0 +1,6 @@
+Command: ['/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/.venv/bin/python', '-u', '-m', 'src.corpus.gov', 'fetch', '--config', '/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/gus-fetch-001/config.yaml', '--institution', 'gus', '--output-dir', 'data/corpus/gus-inventory']
+  Fetch progress: 25 HTML pages; {'cached': 25, 'pdf_fetched': 28, 'pdf_cached': 1}
+  Fetch progress: 50 HTML pages; {'cached': 50, 'pdf_fetched': 72, 'pdf_cached': 1}
+  Fetch progress: 75 HTML pages; {'cached': 75, 'pdf_fetched': 120, 'pdf_cached': 1}
+  Fetch progress: 100 HTML pages; {'cached': 100, 'pdf_fetched': 163, 'pdf_cached': 1}
+  Fetch progress: 125 HTML pages; {'cached': 125, 'pdf_fetched': 186, 'pdf_cached': 1}

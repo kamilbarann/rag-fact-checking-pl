@@ -1,0 +1,14 @@
+Starting enumerate; GUS is disabled pending mapping approval
+  mz: 1500 documents, 1 discovery pages, document_limit
+  gis: 1128 documents, 88 discovery pages, exhausted
+  mswia: 1500 documents, 1 discovery pages, document_limit
+  rcb: 978 documents, 98 discovery pages, exhausted
+  pkw: 406 documents, 50 discovery pages, exhausted
+  knf: 1500 documents, 151 discovery pages, document_limit
+  gus: skipped (zero limit, no mapped sections, or pending approval)
+Enumeration 2026-09-06: 7012 URLs -> data/corpus/gov_urls.jsonl
+Starting fetch; GUS is disabled pending mapping approval
+  Fetch progress: 25 HTML pages; {'cached': 2, 'fetched': 23}
+  Fetch progress: 50 HTML pages; {'cached': 2, 'fetched': 48}
+  Fetch progress: 75 HTML pages; {'cached': 2, 'fetched': 73}
+  Fetch progress: 100 HTML pages; {'cached': 2, 'fetched': 98}

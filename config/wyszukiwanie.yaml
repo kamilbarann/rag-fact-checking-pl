@@ -1,0 +1,36 @@
+# Wyszukiwanie, reranking i wybor piatki fragmentow (sekcje 2.3.3, 2.3.4).
+# Parametry ustalone w CLAUDE.md, nie zmieniac bez pytania.
+
+kolekcja: "korpus"
+urzadzenie: "cuda"
+
+# Adres serwera Qdranta. Pusty oznacza tryb lokalny, ktory NIE buduje indeksu
+# HNSW i odpowiada pelnym przegladem; nadaje sie do podgladu, nie do przebiegu
+# opisanego w sekcji 3.4. Parametry indeksu w config/indeks.yaml.
+serwer: "http://127.0.0.1:6333"
+hnsw_ef: 128
+
+# Pula kandydatow z wyszukiwania gestego.
+pula_kandydatow: 20
+
+# Ile fragmentow trafia do promptu.
+do_promptu: 5
+
+# Najwyzej tyle fragmentow z jednego dokumentu zrodlowego w wybranej piatce.
+# Limit stosowany IDENTYCZNIE w obu porownywanych wariantach: roznica miedzy
+# nimi ma pochodzic z rerankingu, a nie z regulaminu wyboru.
+max_fragmentow_z_dokumentu: 2
+
+reranking:
+  model: "BAAI/bge-reranker-v2-m3"
+  # Maksymalna dlugosc pary twierdzenie-fragment, nie samego fragmentu.
+  max_dlugosc_pary: 1024
+  partia: 8
+
+# Twierdzenia uzywane przy podgladzie wynikow. Nie jest to zbior ewaluacyjny
+# i nie liczy sie tu zadnej metryki.
+twierdzenia: "data/pilot/probka_30.csv"
+
+# ZAKAZ. Nigdzie w tym pliku nie ma i nie moze byc filtra po domenie
+# twierdzenia. Domena jest etykieta nadana przez badacza przy kwalifikacji,
+# ktorej dzialajacy system by nie mial; jej uzycie byloby przeciekiem etykiety.

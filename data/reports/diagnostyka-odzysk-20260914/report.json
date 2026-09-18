@@ -1,0 +1,2380 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-09-14T18:19:13.405504+00:00",
+  "analysis_commit": "e7903d889a413b97a0692a5b0c7b67d901a153f2",
+  "coverage": {
+    "publication_date": {
+      "numerator": 77,
+      "denominator": 77,
+      "missing_ids": []
+    },
+    "archive_part": {
+      "numerator": 77,
+      "denominator": 77,
+      "missing_ids": []
+    },
+    "matched_urls": 77,
+    "matched_archive_rows": 133,
+    "archive_rows_per_url": {
+      "1": 60,
+      "2": 3,
+      "3": 4,
+      "4": 1,
+      "5": 5,
+      "6": 2,
+      "7": 2
+    },
+    "url_fallback_count": 0
+  },
+  "metadata": {
+    "dmg-016fa9d7814b": {
+      "id_twierdzenia": "dmg-016fa9d7814b",
+      "article_url": "https://demagog.org.pl/wypowiedzi/czy-w-krajach-gdzie-prawo-aborcyjne-jest-restrykcyjne-jest-wiecej-aborcji/",
+      "published_at": "2021-02-19",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3316
+      ]
+    },
+    "dmg-056f2bb7def4": {
+      "id_twierdzenia": "dmg-056f2bb7def4",
+      "article_url": "https://demagog.org.pl/fake_news/bezpieczne-i-kontrolowane-fakty-o-szczepionce-przeciw-hpv/",
+      "published_at": "2026-09-01",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10759
+      ]
+    },
+    "dmg-06bc274cb130": {
+      "id_twierdzenia": "dmg-06bc274cb130",
+      "article_url": "https://demagog.org.pl/fake_news/anteny-telefonii-komorkowej-to-zrodlo-twoich-chorob-fake-news/",
+      "published_at": "2022-07-13",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6998,
+        6999,
+        7000,
+        7001,
+        7002
+      ]
+    },
+    "dmg-07670ec17bdf": {
+      "id_twierdzenia": "dmg-07670ec17bdf",
+      "article_url": "https://demagog.org.pl/fake_news/szczepionki-oraz-wojna-sluza-depopulacji-i-zniewoleniu-falsz/",
+      "published_at": "2022-11-21",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        7397,
+        7398,
+        7399,
+        7400,
+        7401,
+        7402,
+        7403
+      ]
+    },
+    "dmg-08daf8865560": {
+      "id_twierdzenia": "dmg-08daf8865560",
+      "article_url": "https://demagog.org.pl/wypowiedzi/czy-w-polsce-jest-najmniej-zmarlych-z-powodu-koronawirusa-na-swiecie/",
+      "published_at": "2020-09-02",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3062
+      ]
+    },
+    "dmg-0ba37dc58fa2": {
+      "id_twierdzenia": "dmg-0ba37dc58fa2",
+      "article_url": "https://demagog.org.pl/fake_news/co-laczy-malpia-ospe-polpasiec-i-szczepienia-sprawdzamy-fakty/",
+      "published_at": "2024-09-06",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        9371,
+        9372,
+        9373,
+        9374,
+        9375,
+        9376,
+        9377
+      ]
+    },
+    "dmg-1421ae11e933": {
+      "id_twierdzenia": "dmg-1421ae11e933",
+      "article_url": "https://demagog.org.pl/fake_news/w-ukrainie-nowa-jerozolima-w-polsce-polin-teorie-spiskowe-o-zydach/",
+      "published_at": "2024-08-29",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        9354,
+        9355,
+        9356
+      ]
+    },
+    "dmg-207c4d24590a": {
+      "id_twierdzenia": "dmg-207c4d24590a",
+      "article_url": "https://demagog.org.pl/fake_news/paradoks-wyszczepialnosci-problemy-z-interpretacja-statystyk/",
+      "published_at": "2021-09-23",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6305
+      ]
+    },
+    "dmg-2425183e43c4": {
+      "id_twierdzenia": "dmg-2425183e43c4",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ile-wynosi-obecnie-sredni-wiek-pielegniarek-w-polsce/",
+      "published_at": "2020-06-15",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        1193
+      ]
+    },
+    "dmg-24761a8eef62": {
+      "id_twierdzenia": "dmg-24761a8eef62",
+      "article_url": "https://demagog.org.pl/fake_news/normy-promieniowania-przekroczone-o-80-tys-razy-fake-news/",
+      "published_at": "2022-08-12",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8351
+      ]
+    },
+    "dmg-25a772e9ba7d": {
+      "id_twierdzenia": "dmg-25a772e9ba7d",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ktore-regiony-oraz-panstwa-emituja-najwiecej-co2/",
+      "published_at": "2022-07-01",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3985
+      ]
+    },
+    "dmg-2603552c5ef0": {
+      "id_twierdzenia": "dmg-2603552c5ef0",
+      "article_url": "https://demagog.org.pl/wypowiedzi/czy-polskie-sluzby-zidentyfikowaly-46-samolotow-z-10-tys-irakijczykow/",
+      "published_at": "2021-10-06",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3718
+      ]
+    },
+    "dmg-2652fc063161": {
+      "id_twierdzenia": "dmg-2652fc063161",
+      "article_url": "https://demagog.org.pl/fake_news/w-ustce-rozpylono-smiertelne-chemtrails-nic-na-to-nie-wskazuje/",
+      "published_at": "2023-09-20",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8435,
+        8436
+      ]
+    },
+    "dmg-27b4bbe2baf7": {
+      "id_twierdzenia": "dmg-27b4bbe2baf7",
+      "article_url": "https://demagog.org.pl/wypowiedzi/z-jakich-srodkow-wymieniono-wiecej-krakowskich-piecow-lokalnych-czy-rzadowych/",
+      "published_at": "2021-04-09",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3567
+      ]
+    },
+    "dmg-2852af5272ee": {
+      "id_twierdzenia": "dmg-2852af5272ee",
+      "article_url": "https://demagog.org.pl/wypowiedzi/unijna-dyrektywa-bedzie-prowadzila-do-wywlaszczen/",
+      "published_at": "2024-06-03",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4876
+      ]
+    },
+    "dmg-2be7be73d72e": {
+      "id_twierdzenia": "dmg-2be7be73d72e",
+      "article_url": "https://demagog.org.pl/fake_news/pieprz-cayenne-zatrzyma-atak-serca-w-60-sekund-falsz/",
+      "published_at": "2022-09-30",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        7239
+      ]
+    },
+    "dmg-2c86ae0c2251": {
+      "id_twierdzenia": "dmg-2c86ae0c2251",
+      "article_url": "https://demagog.org.pl/wypowiedzi/system-ochrony-zdrowia-nie-rozwija-sie-w-parze-z-gospodarka/",
+      "published_at": "2025-02-20",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        5115
+      ]
+    },
+    "dmg-2d6e4f105b13": {
+      "id_twierdzenia": "dmg-2d6e4f105b13",
+      "article_url": "https://demagog.org.pl/fake_news/po-co-szczepic-dzieci-przeciw-pneumokokom-i-odrze-wyjasniamy/",
+      "published_at": "2024-11-15",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        9541,
+        9542,
+        9543,
+        9544,
+        9545,
+        9546
+      ]
+    },
+    "dmg-3040e452d29d": {
+      "id_twierdzenia": "dmg-3040e452d29d",
+      "article_url": "https://demagog.org.pl/fake_news/mutacje-to-klamstwo-a-szczepienia-to-eksperyment-fake-news/",
+      "published_at": "2021-07-12",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6160
+      ]
+    },
+    "dmg-323ada7b94c9": {
+      "id_twierdzenia": "dmg-323ada7b94c9",
+      "article_url": "https://demagog.org.pl/fake_news/polska-akcja-banerowa-fake-newsy-o-szczepionkach/",
+      "published_at": "2021-08-18",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6229
+      ]
+    },
+    "dmg-36b3d48ca216": {
+      "id_twierdzenia": "dmg-36b3d48ca216",
+      "article_url": "https://demagog.org.pl/fake_news/zandarmeria-wyslana-do-pacyfikacji-protestujacych-sluzby-dementuja-falszywe-informacje/",
+      "published_at": "2025-07-02",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10055
+      ]
+    },
+    "dmg-3d006a468d0e": {
+      "id_twierdzenia": "dmg-3d006a468d0e",
+      "article_url": "https://demagog.org.pl/wypowiedzi/brak-konsultacji-w-sprawie-sct-w-warszawie-sprawdzamy/",
+      "published_at": "2023-07-20",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4382
+      ]
+    },
+    "dmg-3ef66cc00456": {
+      "id_twierdzenia": "dmg-3ef66cc00456",
+      "article_url": "https://demagog.org.pl/fake_news/plany-eksterminacji-slowian-falszywa-teoria-spiskowa/",
+      "published_at": "2022-09-15",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        7242,
+        7243,
+        7244,
+        7245
+      ]
+    },
+    "dmg-42cbfffd7bae": {
+      "id_twierdzenia": "dmg-42cbfffd7bae",
+      "article_url": "https://demagog.org.pl/wypowiedzi/czy-aborcja-z-przeslanki-embriopatologicznej-jest-dozwolona-w-iranie/",
+      "published_at": "2021-02-16",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3304
+      ]
+    },
+    "dmg-46b406e4170d": {
+      "id_twierdzenia": "dmg-46b406e4170d",
+      "article_url": "https://demagog.org.pl/fake_news/masowe-szczepienia-w-izraelu-nic-nie-daly-fake-news/",
+      "published_at": "2021-07-09",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6156
+      ]
+    },
+    "dmg-4798de986629": {
+      "id_twierdzenia": "dmg-4798de986629",
+      "article_url": "https://demagog.org.pl/fake_news/kazda-polka-zostanie-wyslana-na-wojne-dezinformacja-powraca/",
+      "published_at": "2024-10-11",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        9504,
+        9505
+      ]
+    },
+    "dmg-4a4e15ccf7ff": {
+      "id_twierdzenia": "dmg-4a4e15ccf7ff",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ile-osob-zmarlo-na-covid-19-w-polsce-od-poczatku-stycznia-2021-roku/",
+      "published_at": "2021-03-24",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3396
+      ]
+    },
+    "dmg-4c132f42e887": {
+      "id_twierdzenia": "dmg-4c132f42e887",
+      "article_url": "https://demagog.org.pl/fake_news/czy-rzad-sprowadza-ukraincow-by-wywolac-wojne-domowa-uwaga-na-teorie-spiskowe/",
+      "published_at": "2025-09-18",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10177
+      ]
+    },
+    "dmg-4dca34316cd9": {
+      "id_twierdzenia": "dmg-4dca34316cd9",
+      "article_url": "https://demagog.org.pl/wypowiedzi/czy-wegry-sa-najbardziej-skorumpowanym-krajem-w-ue-wedlug-olafu/",
+      "published_at": "2020-12-11",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3195
+      ]
+    },
+    "dmg-4f1e955c0902": {
+      "id_twierdzenia": "dmg-4f1e955c0902",
+      "article_url": "https://demagog.org.pl/fake_news/plandemia-i-szczepionki-grozne-dla-kobiet-w-ciazy-fake-news/",
+      "published_at": "2022-07-26",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        7028,
+        7029
+      ]
+    },
+    "dmg-53a831c54046": {
+      "id_twierdzenia": "dmg-53a831c54046",
+      "article_url": "https://demagog.org.pl/fake_news/zagrozenie-radiologiczne-na-terenie-polski-fake-news/",
+      "published_at": "2021-03-18",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        5987
+      ]
+    },
+    "dmg-562eb508e36c": {
+      "id_twierdzenia": "dmg-562eb508e36c",
+      "article_url": "https://demagog.org.pl/wypowiedzi/strzaly-ostrzegawcze-na-granicy-z-bialorusia-rosnie-ich-liczba/",
+      "published_at": "2024-07-24",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4940
+      ]
+    },
+    "dmg-5643226a6ef8": {
+      "id_twierdzenia": "dmg-5643226a6ef8",
+      "article_url": "https://demagog.org.pl/wypowiedzi/niemieckie-wojska-obejma-polske-zmanipulowana-wypowiedz/",
+      "published_at": "2023-11-09",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4518
+      ]
+    },
+    "dmg-62bf114bbfdf": {
+      "id_twierdzenia": "dmg-62bf114bbfdf",
+      "article_url": "https://demagog.org.pl/wypowiedzi/czy-mlodzi-podejmuja-trzykrotnie-wiecej-prob-samobojczych-niz-6-lat-wczesniej/",
+      "published_at": "2020-03-03",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        923
+      ]
+    },
+    "dmg-688013cbb3a4": {
+      "id_twierdzenia": "dmg-688013cbb3a4",
+      "article_url": "https://demagog.org.pl/fake_news/4-i-11-pazdziernika-fema-przetestuje-smiercionosne-5g-falsz/",
+      "published_at": "2023-10-04",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8484,
+        8485,
+        8486
+      ]
+    },
+    "dmg-69c7623a6f87": {
+      "id_twierdzenia": "dmg-69c7623a6f87",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ile-stron-liczy-tarcza-antykryzysowa/",
+      "published_at": "2020-04-17",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        1009
+      ]
+    },
+    "dmg-6d005ee52816": {
+      "id_twierdzenia": "dmg-6d005ee52816",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ue-ograniczy-wjazd-samochodow-do-miast-nie-ma-takich-planow/",
+      "published_at": "2024-10-11",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        5010
+      ]
+    },
+    "dmg-711959ae701e": {
+      "id_twierdzenia": "dmg-711959ae701e",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ilu-polakow-jest-zaszczepionych-na-covid-19-jak-wiele-osob-umiera/",
+      "published_at": "2022-04-29",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3911
+      ]
+    },
+    "dmg-7a9b934d57b1": {
+      "id_twierdzenia": "dmg-7a9b934d57b1",
+      "article_url": "https://demagog.org.pl/fake_news/nie-ma-dowodow-na-skutecznosc-amantadyny/",
+      "published_at": "2021-11-18",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6386
+      ]
+    },
+    "dmg-8af3da1071b2": {
+      "id_twierdzenia": "dmg-8af3da1071b2",
+      "article_url": "https://demagog.org.pl/fake_news/gates-who-i-unia-europejska-szczepia-by-depopulowac-falsz/",
+      "published_at": "2023-08-31",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8384,
+        8385,
+        8386,
+        8387,
+        8388
+      ]
+    },
+    "dmg-8f21928a34d6": {
+      "id_twierdzenia": "dmg-8f21928a34d6",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ilu-polakow-umiera-z-powodu-zanieczyszczenia-powietrza/",
+      "published_at": "2022-10-26",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4098
+      ]
+    },
+    "dmg-91c9dc30fec9": {
+      "id_twierdzenia": "dmg-91c9dc30fec9",
+      "article_url": "https://demagog.org.pl/fake_news/suplementy-wylecza-raka-falsz/",
+      "published_at": "2023-04-13",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8200,
+        8201,
+        8202,
+        8203,
+        8204,
+        8205
+      ]
+    },
+    "dmg-92c0b7accab7": {
+      "id_twierdzenia": "dmg-92c0b7accab7",
+      "article_url": "https://demagog.org.pl/wypowiedzi/marchew-to-owoc-a-slimak-to-ryba-unijne-mity-wciaz-zywe/",
+      "published_at": "2023-05-08",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4294
+      ]
+    },
+    "dmg-93d2fbe56000": {
+      "id_twierdzenia": "dmg-93d2fbe56000",
+      "article_url": "https://demagog.org.pl/fake_news/who-przejmie-suwerennosc-panstw-w-zakresie-zdrowia-fake-news/",
+      "published_at": "2022-06-01",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6871,
+        6872,
+        6873,
+        6874,
+        6875
+      ]
+    },
+    "dmg-a1ffb0ce40e4": {
+      "id_twierdzenia": "dmg-a1ffb0ce40e4",
+      "article_url": "https://demagog.org.pl/fake_news/remdesivir-grozny-dla-pacjentow-z-covid-19-nie-ma-na-to-dowodow/",
+      "published_at": "2022-02-23",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6524,
+        6525,
+        6526
+      ]
+    },
+    "dmg-a57c38984be5": {
+      "id_twierdzenia": "dmg-a57c38984be5",
+      "article_url": "https://demagog.org.pl/fake_news/satanisci-wywolali-pozary-na-hawajach-teorie-spiskowe/",
+      "published_at": "2023-08-24",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8365,
+        8366,
+        8367,
+        8368,
+        8369
+      ]
+    },
+    "dmg-a5ed54db33be": {
+      "id_twierdzenia": "dmg-a5ed54db33be",
+      "article_url": "https://demagog.org.pl/fake_news/odpornosc-stadna-wpisuje-sie-w-ideologie-nazistowska-falsz/",
+      "published_at": "2023-08-11",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8332
+      ]
+    },
+    "dmg-a6adfb5c068d": {
+      "id_twierdzenia": "dmg-a6adfb5c068d",
+      "article_url": "https://demagog.org.pl/fake_news/pawel-kowal-mowil-o-ustawie-ktora-zmusi-polakow-do-wyjazdu-na-ukrainski-front-to-nie-jego-slowa/",
+      "published_at": "2026-06-09",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10631
+      ]
+    },
+    "dmg-a78e57c9e318": {
+      "id_twierdzenia": "dmg-a78e57c9e318",
+      "article_url": "https://demagog.org.pl/fake_news/eksperymenty-samoloty-i-manipulacja-pogoda-kolejne-falszywe-historie-o-chemtrails/",
+      "published_at": "2025-09-30",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10284
+      ]
+    },
+    "dmg-aa7fc76b21cd": {
+      "id_twierdzenia": "dmg-aa7fc76b21cd",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ilu-zolnierzy-zginelo-podczas-misji-wojskowej-w-afganistanie/",
+      "published_at": "2021-08-24",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4171
+      ]
+    },
+    "dmg-ab74fd3c837a": {
+      "id_twierdzenia": "dmg-ab74fd3c837a",
+      "article_url": "https://demagog.org.pl/fake_news/testy-przeciw-covid-19-z-zaprogramowanym-wynikiem-fake-news/",
+      "published_at": "2021-05-05",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6052
+      ]
+    },
+    "dmg-ae26f01beca7": {
+      "id_twierdzenia": "dmg-ae26f01beca7",
+      "article_url": "https://demagog.org.pl/wypowiedzi/zalewanie-torfowisk-nowym-obowiazkiem-dla-rolnikow-falsz/",
+      "published_at": "2024-04-18",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4804
+      ]
+    },
+    "dmg-af34f7d71a32": {
+      "id_twierdzenia": "dmg-af34f7d71a32",
+      "article_url": "https://demagog.org.pl/wypowiedzi/szczepionki-mrna-jako-terapia-genowa-falsz-posla-skalika/",
+      "published_at": "2026-06-05",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        5551
+      ]
+    },
+    "dmg-bbd9e7514f27": {
+      "id_twierdzenia": "dmg-bbd9e7514f27",
+      "article_url": "https://demagog.org.pl/fake_news/rosyjski-dziennikarz-z-wiadomoscia-dla-polakow-uwazaj-na-propagandowy-przekaz/",
+      "published_at": "2025-09-26",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10190
+      ]
+    },
+    "dmg-bdd55729c52b": {
+      "id_twierdzenia": "dmg-bdd55729c52b",
+      "article_url": "https://demagog.org.pl/wypowiedzi/skad-do-polski-trafiaja-odpady/",
+      "published_at": "2020-06-24",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        1204
+      ]
+    },
+    "dmg-bf98cc0f58c2": {
+      "id_twierdzenia": "dmg-bf98cc0f58c2",
+      "article_url": "https://demagog.org.pl/wypowiedzi/eutanazja-w-holandii-dotyczy-chorych-ktorych-cierpienie-jest-nie-do-zniesienia/",
+      "published_at": "2026-08-07",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        5599
+      ]
+    },
+    "dmg-c120ba98df5a": {
+      "id_twierdzenia": "dmg-c120ba98df5a",
+      "article_url": "https://demagog.org.pl/wypowiedzi/niewazne-glosy-w-wyborach-ile-ich-bylo-w-2014-roku/",
+      "published_at": "2025-06-26",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        5351
+      ]
+    },
+    "dmg-c50373271b78": {
+      "id_twierdzenia": "dmg-c50373271b78",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ile-zgonow-na-covid-19-odnotowano-w-polsce-oraz-europie-zachodniej/",
+      "published_at": "2020-10-20",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3141
+      ]
+    },
+    "dmg-c9034522278f": {
+      "id_twierdzenia": "dmg-c9034522278f",
+      "article_url": "https://demagog.org.pl/fake_news/elity-z-davos-i-szczepionki-w-wodzie-sprawdzamy-teorie-spiskowa/",
+      "published_at": "2026-02-03",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10442
+      ]
+    },
+    "dmg-d421fd926ef4": {
+      "id_twierdzenia": "dmg-d421fd926ef4",
+      "article_url": "https://demagog.org.pl/wypowiedzi/brak-oznaczen-na-zywnosci-z-owadow-unijne-wymogi-juz-istnieja/",
+      "published_at": "2023-05-09",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4296
+      ]
+    },
+    "dmg-d83e322f5aa7": {
+      "id_twierdzenia": "dmg-d83e322f5aa7",
+      "article_url": "https://demagog.org.pl/fake_news/pieprz-cayenne-na-atak-serca-dezinformacja-powrocila/",
+      "published_at": "2023-01-05",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        7611
+      ]
+    },
+    "dmg-dbd19a027d8b": {
+      "id_twierdzenia": "dmg-dbd19a027d8b",
+      "article_url": "https://demagog.org.pl/wypowiedzi/jaka-kwote-przeznaczono-na-realizacje-programu-czyste-powietrze/",
+      "published_at": "2021-03-08",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3350
+      ]
+    },
+    "dmg-dece76a99449": {
+      "id_twierdzenia": "dmg-dece76a99449",
+      "article_url": "https://demagog.org.pl/wypowiedzi/jaka-jest-smiertelnosc-na-covid-19-w-przeliczeniu-na-1-mln-mieszkancow-w-krajach-europejskich/",
+      "published_at": "2020-07-07",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        1236
+      ]
+    },
+    "dmg-e03a3a6085df": {
+      "id_twierdzenia": "dmg-e03a3a6085df",
+      "article_url": "https://demagog.org.pl/fake_news/nadchodzi-pieklo-5g-wyjasniamy-czy-jest-sens-bac-sie-tej-technologii/",
+      "published_at": "2026-01-23",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10425
+      ]
+    },
+    "dmg-e16c3cca011a": {
+      "id_twierdzenia": "dmg-e16c3cca011a",
+      "article_url": "https://demagog.org.pl/wypowiedzi/milion-osob-zmarlo-w-wyniku-szczepien-przeciw-covid-19-falsz/",
+      "published_at": "2022-08-02",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4022
+      ]
+    },
+    "dmg-e1e866aaa623": {
+      "id_twierdzenia": "dmg-e1e866aaa623",
+      "article_url": "https://demagog.org.pl/wypowiedzi/w-mariupolu-doszlo-do-tragedii-janusz-korwin-mikke-powiela-fake-newsy/",
+      "published_at": "2022-04-15",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3898
+      ]
+    },
+    "dmg-e39db0c9c71f": {
+      "id_twierdzenia": "dmg-e39db0c9c71f",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ile-wynosi-bilans-przeplywow-finansowych-pomiedzy-polska-a-ue/",
+      "published_at": "2020-05-05",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        1090
+      ]
+    },
+    "dmg-eb07212b7313": {
+      "id_twierdzenia": "dmg-eb07212b7313",
+      "article_url": "https://demagog.org.pl/wypowiedzi/ile-jest-nadmiarowych-zgonow-w-polsce-i-danii-w-porownaniu-do-okresu-przed-epidemia/",
+      "published_at": "2021-04-08",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        3416
+      ]
+    },
+    "dmg-eb7bb2bfa43d": {
+      "id_twierdzenia": "dmg-eb7bb2bfa43d",
+      "article_url": "https://demagog.org.pl/fake_news/74-proc-zgonow-to-wina-szczepien-na-covid-19-sprawdzamy-to/",
+      "published_at": "2024-07-11",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        9245
+      ]
+    },
+    "dmg-ede0a7d619ff": {
+      "id_twierdzenia": "dmg-ede0a7d619ff",
+      "article_url": "https://demagog.org.pl/wypowiedzi/polska-musi-podniesc-vat-na-23-proc-sprawdzamy-unijne-prawo/",
+      "published_at": "2022-12-13",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4161
+      ]
+    },
+    "dmg-ede72ad8f861": {
+      "id_twierdzenia": "dmg-ede72ad8f861",
+      "article_url": "https://demagog.org.pl/fake_news/trzech-prezydentow-nie-zostalo-zamordowanych-przez-new-world-order/",
+      "published_at": "2021-07-20",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6182
+      ]
+    },
+    "dmg-f163307bf812": {
+      "id_twierdzenia": "dmg-f163307bf812",
+      "article_url": "https://demagog.org.pl/fake_news/depopulacja-przy-uzyciu-antykoncepcyjnego-zboza-fake-news/",
+      "published_at": "2023-05-24",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8040,
+        8041,
+        8042
+      ]
+    },
+    "dmg-f2fcf3b00662": {
+      "id_twierdzenia": "dmg-f2fcf3b00662",
+      "article_url": "https://demagog.org.pl/wypowiedzi/chiny-deklaruja-odchodzenie-od-wegla-jak-to-wyglada-w-praktyce/",
+      "published_at": "2023-04-07",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4269
+      ]
+    },
+    "dmg-f4d6ab4b5baa": {
+      "id_twierdzenia": "dmg-f4d6ab4b5baa",
+      "article_url": "https://demagog.org.pl/wypowiedzi/unia-europejska-a-chiny-kto-emituje-wiecej-dwutlenku-wegla/",
+      "published_at": "2023-03-14",
+      "archive_part": "wypowiedzi",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        4249
+      ]
+    },
+    "dmg-f6aab7418ffe": {
+      "id_twierdzenia": "dmg-f6aab7418ffe",
+      "article_url": "https://demagog.org.pl/fake_news/dentysci-w-sluzbie-nwo-teorie-spiskowe-teresy-garland/",
+      "published_at": "2023-06-01",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        8060
+      ]
+    },
+    "dmg-f7f9348cdac6": {
+      "id_twierdzenia": "dmg-f7f9348cdac6",
+      "article_url": "https://demagog.org.pl/fake_news/przemowienie-orbana-o-skandalach-unii-powraca-nieprawdziwa-historia/",
+      "published_at": "2026-02-06",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        10449
+      ]
+    },
+    "dmg-fb67b532c6cc": {
+      "id_twierdzenia": "dmg-fb67b532c6cc",
+      "article_url": "https://demagog.org.pl/fake_news/cala-prawda-o-who-uwazaj-na-falszywe-informacje-zawarte-w-filmie/",
+      "published_at": "2022-06-06",
+      "archive_part": "fake_news",
+      "archive_part_method": "explicit_archive_part",
+      "archive_line_numbers": [
+        6962,
+        6963,
+        6964,
+        6965,
+        6966
+      ]
+    }
+  },
+  "analyses": {
+    "archive_sections": {
+      "fake_news": {
+        "label": "analizy fałszywych treści",
+        "claim_ids": [
+          "dmg-056f2bb7def4",
+          "dmg-06bc274cb130",
+          "dmg-07670ec17bdf",
+          "dmg-0ba37dc58fa2",
+          "dmg-1421ae11e933",
+          "dmg-207c4d24590a",
+          "dmg-24761a8eef62",
+          "dmg-2652fc063161",
+          "dmg-2be7be73d72e",
+          "dmg-2d6e4f105b13",
+          "dmg-3040e452d29d",
+          "dmg-323ada7b94c9",
+          "dmg-36b3d48ca216",
+          "dmg-3ef66cc00456",
+          "dmg-46b406e4170d",
+          "dmg-4798de986629",
+          "dmg-4c132f42e887",
+          "dmg-4f1e955c0902",
+          "dmg-53a831c54046",
+          "dmg-688013cbb3a4",
+          "dmg-7a9b934d57b1",
+          "dmg-8af3da1071b2",
+          "dmg-91c9dc30fec9",
+          "dmg-93d2fbe56000",
+          "dmg-a1ffb0ce40e4",
+          "dmg-a57c38984be5",
+          "dmg-a5ed54db33be",
+          "dmg-a6adfb5c068d",
+          "dmg-a78e57c9e318",
+          "dmg-ab74fd3c837a",
+          "dmg-bbd9e7514f27",
+          "dmg-c9034522278f",
+          "dmg-d83e322f5aa7",
+          "dmg-e03a3a6085df",
+          "dmg-eb7bb2bfa43d",
+          "dmg-ede72ad8f861",
+          "dmg-f163307bf812",
+          "dmg-f6aab7418ffe",
+          "dmg-f7f9348cdac6",
+          "dmg-fb67b532c6cc"
+        ],
+        "n_claims": 40,
+        "n_article_groups": 40,
+        "hit20": {
+          "numerator": 27,
+          "denominator": 40,
+          "estimate": 0.675,
+          "status": "descriptive_only"
+        },
+        "configurations": {
+          "B-RAG": {
+            "overall_accuracy": {
+              "numerator": 21,
+              "denominator": 40,
+              "estimate": 0.525,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            },
+            "selective_accuracy": {
+              "numerator": 21,
+              "denominator": 23,
+              "estimate": 0.9130434782608695,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a5ed54db33be",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-eb7bb2bfa43d"
+              ],
+              "n_article_groups": 23
+            },
+            "abstention_rate": {
+              "numerator": 2,
+              "denominator": 40,
+              "estimate": 0.05,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            }
+          },
+          "B-LLM": {
+            "overall_accuracy": {
+              "numerator": 35,
+              "denominator": 40,
+              "estimate": 0.875,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            },
+            "selective_accuracy": {
+              "numerator": 35,
+              "denominator": 36,
+              "estimate": 0.9722222222222222,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 36
+            },
+            "abstention_rate": {
+              "numerator": 4,
+              "denominator": 40,
+              "estimate": 0.1,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            }
+          },
+          "G-RAG": {
+            "overall_accuracy": {
+              "numerator": 12,
+              "denominator": 40,
+              "estimate": 0.3,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            },
+            "selective_accuracy": {
+              "numerator": 12,
+              "denominator": 12,
+              "estimate": 1.0,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-207c4d24590a",
+                "dmg-2be7be73d72e",
+                "dmg-3040e452d29d",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-7a9b934d57b1",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-ab74fd3c837a"
+              ],
+              "n_article_groups": 12
+            },
+            "abstention_rate": {
+              "numerator": 28,
+              "denominator": 40,
+              "estimate": 0.7,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            }
+          },
+          "G-LLM": {
+            "overall_accuracy": {
+              "numerator": 31,
+              "denominator": 40,
+              "estimate": 0.775,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            },
+            "selective_accuracy": {
+              "numerator": 31,
+              "denominator": 32,
+              "estimate": 0.96875,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 32
+            },
+            "abstention_rate": {
+              "numerator": 8,
+              "denominator": 40,
+              "estimate": 0.2,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-056f2bb7def4",
+                "dmg-06bc274cb130",
+                "dmg-07670ec17bdf",
+                "dmg-0ba37dc58fa2",
+                "dmg-1421ae11e933",
+                "dmg-207c4d24590a",
+                "dmg-24761a8eef62",
+                "dmg-2652fc063161",
+                "dmg-2be7be73d72e",
+                "dmg-2d6e4f105b13",
+                "dmg-3040e452d29d",
+                "dmg-323ada7b94c9",
+                "dmg-36b3d48ca216",
+                "dmg-3ef66cc00456",
+                "dmg-46b406e4170d",
+                "dmg-4798de986629",
+                "dmg-4c132f42e887",
+                "dmg-4f1e955c0902",
+                "dmg-53a831c54046",
+                "dmg-688013cbb3a4",
+                "dmg-7a9b934d57b1",
+                "dmg-8af3da1071b2",
+                "dmg-91c9dc30fec9",
+                "dmg-93d2fbe56000",
+                "dmg-a1ffb0ce40e4",
+                "dmg-a57c38984be5",
+                "dmg-a5ed54db33be",
+                "dmg-a6adfb5c068d",
+                "dmg-a78e57c9e318",
+                "dmg-ab74fd3c837a",
+                "dmg-bbd9e7514f27",
+                "dmg-c9034522278f",
+                "dmg-d83e322f5aa7",
+                "dmg-e03a3a6085df",
+                "dmg-eb7bb2bfa43d",
+                "dmg-ede72ad8f861",
+                "dmg-f163307bf812",
+                "dmg-f6aab7418ffe",
+                "dmg-f7f9348cdac6",
+                "dmg-fb67b532c6cc"
+              ],
+              "n_article_groups": 40
+            }
+          }
+        }
+      },
+      "wypowiedzi": {
+        "label": "oceny wypowiedzi osób publicznych",
+        "claim_ids": [
+          "dmg-016fa9d7814b",
+          "dmg-08daf8865560",
+          "dmg-2425183e43c4",
+          "dmg-25a772e9ba7d",
+          "dmg-2603552c5ef0",
+          "dmg-27b4bbe2baf7",
+          "dmg-2852af5272ee",
+          "dmg-2c86ae0c2251",
+          "dmg-3d006a468d0e",
+          "dmg-42cbfffd7bae",
+          "dmg-4a4e15ccf7ff",
+          "dmg-4dca34316cd9",
+          "dmg-562eb508e36c",
+          "dmg-5643226a6ef8",
+          "dmg-62bf114bbfdf",
+          "dmg-69c7623a6f87",
+          "dmg-6d005ee52816",
+          "dmg-711959ae701e",
+          "dmg-8f21928a34d6",
+          "dmg-92c0b7accab7",
+          "dmg-aa7fc76b21cd",
+          "dmg-ae26f01beca7",
+          "dmg-af34f7d71a32",
+          "dmg-bdd55729c52b",
+          "dmg-bf98cc0f58c2",
+          "dmg-c120ba98df5a",
+          "dmg-c50373271b78",
+          "dmg-d421fd926ef4",
+          "dmg-dbd19a027d8b",
+          "dmg-dece76a99449",
+          "dmg-e16c3cca011a",
+          "dmg-e1e866aaa623",
+          "dmg-e39db0c9c71f",
+          "dmg-eb07212b7313",
+          "dmg-ede0a7d619ff",
+          "dmg-f2fcf3b00662",
+          "dmg-f4d6ab4b5baa"
+        ],
+        "n_claims": 37,
+        "n_article_groups": 37,
+        "hit20": {
+          "numerator": 13,
+          "denominator": 37,
+          "estimate": 0.35135135135135137,
+          "status": "descriptive_only"
+        },
+        "configurations": {
+          "B-RAG": {
+            "overall_accuracy": {
+              "numerator": 14,
+              "denominator": 37,
+              "estimate": 0.3783783783783784,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            },
+            "selective_accuracy": {
+              "numerator": 14,
+              "denominator": 24,
+              "estimate": 0.5833333333333334,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 24
+            },
+            "abstention_rate": {
+              "numerator": 9,
+              "denominator": 37,
+              "estimate": 0.24324324324324326,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            }
+          },
+          "B-LLM": {
+            "overall_accuracy": {
+              "numerator": 22,
+              "denominator": 37,
+              "estimate": 0.5945945945945946,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            },
+            "selective_accuracy": {
+              "numerator": 22,
+              "denominator": 35,
+              "estimate": 0.6285714285714286,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 35
+            },
+            "abstention_rate": {
+              "numerator": 2,
+              "denominator": 37,
+              "estimate": 0.05405405405405406,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            }
+          },
+          "G-RAG": {
+            "overall_accuracy": {
+              "numerator": 1,
+              "denominator": 37,
+              "estimate": 0.02702702702702703,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            },
+            "selective_accuracy": {
+              "numerator": 1,
+              "denominator": 5,
+              "estimate": null,
+              "status": "not_interpretable_n_below_10",
+              "claim_ids": [
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-c50373271b78",
+                "dmg-ede0a7d619ff",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 5
+            },
+            "abstention_rate": {
+              "numerator": 32,
+              "denominator": 37,
+              "estimate": 0.8648648648648649,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            }
+          },
+          "G-LLM": {
+            "overall_accuracy": {
+              "numerator": 17,
+              "denominator": 37,
+              "estimate": 0.4594594594594595,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            },
+            "selective_accuracy": {
+              "numerator": 17,
+              "denominator": 19,
+              "estimate": 0.8947368421052632,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2852af5272ee",
+                "dmg-3d006a468d0e",
+                "dmg-4a4e15ccf7ff",
+                "dmg-562eb508e36c",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-e16c3cca011a",
+                "dmg-ede0a7d619ff",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 19
+            },
+            "abstention_rate": {
+              "numerator": 18,
+              "denominator": 37,
+              "estimate": 0.4864864864864865,
+              "status": "descriptive_only",
+              "claim_ids": [
+                "dmg-016fa9d7814b",
+                "dmg-08daf8865560",
+                "dmg-2425183e43c4",
+                "dmg-25a772e9ba7d",
+                "dmg-2603552c5ef0",
+                "dmg-27b4bbe2baf7",
+                "dmg-2852af5272ee",
+                "dmg-2c86ae0c2251",
+                "dmg-3d006a468d0e",
+                "dmg-42cbfffd7bae",
+                "dmg-4a4e15ccf7ff",
+                "dmg-4dca34316cd9",
+                "dmg-562eb508e36c",
+                "dmg-5643226a6ef8",
+                "dmg-62bf114bbfdf",
+                "dmg-69c7623a6f87",
+                "dmg-6d005ee52816",
+                "dmg-711959ae701e",
+                "dmg-8f21928a34d6",
+                "dmg-92c0b7accab7",
+                "dmg-aa7fc76b21cd",
+                "dmg-ae26f01beca7",
+                "dmg-af34f7d71a32",
+                "dmg-bdd55729c52b",
+                "dmg-bf98cc0f58c2",
+                "dmg-c120ba98df5a",
+                "dmg-c50373271b78",
+                "dmg-d421fd926ef4",
+                "dmg-dbd19a027d8b",
+                "dmg-dece76a99449",
+                "dmg-e16c3cca011a",
+                "dmg-e1e866aaa623",
+                "dmg-e39db0c9c71f",
+                "dmg-eb07212b7313",
+                "dmg-ede0a7d619ff",
+                "dmg-f2fcf3b00662",
+                "dmg-f4d6ab4b5baa"
+              ],
+              "n_article_groups": 37
+            }
+          }
+        }
+      }
+    },
+    "exploratory_date_cohorts": {
+      "earlier": {
+        "ids": [
+          "dmg-62bf114bbfdf",
+          "dmg-69c7623a6f87",
+          "dmg-e39db0c9c71f",
+          "dmg-2425183e43c4",
+          "dmg-bdd55729c52b",
+          "dmg-dece76a99449",
+          "dmg-08daf8865560",
+          "dmg-c50373271b78",
+          "dmg-4dca34316cd9",
+          "dmg-42cbfffd7bae",
+          "dmg-016fa9d7814b",
+          "dmg-dbd19a027d8b",
+          "dmg-53a831c54046",
+          "dmg-4a4e15ccf7ff",
+          "dmg-eb07212b7313",
+          "dmg-27b4bbe2baf7",
+          "dmg-ab74fd3c837a",
+          "dmg-46b406e4170d",
+          "dmg-3040e452d29d",
+          "dmg-ede72ad8f861",
+          "dmg-323ada7b94c9",
+          "dmg-aa7fc76b21cd",
+          "dmg-207c4d24590a",
+          "dmg-2603552c5ef0",
+          "dmg-7a9b934d57b1",
+          "dmg-a1ffb0ce40e4",
+          "dmg-e1e866aaa623",
+          "dmg-711959ae701e",
+          "dmg-93d2fbe56000",
+          "dmg-fb67b532c6cc",
+          "dmg-25a772e9ba7d",
+          "dmg-06bc274cb130",
+          "dmg-4f1e955c0902",
+          "dmg-e16c3cca011a",
+          "dmg-24761a8eef62",
+          "dmg-3ef66cc00456",
+          "dmg-2be7be73d72e",
+          "dmg-8f21928a34d6"
+        ],
+        "numerator": 38,
+        "denominator": 77,
+        "date_min": "2020-03-03",
+        "date_max": "2022-10-26",
+        "n_article_groups": 38,
+        "reference_counts": {
+          "potwierdzone": 12,
+          "obalone": 26
+        },
+        "archive_counts": {
+          "wypowiedzi": 22,
+          "fake_news": 16
+        },
+        "accuracy": {
+          "B-LLM": {
+            "numerator": 25,
+            "denominator": 38,
+            "estimate": 0.6578947368421053,
+            "status": "descriptive_only",
+            "claim_ids": [
+              "dmg-016fa9d7814b",
+              "dmg-06bc274cb130",
+              "dmg-08daf8865560",
+              "dmg-207c4d24590a",
+              "dmg-2425183e43c4",
+              "dmg-24761a8eef62",
+              "dmg-25a772e9ba7d",
+              "dmg-2603552c5ef0",
+              "dmg-27b4bbe2baf7",
+              "dmg-2be7be73d72e",
+              "dmg-3040e452d29d",
+              "dmg-323ada7b94c9",
+              "dmg-3ef66cc00456",
+              "dmg-42cbfffd7bae",
+              "dmg-46b406e4170d",
+              "dmg-4a4e15ccf7ff",
+              "dmg-4dca34316cd9",
+              "dmg-4f1e955c0902",
+              "dmg-53a831c54046",
+              "dmg-62bf114bbfdf",
+              "dmg-69c7623a6f87",
+              "dmg-711959ae701e",
+              "dmg-7a9b934d57b1",
+              "dmg-8f21928a34d6",
+              "dmg-93d2fbe56000",
+              "dmg-a1ffb0ce40e4",
+              "dmg-aa7fc76b21cd",
+              "dmg-ab74fd3c837a",
+              "dmg-bdd55729c52b",
+              "dmg-c50373271b78",
+              "dmg-dbd19a027d8b",
+              "dmg-dece76a99449",
+              "dmg-e16c3cca011a",
+              "dmg-e1e866aaa623",
+              "dmg-e39db0c9c71f",
+              "dmg-eb07212b7313",
+              "dmg-ede72ad8f861",
+              "dmg-fb67b532c6cc"
+            ],
+            "n_article_groups": 38
+          },
+          "G-LLM": {
+            "numerator": 19,
+            "denominator": 38,
+            "estimate": 0.5,
+            "status": "descriptive_only",
+            "claim_ids": [
+              "dmg-016fa9d7814b",
+              "dmg-06bc274cb130",
+              "dmg-08daf8865560",
+              "dmg-207c4d24590a",
+              "dmg-2425183e43c4",
+              "dmg-24761a8eef62",
+              "dmg-25a772e9ba7d",
+              "dmg-2603552c5ef0",
+              "dmg-27b4bbe2baf7",
+              "dmg-2be7be73d72e",
+              "dmg-3040e452d29d",
+              "dmg-323ada7b94c9",
+              "dmg-3ef66cc00456",
+              "dmg-42cbfffd7bae",
+              "dmg-46b406e4170d",
+              "dmg-4a4e15ccf7ff",
+              "dmg-4dca34316cd9",
+              "dmg-4f1e955c0902",
+              "dmg-53a831c54046",
+              "dmg-62bf114bbfdf",
+              "dmg-69c7623a6f87",
+              "dmg-711959ae701e",
+              "dmg-7a9b934d57b1",
+              "dmg-8f21928a34d6",
+              "dmg-93d2fbe56000",
+              "dmg-a1ffb0ce40e4",
+              "dmg-aa7fc76b21cd",
+              "dmg-ab74fd3c837a",
+              "dmg-bdd55729c52b",
+              "dmg-c50373271b78",
+              "dmg-dbd19a027d8b",
+              "dmg-dece76a99449",
+              "dmg-e16c3cca011a",
+              "dmg-e1e866aaa623",
+              "dmg-e39db0c9c71f",
+              "dmg-eb07212b7313",
+              "dmg-ede72ad8f861",
+              "dmg-fb67b532c6cc"
+            ],
+            "n_article_groups": 38
+          }
+        }
+      },
+      "later": {
+        "ids": [
+          "dmg-07670ec17bdf",
+          "dmg-ede0a7d619ff",
+          "dmg-d83e322f5aa7",
+          "dmg-f4d6ab4b5baa",
+          "dmg-f2fcf3b00662",
+          "dmg-91c9dc30fec9",
+          "dmg-92c0b7accab7",
+          "dmg-d421fd926ef4",
+          "dmg-f163307bf812",
+          "dmg-f6aab7418ffe",
+          "dmg-3d006a468d0e",
+          "dmg-a5ed54db33be",
+          "dmg-a57c38984be5",
+          "dmg-8af3da1071b2",
+          "dmg-2652fc063161",
+          "dmg-688013cbb3a4",
+          "dmg-5643226a6ef8",
+          "dmg-ae26f01beca7",
+          "dmg-2852af5272ee",
+          "dmg-eb7bb2bfa43d",
+          "dmg-562eb508e36c",
+          "dmg-1421ae11e933",
+          "dmg-0ba37dc58fa2",
+          "dmg-4798de986629",
+          "dmg-6d005ee52816",
+          "dmg-2d6e4f105b13",
+          "dmg-2c86ae0c2251",
+          "dmg-c120ba98df5a",
+          "dmg-36b3d48ca216",
+          "dmg-4c132f42e887",
+          "dmg-bbd9e7514f27",
+          "dmg-a78e57c9e318",
+          "dmg-e03a3a6085df",
+          "dmg-c9034522278f",
+          "dmg-f7f9348cdac6",
+          "dmg-af34f7d71a32",
+          "dmg-a6adfb5c068d",
+          "dmg-bf98cc0f58c2",
+          "dmg-056f2bb7def4"
+        ],
+        "numerator": 39,
+        "denominator": 77,
+        "date_min": "2022-11-21",
+        "date_max": "2026-09-01",
+        "n_article_groups": 39,
+        "reference_counts": {
+          "obalone": 33,
+          "potwierdzone": 6
+        },
+        "archive_counts": {
+          "fake_news": 24,
+          "wypowiedzi": 15
+        },
+        "accuracy": {
+          "B-LLM": {
+            "numerator": 32,
+            "denominator": 39,
+            "estimate": 0.8205128205128205,
+            "status": "descriptive_only",
+            "claim_ids": [
+              "dmg-056f2bb7def4",
+              "dmg-07670ec17bdf",
+              "dmg-0ba37dc58fa2",
+              "dmg-1421ae11e933",
+              "dmg-2652fc063161",
+              "dmg-2852af5272ee",
+              "dmg-2c86ae0c2251",
+              "dmg-2d6e4f105b13",
+              "dmg-36b3d48ca216",
+              "dmg-3d006a468d0e",
+              "dmg-4798de986629",
+              "dmg-4c132f42e887",
+              "dmg-562eb508e36c",
+              "dmg-5643226a6ef8",
+              "dmg-688013cbb3a4",
+              "dmg-6d005ee52816",
+              "dmg-8af3da1071b2",
+              "dmg-91c9dc30fec9",
+              "dmg-92c0b7accab7",
+              "dmg-a57c38984be5",
+              "dmg-a5ed54db33be",
+              "dmg-a6adfb5c068d",
+              "dmg-a78e57c9e318",
+              "dmg-ae26f01beca7",
+              "dmg-af34f7d71a32",
+              "dmg-bbd9e7514f27",
+              "dmg-bf98cc0f58c2",
+              "dmg-c120ba98df5a",
+              "dmg-c9034522278f",
+              "dmg-d421fd926ef4",
+              "dmg-d83e322f5aa7",
+              "dmg-e03a3a6085df",
+              "dmg-eb7bb2bfa43d",
+              "dmg-ede0a7d619ff",
+              "dmg-f163307bf812",
+              "dmg-f2fcf3b00662",
+              "dmg-f4d6ab4b5baa",
+              "dmg-f6aab7418ffe",
+              "dmg-f7f9348cdac6"
+            ],
+            "n_article_groups": 39
+          },
+          "G-LLM": {
+            "numerator": 29,
+            "denominator": 39,
+            "estimate": 0.7435897435897436,
+            "status": "descriptive_only",
+            "claim_ids": [
+              "dmg-056f2bb7def4",
+              "dmg-07670ec17bdf",
+              "dmg-0ba37dc58fa2",
+              "dmg-1421ae11e933",
+              "dmg-2652fc063161",
+              "dmg-2852af5272ee",
+              "dmg-2c86ae0c2251",
+              "dmg-2d6e4f105b13",
+              "dmg-36b3d48ca216",
+              "dmg-3d006a468d0e",
+              "dmg-4798de986629",
+              "dmg-4c132f42e887",
+              "dmg-562eb508e36c",
+              "dmg-5643226a6ef8",
+              "dmg-688013cbb3a4",
+              "dmg-6d005ee52816",
+              "dmg-8af3da1071b2",
+              "dmg-91c9dc30fec9",
+              "dmg-92c0b7accab7",
+              "dmg-a57c38984be5",
+              "dmg-a5ed54db33be",
+              "dmg-a6adfb5c068d",
+              "dmg-a78e57c9e318",
+              "dmg-ae26f01beca7",
+              "dmg-af34f7d71a32",
+              "dmg-bbd9e7514f27",
+              "dmg-bf98cc0f58c2",
+              "dmg-c120ba98df5a",
+              "dmg-c9034522278f",
+              "dmg-d421fd926ef4",
+              "dmg-d83e322f5aa7",
+              "dmg-e03a3a6085df",
+              "dmg-eb7bb2bfa43d",
+              "dmg-ede0a7d619ff",
+              "dmg-f163307bf812",
+              "dmg-f2fcf3b00662",
+              "dmg-f4d6ab4b5baa",
+              "dmg-f6aab7418ffe",
+              "dmg-f7f9348cdac6"
+            ],
+            "n_article_groups": 39
+          }
+        }
+      }
+    }
+  },
+  "date_cohort_rule": "minimize abs(2*n_earlier-N) over distinct-date boundaries; earliest boundary breaks ties",
+  "metadata_join": "exact plan.grupa == archive.url; page metadata must agree across all matching source rows",
+  "low_denominator_cutoff": 10,
+  "significance_tests": false,
+  "bootstrap": false,
+  "unrecovered_fields": [
+    "source_categories",
+    "temporal_stability"
+  ],
+  "inputs": {
+    "config/ewaluacja_testowa.yaml": {
+      "sha256": "783ce637a6e4be66735f962cdcc1c67e5e3e3d97928a9cf5ed2fcc9660dab0e2",
+      "bytes": 2186
+    },
+    "data/corpus/demagog_records.jsonl": {
+      "sha256": "06ff54c3baf2a517d9123097666e11309be7cca1fbf1d07df8160e5147da8f72",
+      "bytes": 102031591
+    },
+    "data/eval/twierdzenia_testowe.jsonl": {
+      "sha256": "78df9db5a4b1538fd9b94f32247b87667b29fe230ecc5e3ead41ece36a75b9c2",
+      "bytes": 37899
+    },
+    "data/reports/sedzia-koncowe-20260914/report.json": {
+      "sha256": "ede6f51972a0cf106cfb4caf492a69455b380980424082de2be49fe2feef565f",
+      "bytes": 853926
+    },
+    "data/evidence/dowody-testowy-001.jsonl": {
+      "sha256": "8abf39b98e543298dc1f1c058f8e7e3b8fb70b4e30827c8860fdf494594741ed",
+      "bytes": 2699339
+    },
+    "data/runs/sedzia-hit-testowy-001.jsonl": {
+      "sha256": "dce3e51567fb3277b6f36fc21e1efb2e4bbc4614ef815a90f53841a7801e92bd",
+      "bytes": 5222542
+    },
+    "data/runs/testowy-b-rag-001.jsonl": {
+      "sha256": "c4dac68f15f45047ba66cead25b71cda2f64bd56fddf1ef6f448ab807549b8fd",
+      "bytes": 4044004
+    },
+    "data/runs/testowy-b-llm-001.jsonl": {
+      "sha256": "631febd0f105c6f58a4165d99552fc9f9306186952d1d379d6cb6d750aa562a3",
+      "bytes": 817867
+    },
+    "data/runs/testowy-g-rag-001.jsonl": {
+      "sha256": "b47ec47fa5bfb42b14e8fe8b1616175131a5db487858308f0f67590f7c055ece",
+      "bytes": 3661942
+    },
+    "data/runs/testowy-g-llm-001.jsonl": {
+      "sha256": "36563c75b070218c76544b51de9663c20fccae4cc0414b6ff1f8b0c60dad6731",
+      "bytes": 858134
+    },
+    "src/evaluation/diagnostyka_archiwum.py": {
+      "sha256": "087aa990a337c17f7d5aeb16fff13f2225d4466da1203c3c7f4209baeebe5547",
+      "bytes": 20025
+    },
+    "src/corpus/demagog.py": {
+      "sha256": "26c781fc609366829623387571b1bc6124d5941c7ac7bfc802b7980e782b5bba",
+      "bytes": 31870
+    },
+    "src/evaluation/werdykty_koncowe.py": {
+      "sha256": "b09b5357c09c371e5ad9940b756296709ffb6f024ea4f103176ca6ccb5efbfcc",
+      "bytes": 29944
+    },
+    "src/evaluation/metryki.py": {
+      "sha256": "d9d602d98174cd6fe611930911701682599bcc39f429f596e5d011eb6dea96b6",
+      "bytes": 15043
+    },
+    "src/evaluation/dzienniki.py": {
+      "sha256": "3b6dd6450940bf2518c98da9ce944d4f81773dc73c65679467d9fdcc84d6bdf5",
+      "bytes": 14364
+    }
+  }
+}

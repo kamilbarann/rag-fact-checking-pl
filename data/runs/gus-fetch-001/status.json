@@ -1,0 +1,9 @@
+{
+  "run_id": "gus-fetch-001",
+  "runner_pid": 85960,
+  "stage": "fetch",
+  "state": "stopped_to_apply_publication_year_floor",
+  "child_pid": 85962,
+  "updated_at": "2026-09-06T16:41:02.610179+00:00",
+  "caffeinate_pid": 85961
+}

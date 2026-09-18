@@ -1,0 +1,24 @@
+# Przebieg kontrolny od konca do konca. Dziesiec twierdzen z pilotazu.
+#
+# Nie jest to przebieg ewaluacyjny i nie liczy sie na nim zadnej metryki.
+# Sprawdza wylacznie, czy lancuch sie nie rwie i czy dziennik zapisuje
+# wszystkie pola. Jakosc werdyktow nie jest tu przedmiotem oceny.
+run_id: kontrolny-v2-001
+configuration_name: B-RAG
+generation_config: config/generation_kontrolny_v2.yaml
+claims_file: data/runs/kontrolny-wejscie.jsonl
+journal: data/runs/kontrolny-v2-001.jsonl
+corpus:
+  version: development-unfrozen
+  manifest_sha256: null
+retrieval:
+  enabled: true
+  backend_id: qdrant-server-hnsw-m16-ef128
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  # Historyczny przebieg diagnostyczny na zywym indeksie, sprzed pliku
+  # dowodow. Konfiguracje porownawcze tab. 2.3 wskazuja plik dowodow.
+  dowody: null
+  dowody_sha256: null
+  wariant: gesty_reranking

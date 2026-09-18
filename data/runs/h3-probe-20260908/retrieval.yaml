@@ -1,0 +1,12 @@
+do_promptu: 5
+hnsw_ef: 128
+kolekcja: korpus
+max_fragmentow_z_dokumentu: 2
+pula_kandydatow: 20
+reranking:
+  max_dlugosc_pary: 1024
+  model: BAAI/bge-reranker-v2-m3
+  partia: 8
+serwer: http://127.0.0.1:6333
+twierdzenia: data/pilot/probka_30.csv
+urzadzenie: mps

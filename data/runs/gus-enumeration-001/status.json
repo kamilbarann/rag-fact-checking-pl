@@ -1,0 +1,10 @@
+{
+  "run_id": "gus-enumeration-001",
+  "runner_pid": 23038,
+  "stage": "enumerate",
+  "state": "complete",
+  "child_pid": 23040,
+  "updated_at": "2026-09-06T13:04:58.289862+00:00",
+  "caffeinate_pid": 23039,
+  "exit_code": 0
+}

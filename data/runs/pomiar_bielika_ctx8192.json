@@ -1,0 +1,123 @@
+{
+  "model": "hf.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF:Q4_K_M",
+  "prompt_sha256": "350df20a2ff04f87c48e566c630946d676b87d152c9b8447ad7ce21144b2c34e",
+  "limit_tokenow": 512,
+  "warianty": [
+    {
+      "nazwa": "wybrane ustawienia",
+      "ustawienia": {
+        "num_ctx": 8192
+      },
+      "wywolania": [
+        {
+          "id_twierdzenia": "dmg-8fc390f42d9c",
+          "znakow_promptu": 8082,
+          "tokenow_promptu": 3398,
+          "tokenow_odpowiedzi": 186,
+          "ladowanie_sekundy": 4.57,
+          "prompt_tok_s": 110.12,
+          "generowanie_tok_s": 12.66,
+          "sciana_sekundy": 50.15
+        },
+        {
+          "id_twierdzenia": "dmg-d045519d30fe",
+          "znakow_promptu": 7348,
+          "tokenow_promptu": 3125,
+          "tokenow_odpowiedzi": 203,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 117.55,
+          "generowanie_tok_s": 13.17,
+          "sciana_sekundy": 42.17
+        },
+        {
+          "id_twierdzenia": "dmg-872b6041c51a",
+          "znakow_promptu": 8810,
+          "tokenow_promptu": 3655,
+          "tokenow_odpowiedzi": 138,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 96.98,
+          "generowanie_tok_s": 10.45,
+          "sciana_sekundy": 51.06
+        },
+        {
+          "id_twierdzenia": "dmg-f83046e70ea0",
+          "znakow_promptu": 9687,
+          "tokenow_promptu": 4647,
+          "tokenow_odpowiedzi": 241,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 86.65,
+          "generowanie_tok_s": 9.81,
+          "sciana_sekundy": 78.43
+        },
+        {
+          "id_twierdzenia": "dmg-9a6965258be5",
+          "znakow_promptu": 10141,
+          "tokenow_promptu": 4371,
+          "tokenow_odpowiedzi": 142,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 88.45,
+          "generowanie_tok_s": 9.8,
+          "sciana_sekundy": 64.34
+        },
+        {
+          "id_twierdzenia": "dmg-dd18a03a12a0",
+          "znakow_promptu": 6611,
+          "tokenow_promptu": 2790,
+          "tokenow_odpowiedzi": 176,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 94.88,
+          "generowanie_tok_s": 10.13,
+          "sciana_sekundy": 47.09
+        },
+        {
+          "id_twierdzenia": "dmg-8330687b1eec",
+          "znakow_promptu": 9433,
+          "tokenow_promptu": 4827,
+          "tokenow_odpowiedzi": 231,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 82.48,
+          "generowanie_tok_s": 9.21,
+          "sciana_sekundy": 83.81
+        },
+        {
+          "id_twierdzenia": "dmg-3e7c990e8afd",
+          "znakow_promptu": 9398,
+          "tokenow_promptu": 4524,
+          "tokenow_odpowiedzi": 200,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 85.53,
+          "generowanie_tok_s": 9.51,
+          "sciana_sekundy": 74.31
+        },
+        {
+          "id_twierdzenia": "dmg-143d17d4ea49",
+          "znakow_promptu": 6761,
+          "tokenow_promptu": 2917,
+          "tokenow_odpowiedzi": 181,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 93.47,
+          "generowanie_tok_s": 9.91,
+          "sciana_sekundy": 49.86
+        },
+        {
+          "id_twierdzenia": "dmg-cbf11348555d",
+          "znakow_promptu": 8288,
+          "tokenow_promptu": 3627,
+          "tokenow_odpowiedzi": 123,
+          "ladowanie_sekundy": 0.0,
+          "prompt_tok_s": 89.64,
+          "generowanie_tok_s": 9.97,
+          "sciana_sekundy": 53.12
+        }
+      ],
+      "ladowanie_sekundy": 4.57,
+      "prompt_tok_s": 91.555,
+      "generowanie_tok_s": 9.940000000000001,
+      "sciana_sekundy": 52.09,
+      "okno": 8192,
+      "miesci_sie": true,
+      "najdluzszy_prompt": 4827,
+      "najdluzsza_odpowiedz": 241
+    }
+  ]
+}

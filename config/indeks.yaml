@@ -1,0 +1,24 @@
+# Parametry indeksu wektorowego, za sekcja 3.2.2 specyfikacji.
+#
+# Tryb lokalny klienta Qdranta NIE buduje indeksu HNSW: odpowiada na kazde
+# zapytanie pelnym przegladem kolekcji i ignoruje SearchParams. Ponizsze
+# parametry maja znaczenie wylacznie wtedy, gdy kolekcja stoi na serwerze.
+# Przebieg testowy i pomiar przyblizenia ida na serwerze.
+
+kolekcja: "korpus"
+wymiar: 1024
+miara: "Cosine"
+
+# "Pozostawilem domyslne parametry tej struktury, czyli szesnascie polaczen
+# na wierzcholek i sto kandydatow rozpatrywanych przy budowie indeksu"
+hnsw:
+  m: 16
+  ef_construct: 100
+
+# "a liczbe kandydatow rozpatrywanych przy wyszukiwaniu ustawilem na sto
+# dwadziescia osiem"
+wyszukiwanie:
+  hnsw_ef: 128
+
+# Adres serwera uzywany przy wczytywaniu eksportu i przy pomiarach.
+serwer: "http://127.0.0.1:6333"

@@ -1,0 +1,37 @@
+  gus: 98 documents, 10 discovery pages, exhausted
+  PDF inventory: 25 HTML inspected, 129 pending, 29 PDF URLs, 0 errors
+  PDF inventory: 50 HTML inspected, 203 pending, 77 PDF URLs, 0 errors
+  PDF inventory: 75 HTML inspected, 666 pending, 123 PDF URLs, 0 errors
+  PDF inventory: 100 HTML inspected, 766 pending, 145 PDF URLs, 0 errors
+  PDF inventory: 125 HTML inspected, 741 pending, 170 PDF URLs, 0 errors
+  PDF inventory: 150 HTML inspected, 716 pending, 190 PDF URLs, 0 errors
+  PDF inventory: 175 HTML inspected, 691 pending, 215 PDF URLs, 0 errors
+  PDF inventory: 200 HTML inspected, 666 pending, 240 PDF URLs, 0 errors
+  PDF inventory: 225 HTML inspected, 641 pending, 265 PDF URLs, 0 errors
+  PDF inventory: 250 HTML inspected, 616 pending, 290 PDF URLs, 0 errors
+  PDF inventory: 275 HTML inspected, 591 pending, 315 PDF URLs, 0 errors
+  PDF inventory: 300 HTML inspected, 566 pending, 340 PDF URLs, 0 errors
+  PDF inventory: 325 HTML inspected, 541 pending, 365 PDF URLs, 0 errors
+  PDF inventory: 350 HTML inspected, 516 pending, 390 PDF URLs, 0 errors
+  PDF inventory: 375 HTML inspected, 491 pending, 415 PDF URLs, 0 errors
+  PDF inventory: 400 HTML inspected, 466 pending, 440 PDF URLs, 0 errors
+  PDF inventory: 425 HTML inspected, 441 pending, 465 PDF URLs, 0 errors
+  PDF inventory: 450 HTML inspected, 416 pending, 490 PDF URLs, 0 errors
+  PDF inventory: 475 HTML inspected, 391 pending, 515 PDF URLs, 0 errors
+  PDF inventory: 500 HTML inspected, 366 pending, 540 PDF URLs, 0 errors
+  PDF inventory: 525 HTML inspected, 341 pending, 565 PDF URLs, 0 errors
+  PDF inventory: 550 HTML inspected, 316 pending, 591 PDF URLs, 0 errors
+  PDF inventory: 575 HTML inspected, 292 pending, 616 PDF URLs, 0 errors
+  PDF inventory: 600 HTML inspected, 267 pending, 641 PDF URLs, 0 errors
+  PDF inventory: 625 HTML inspected, 242 pending, 662 PDF URLs, 0 errors
+  PDF inventory: 650 HTML inspected, 217 pending, 687 PDF URLs, 0 errors
+  !! PDF inventory: {'url': 'https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/ze-wzgledu-na-termin-dostepnosci-danych-dotyczacych-systemu-wag-dane-dostepne-sa-w-marcu-wstepny-eksperymentalny-szybki-szacunek-cen-konsumpcyjnych-nie-bedzie-publikowany-,8,26.html', 'error': 'HTTPError: 404 Client Error: Not Found for url: https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/ze-wzgledu-na-termin-dostepnosci-danych-dotyczacych-systemu-wag-dane-dostepne-sa-w-marcu-wstepny-eksperymentalny-szybki-szacunek-cen-konsumpcyjnych-nie-bedzie-publikowany-,8,26.html'}
+  PDF inventory: 674 HTML inspected, 192 pending, 711 PDF URLs, 1 errors
+  PDF inventory: 699 HTML inspected, 167 pending, 736 PDF URLs, 1 errors
+  PDF inventory: 724 HTML inspected, 142 pending, 761 PDF URLs, 1 errors
+  PDF inventory: 749 HTML inspected, 117 pending, 786 PDF URLs, 1 errors
+  PDF inventory: 774 HTML inspected, 92 pending, 811 PDF URLs, 1 errors
+  PDF inventory: 799 HTML inspected, 67 pending, 836 PDF URLs, 1 errors
+  PDF inventory: 824 HTML inspected, 42 pending, 854 PDF URLs, 1 errors
+  PDF inventory: 849 HTML inspected, 17 pending, 879 PDF URLs, 1 errors
+Enumeration 2026-09-06: 861 URLs -> data/corpus/gus-dated/gov_urls.jsonl

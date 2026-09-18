@@ -1,0 +1,509 @@
+{
+  "task": "wiernosc",
+  "planned_count": 3,
+  "complete": true,
+  "configurations": {
+    "B-RAG": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-d045519d30fe",
+            "dmg-f83046e70ea0"
+          ],
+          "structural_error": [
+            "dmg-872b6041c51a"
+          ],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "missing_judgement_ids": [],
+      "observations": {
+        "bez_tresci_nieuzrodlowionych": {
+          "dmg-d045519d30fe": true,
+          "dmg-f83046e70ea0": true
+        },
+        "cytowania_poprawne": {
+          "dmg-d045519d30fe": true,
+          "dmg-f83046e70ea0": false
+        }
+      },
+      "structural_errors_without_justification": [
+        "dmg-872b6041c51a"
+      ],
+      "no_citations_ids": [],
+      "metrics": {
+        "bez_tresci_nieuzrodlowionych": {
+          "estimate": 1.0,
+          "n_claims": 2,
+          "n_groups": 2,
+          "intervals": {
+            "classical": {
+              "estimate": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 2,
+              "claim_ids": [
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "claim",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": null,
+              "group_members": null
+            },
+            "grouped": {
+              "estimate": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 2,
+              "claim_ids": [
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "article_url",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": 2,
+              "group_members": {
+                "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/": [
+                  "dmg-d045519d30fe"
+                ],
+                "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/": [
+                  "dmg-f83046e70ea0"
+                ]
+              }
+            }
+          },
+          "status": "complete"
+        },
+        "cytowania_poprawne": {
+          "estimate": 0.5,
+          "n_claims": 2,
+          "n_groups": 2,
+          "intervals": {
+            "classical": {
+              "estimate": 0.5,
+              "ci_low": 0.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 2,
+              "claim_ids": [
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "claim",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": null,
+              "group_members": null
+            },
+            "grouped": {
+              "estimate": 0.5,
+              "ci_low": 0.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 2,
+              "claim_ids": [
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "article_url",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": 2,
+              "group_members": {
+                "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/": [
+                  "dmg-d045519d30fe"
+                ],
+                "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/": [
+                  "dmg-f83046e70ea0"
+                ]
+              }
+            }
+          },
+          "status": "complete"
+        }
+      }
+    },
+    "G-RAG": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-d045519d30fe",
+            "dmg-f83046e70ea0"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "missing_judgement_ids": [],
+      "observations": {
+        "bez_tresci_nieuzrodlowionych": {
+          "dmg-d045519d30fe": true,
+          "dmg-872b6041c51a": true,
+          "dmg-f83046e70ea0": true
+        },
+        "cytowania_poprawne": {
+          "dmg-d045519d30fe": true,
+          "dmg-872b6041c51a": true,
+          "dmg-f83046e70ea0": true
+        }
+      },
+      "structural_errors_without_justification": [],
+      "no_citations_ids": [],
+      "metrics": {
+        "bez_tresci_nieuzrodlowionych": {
+          "estimate": 1.0,
+          "n_claims": 3,
+          "n_groups": 3,
+          "intervals": {
+            "classical": {
+              "estimate": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 3,
+              "claim_ids": [
+                "dmg-872b6041c51a",
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "claim",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": null,
+              "group_members": null
+            },
+            "grouped": {
+              "estimate": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 3,
+              "claim_ids": [
+                "dmg-872b6041c51a",
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "article_url",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": 3,
+              "group_members": {
+                "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/": [
+                  "dmg-d045519d30fe"
+                ],
+                "https://demagog.org.pl/fake_news/wygenerowane-wybuchy-i-wyjete-z-kontekstu-filmy-fake-newsy-o-iranie-nie-ustaja/": [
+                  "dmg-872b6041c51a"
+                ],
+                "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/": [
+                  "dmg-f83046e70ea0"
+                ]
+              }
+            }
+          },
+          "status": "complete"
+        },
+        "cytowania_poprawne": {
+          "estimate": 1.0,
+          "n_claims": 3,
+          "n_groups": 3,
+          "intervals": {
+            "classical": {
+              "estimate": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 3,
+              "claim_ids": [
+                "dmg-872b6041c51a",
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "claim",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": null,
+              "group_members": null
+            },
+            "grouped": {
+              "estimate": 1.0,
+              "ci_low": 1.0,
+              "ci_high": 1.0,
+              "status": "ok",
+              "n_claims": 3,
+              "claim_ids": [
+                "dmg-872b6041c51a",
+                "dmg-d045519d30fe",
+                "dmg-f83046e70ea0"
+              ],
+              "paired": false,
+              "contrast": null,
+              "n_resamples": 10000,
+              "valid_resamples": 10000,
+              "undefined_resamples": 0,
+              "confidence_level": 0.95,
+              "seed": 42,
+              "python_version": "3.14.2",
+              "method": "percentile",
+              "quantile_method": "linear",
+              "resampling_unit": "article_url",
+              "rng": "random.Random/MT19937/randrange",
+              "n_groups": 3,
+              "group_members": {
+                "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/": [
+                  "dmg-d045519d30fe"
+                ],
+                "https://demagog.org.pl/fake_news/wygenerowane-wybuchy-i-wyjete-z-kontekstu-filmy-fake-newsy-o-iranie-nie-ustaja/": [
+                  "dmg-872b6041c51a"
+                ],
+                "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/": [
+                  "dmg-f83046e70ea0"
+                ]
+              }
+            }
+          },
+          "status": "complete"
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "a": "B-RAG",
+      "b": "G-RAG",
+      "aspect": "bez_tresci_nieuzrodlowionych",
+      "role": "exploratory",
+      "contrast": "A - B",
+      "status": "not_paired_different_or_empty_applicable_sets",
+      "intervals": null,
+      "only_a": [],
+      "only_b": [
+        "dmg-872b6041c51a"
+      ]
+    },
+    {
+      "a": "B-RAG",
+      "b": "G-RAG",
+      "aspect": "cytowania_poprawne",
+      "role": "exploratory",
+      "contrast": "A - B",
+      "status": "not_paired_different_or_empty_applicable_sets",
+      "intervals": null,
+      "only_a": [],
+      "only_b": [
+        "dmg-872b6041c51a"
+      ]
+    }
+  ],
+  "judge_coverage": {
+    "missing_ids": [],
+    "error_ids": [],
+    "complete": true
+  },
+  "part": "pilotaz_techniczny_C",
+  "provenance": {
+    "created_at": "2026-09-10T17:27:20.020787+00:00",
+    "config": {
+      "czesc": "pilotaz_techniczny_C",
+      "konfiguracja_zamrozona": false,
+      "twierdzenia": "data/runs/proba-c-binarna-20260910/twierdzenia.jsonl",
+      "rekordy": "data/corpus/demagog_records.jsonl",
+      "sedzia": {
+        "dostawca": "google",
+        "nazwa": "gemini-2.5-flash",
+        "temperatura": 0,
+        "max_tokenow": 12000
+      },
+      "odstep_sekund": 0.2,
+      "odstep_po_limicie": 30,
+      "statystyka": "config/statystyka.yaml",
+      "raporty": {
+        "werdykty": "data/reports/proba-c-binarna-20260910/sedzia-12000/werdykty",
+        "hit": "data/reports/proba-c-binarna-20260910/sedzia-12000/hit",
+        "wiernosc": "data/reports/proba-c-binarna-20260910/sedzia-12000/wiernosc"
+      },
+      "zadania": {
+        "hit": {
+          "id_przebiegu": "proba-c-binarna-20260910-sedzia-hit-12000",
+          "prompt": "prompts/sedzia_hit_v1.md",
+          "wejscie": "data/evidence/dowody-proba-c-binarna-20260910.jsonl",
+          "dziennik": "data/runs/proba-c-binarna-20260910/sedzia-hit-12000.jsonl",
+          "fragmentow_na_wywolanie": 5
+        },
+        "wiernosc": {
+          "id_przebiegu": "proba-c-binarna-20260910-sedzia-wiernosc-12000",
+          "prompt": "prompts/sedzia_wiernosc_v1.md",
+          "dziennik": "data/runs/proba-c-binarna-20260910/sedzia-wiernosc-12000.jsonl",
+          "konfiguracje": [
+            "B-RAG",
+            "G-RAG"
+          ]
+        }
+      },
+      "konfiguracje": {
+        "B-RAG": {
+          "dziennik": "data/runs/proba-c-binarna-20260910/b_rag.jsonl",
+          "id_przebiegu": "proba-c-binarna-20260910-b_rag",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c_binarna/przebieg_b_rag.yaml",
+          "dowody": "data/evidence/dowody-proba-c-binarna-20260910.jsonl"
+        },
+        "B-LLM": {
+          "dziennik": "data/runs/proba-c-binarna-20260910/b_llm.jsonl",
+          "id_przebiegu": "proba-c-binarna-20260910-b_llm",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c_binarna/przebieg_b_llm.yaml",
+          "dowody": null
+        },
+        "G-RAG": {
+          "dziennik": "data/runs/proba-c-binarna-20260910/g_rag.jsonl",
+          "id_przebiegu": "proba-c-binarna-20260910-g_rag",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c_binarna/przebieg_g_rag.yaml",
+          "dowody": "data/evidence/dowody-proba-c-binarna-20260910.jsonl"
+        },
+        "G-LLM": {
+          "dziennik": "data/runs/proba-c-binarna-20260910/g_llm.jsonl",
+          "id_przebiegu": "proba-c-binarna-20260910-g_llm",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c_binarna/przebieg_g_llm.yaml",
+          "dowody": null
+        }
+      },
+      "porownanie_glowne": [
+        "B-RAG",
+        "B-LLM"
+      ]
+    },
+    "git_commit": "79ef82cfe16354aa73d269d09c2329a4823c90a6",
+    "inputs_sha256": {
+      "config/proba_c_binarna/przebieg_b_llm.yaml": "f54bcffd11616fb5825f3db5067204a5529418364d8bdfa0044a2217ffad6416",
+      "config/proba_c_binarna/przebieg_b_rag.yaml": "36032432fffa61ccb3201590982f564b891f884bcacb878e48277d95701e7f3a",
+      "config/proba_c_binarna/przebieg_g_llm.yaml": "1b47a858daad245b37097b8a467a9163c46869f1c845821fa250eaf6f818872b",
+      "config/proba_c_binarna/przebieg_g_rag.yaml": "2a51d65c7cfab3ba19807dd3c4a75523f7868da23b14eecd7576bb8b685ff042",
+      "config/statystyka.yaml": "94b7f85ca9dbaa86bc0f1a3ea881e9b4685a594af77d52a607561a10495a885d",
+      "data/corpus/demagog_records.jsonl": "06ff54c3baf2a517d9123097666e11309be7cca1fbf1d07df8160e5147da8f72",
+      "data/evidence/dowody-proba-c-binarna-20260910.jsonl": "439bb8aff1598260b5aeb51971a70976b1c5f31e54cc349b19f33bde9f0e1a9a",
+      "data/runs/proba-c-binarna-20260910/b_llm.jsonl": "9e48ccffef0c11dd485bd1a495becbd2d7475cd5e58c28bb7c70e0608c8e82a2",
+      "data/runs/proba-c-binarna-20260910/b_rag.jsonl": "a41e1702300d945f898933569e197469deb2cce486569e980a7ab401772a2597",
+      "data/runs/proba-c-binarna-20260910/g_llm.jsonl": "0b35e89a9b947c57bfb6dea45afbe2f396daeeb1066d48400bd6389e1df3f0d3",
+      "data/runs/proba-c-binarna-20260910/g_rag.jsonl": "a96c15535577fa59f3cfdf5db72e809771b43850a59d33e5ae60322c2004e01b",
+      "data/runs/proba-c-binarna-20260910/sedzia-hit-12000.jsonl": "c2765afcf64561f395a050de173a128746c972a652eb302a53310e05eb4fafbf",
+      "data/runs/proba-c-binarna-20260910/sedzia-wiernosc-12000.jsonl": "53eddf7966aedb9c17e01a236bc92eb88b940dca48b40e11cec9f4ae7f740fef",
+      "data/runs/proba-c-binarna-20260910/twierdzenia.jsonl": "9ed0a7b2890f858a87d612120d7e25f03dca28dd0a1768d5c2d30c23434ecb04",
+      "prompts/sedzia_hit_v1.md": "d6b6b06f6de5552b4a03ca3a49e55a5ceac1b25b4ddcd07a40424f78b1e65de5",
+      "prompts/sedzia_wiernosc_v1.md": "3e23a497702901a69e3e20c97d6f81a0cf2ef4a04d8c1d77a5bd4c5b5f27d6bf"
+    },
+    "source_sha256": {
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/audyt_zbioru.py": "f13a0647ce096ce9cd7f615697d895b4b106e1409499e6bbcaaa90bb75f437b9",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/dzienniki.py": "3b6dd6450940bf2518c98da9ce944d4f81773dc73c65679467d9fdcc84d6bdf5",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/kappa.py": "0b406539cbe5aea13dd972cb368d58cb3dbff113c95f831b1cc57c40afc8aad1",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/klasyfikacja.py": "476744ee1bf487ca5ef0d45d5457bba8465f5d84412fe25e5bcc289a0f52be7e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/koder.py": "f76bdc60a5d8240ecd35a2eacfc8277611d3ce8c2130468edc9ad311c2222a5a",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/kontrola_odrzuconych.py": "34725f0f7502d54b6db6d3fc6ad2c950e0d90630a6cb34903a98f7cb53d20696",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/metryki.py": "5bb443124177442d2ae5244aadd49cd0c6f3d8889fc70c869f4f285dc351735b",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/porownaj_prompty.py": "349ba6fef49897d29ae5f5e3df3ffec30c9572ea058e59411606d060d6546823",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/probki.py": "d3ec5e006e8ea72fc865f55ea4b466ccd55ead49b3876faf6bcddaf02919b4ac",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/raport_pilotazu.py": "c0547d37e3ef90c069ce219e5206f0bf762de9a8b62223bb7505de8ff9d595db",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/raporty.py": "1c0926ea3ee63fb948a229ac8daa79ffdbcb53ba233b2699c3790bfadb0f5936",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/sedzia.py": "dfe5eef79416153f2daacadb02d001e2bb94a01af97e9870f9282f383700939a",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/sprzeczne.py": "e705e723a447635e644c0e7b1bd11d697831f0c9123c0db402eab7979e172a1a",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/statystyka.py": "b924415fbf1665f24011c6ee24372dc0f12161045093bdb4b6792e524b48d519",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/walidacja_sedziego.py": "c1fb2bfff54a5251bcb7f678da131191fe57cf3bdba0cc40ff86e98f89cff46e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/wejscia_sedziego.py": "b6c3bed84318cacf083b0abb889879ead04e59ad0034f87d7d8e7c1181277f4e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/zbior.py": "26cdf7cb73d68af9ea043b60db631bf8c12f7c78f6987e898de258c8a132cceb"
+    }
+  },
+  "statistics": {
+    "n_resamples": 10000,
+    "seed": 42,
+    "confidence_level": 0.95
+  }
+}

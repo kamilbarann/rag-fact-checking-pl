@@ -1,0 +1,63 @@
+# Approved qualification and split; shared evidence is prepared before any model runs.
+# Missing claims/evidence/journals are blockers, never an invitation to use a smaller intersection.
+# References and Demagog article groups join from rekordy by permanent claim ID.
+# No evaluation is launched by this file; test evaluation remains locked until the actual freeze.
+# Domain labels must never filter evidence. Verdict prompts remain v1 in generation profiles.
+czesc: testowa
+konfiguracja_zamrozona: true
+twierdzenia: data/eval/twierdzenia_testowe.jsonl
+rekordy: data/corpus/demagog_records.jsonl
+sedzia:
+  dostawca: google
+  nazwa: gemini-2.5-flash
+  temperatura: 0
+  max_tokenow: 12000
+odstep_sekund: 0.2
+odstep_po_limicie: 30
+statystyka: config/statystyka.yaml
+raporty:
+  werdykty: data/reports/ewaluacja-testowa/h1
+  hit: data/reports/ewaluacja-testowa/h2
+  wiernosc: data/reports/ewaluacja-testowa/wiernosc
+zadania:
+  hit:
+    id_przebiegu: sedzia-hit-testowy-001
+    prompt: prompts/sedzia_hit_v1.md
+    wejscie: data/evidence/dowody-testowy-001.jsonl
+    dziennik: data/runs/sedzia-hit-testowy-001.jsonl
+    fragmentow_na_wywolanie: 5
+  wiernosc:
+    id_przebiegu: sedzia-wiernosc-testowy-001
+    prompt: prompts/sedzia_wiernosc_v1.md
+    dziennik: data/runs/sedzia-wiernosc-testowy-001.jsonl
+    konfiguracje:
+    - B-RAG
+    - G-RAG
+konfiguracje:
+  B-RAG:
+    dziennik: data/runs/testowy-b-rag-001.jsonl
+    id_przebiegu: testowy-b-rag-001
+    schemat: pipeline_v1
+    config: config/przebieg_testowy_b_rag.yaml
+    dowody: data/evidence/dowody-testowy-001.jsonl
+  B-LLM:
+    dziennik: data/runs/testowy-b-llm-001.jsonl
+    id_przebiegu: testowy-b-llm-001
+    schemat: pipeline_v1
+    config: config/przebieg_testowy_b_llm.yaml
+    dowody: null
+  G-RAG:
+    dziennik: data/runs/testowy-g-rag-001.jsonl
+    id_przebiegu: testowy-g-rag-001
+    schemat: pipeline_v1
+    config: config/przebieg_testowy_g_rag.yaml
+    dowody: data/evidence/dowody-testowy-001.jsonl
+  G-LLM:
+    dziennik: data/runs/testowy-g-llm-001.jsonl
+    id_przebiegu: testowy-g-llm-001
+    schemat: pipeline_v1
+    config: config/przebieg_testowy_g_llm.yaml
+    dowody: null
+porownanie_glowne:
+- B-RAG
+- B-LLM

@@ -1,0 +1,10 @@
+{
+  "run_id": "gov-003",
+  "runner_pid": 22021,
+  "stage": "fetch",
+  "state": "complete",
+  "child_pid": 22025,
+  "updated_at": "2026-09-06T16:35:24.102031+00:00",
+  "caffeinate_pid": 22022,
+  "exit_code": 0
+}

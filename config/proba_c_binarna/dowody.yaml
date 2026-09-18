@@ -1,0 +1,5 @@
+# Proba techniczna C, trzy stare twierdzenia z binarna referencja.
+id_dowodow: dowody-proba-c-binarna-20260910
+claims_file: data/runs/proba-c-binarna-20260910/twierdzenia.jsonl
+plik: data/evidence/dowody-proba-c-binarna-20260910.jsonl
+wyszukiwanie: config/wyszukiwanie.yaml

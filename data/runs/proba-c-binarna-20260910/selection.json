@@ -1,0 +1,12 @@
+{
+  "purpose": "technical_pilot_C_not_final_experiment",
+  "selection": "first_3_binary_reference_claims_in_existing_control_input_order_no_generation_outcome_selection",
+  "source": "data/runs/kontrolny-wejscie.jsonl",
+  "source_sha256": "40eeab32a3069ae92d91973fb8677fd457bb5664797fcdca6e8af6c297ad148f",
+  "ids": [
+    "dmg-d045519d30fe",
+    "dmg-872b6041c51a",
+    "dmg-f83046e70ea0"
+  ],
+  "replaces_no_existing_records": true
+}

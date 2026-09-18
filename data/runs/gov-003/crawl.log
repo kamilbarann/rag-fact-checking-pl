@@ -1,0 +1,283 @@
+Command: ['/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/.venv/bin/python', '-u', '-m', 'src.corpus.gov', 'fetch', '--config', '/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/gov-003/config.yaml']
+  Fetch progress: 25 HTML pages; {'cached': 25, 'pdf_fetched': 1}
+  Fetch progress: 50 HTML pages; {'cached': 50, 'pdf_fetched': 8}
+  Fetch progress: 75 HTML pages; {'cached': 75, 'pdf_fetched': 10}
+  Fetch progress: 100 HTML pages; {'cached': 100, 'pdf_fetched': 16}
+  Fetch progress: 125 HTML pages; {'cached': 119, 'pdf_fetched': 17, 'fetched': 6}
+  Fetch progress: 150 HTML pages; {'cached': 119, 'pdf_fetched': 17, 'fetched': 31}
+  Fetch progress: 175 HTML pages; {'cached': 119, 'pdf_fetched': 20, 'fetched': 56}
+  Fetch progress: 200 HTML pages; {'cached': 119, 'pdf_fetched': 21, 'fetched': 81}
+  Fetch progress: 225 HTML pages; {'cached': 119, 'pdf_fetched': 25, 'fetched': 106}
+  Fetch progress: 250 HTML pages; {'cached': 119, 'pdf_fetched': 25, 'fetched': 131}
+  Fetch progress: 275 HTML pages; {'cached': 119, 'pdf_fetched': 30, 'fetched': 156}
+  Fetch progress: 300 HTML pages; {'cached': 119, 'pdf_fetched': 32, 'fetched': 181}
+  Fetch progress: 325 HTML pages; {'cached': 119, 'pdf_fetched': 46, 'fetched': 206}
+  Fetch progress: 350 HTML pages; {'cached': 119, 'pdf_fetched': 49, 'fetched': 231}
+  Fetch progress: 375 HTML pages; {'cached': 119, 'pdf_fetched': 54, 'fetched': 256}
+  Fetch progress: 400 HTML pages; {'cached': 119, 'pdf_fetched': 56, 'fetched': 281}
+  Fetch progress: 425 HTML pages; {'cached': 119, 'pdf_fetched': 57, 'fetched': 306}
+  Fetch progress: 450 HTML pages; {'cached': 119, 'pdf_fetched': 60, 'fetched': 331}
+  Fetch progress: 475 HTML pages; {'cached': 119, 'pdf_fetched': 65, 'fetched': 356}
+  Fetch progress: 500 HTML pages; {'cached': 119, 'pdf_fetched': 73, 'fetched': 381}
+  Fetch progress: 525 HTML pages; {'cached': 119, 'pdf_fetched': 83, 'fetched': 406}
+  Fetch progress: 550 HTML pages; {'cached': 119, 'pdf_fetched': 91, 'fetched': 431}
+  Fetch progress: 575 HTML pages; {'cached': 119, 'pdf_fetched': 95, 'fetched': 456}
+  Fetch progress: 600 HTML pages; {'cached': 119, 'pdf_fetched': 108, 'fetched': 481}
+  Fetch progress: 625 HTML pages; {'cached': 119, 'pdf_fetched': 118, 'fetched': 506}
+  Fetch progress: 650 HTML pages; {'cached': 119, 'pdf_fetched': 122, 'fetched': 531}
+  Fetch progress: 675 HTML pages; {'cached': 119, 'pdf_fetched': 128, 'fetched': 556}
+  Fetch progress: 700 HTML pages; {'cached': 119, 'pdf_fetched': 130, 'fetched': 581}
+  Fetch progress: 725 HTML pages; {'cached': 119, 'pdf_fetched': 140, 'fetched': 606}
+  Fetch progress: 750 HTML pages; {'cached': 119, 'pdf_fetched': 148, 'fetched': 631}
+  Fetch progress: 775 HTML pages; {'cached': 119, 'pdf_fetched': 156, 'fetched': 656}
+  Fetch progress: 800 HTML pages; {'cached': 119, 'pdf_fetched': 159, 'fetched': 681}
+  Fetch progress: 825 HTML pages; {'cached': 119, 'pdf_fetched': 161, 'fetched': 706}
+  Fetch progress: 850 HTML pages; {'cached': 119, 'pdf_fetched': 162, 'fetched': 731}
+  Fetch progress: 875 HTML pages; {'cached': 119, 'pdf_fetched': 163, 'fetched': 756}
+  Fetch progress: 900 HTML pages; {'cached': 119, 'pdf_fetched': 171, 'fetched': 781}
+  Fetch progress: 925 HTML pages; {'cached': 119, 'pdf_fetched': 173, 'fetched': 806}
+  Fetch progress: 950 HTML pages; {'cached': 119, 'pdf_fetched': 173, 'fetched': 831}
+  Fetch progress: 975 HTML pages; {'cached': 119, 'pdf_fetched': 173, 'fetched': 856}
+  Fetch progress: 1000 HTML pages; {'cached': 119, 'pdf_fetched': 181, 'fetched': 881}
+  Fetch progress: 1025 HTML pages; {'cached': 119, 'pdf_fetched': 189, 'fetched': 906}
+  Fetch progress: 1050 HTML pages; {'cached': 119, 'pdf_fetched': 197, 'fetched': 931}
+  Fetch progress: 1075 HTML pages; {'cached': 119, 'pdf_fetched': 203, 'fetched': 956}
+  Fetch progress: 1100 HTML pages; {'cached': 119, 'pdf_fetched': 215, 'fetched': 981}
+  Fetch progress: 1125 HTML pages; {'cached': 119, 'pdf_fetched': 229, 'fetched': 1006}
+  Fetch progress: 1150 HTML pages; {'cached': 119, 'pdf_fetched': 244, 'fetched': 1031}
+  Fetch progress: 1175 HTML pages; {'cached': 119, 'pdf_fetched': 247, 'fetched': 1056}
+  Fetch progress: 1200 HTML pages; {'cached': 119, 'pdf_fetched': 251, 'fetched': 1081}
+  Fetch progress: 1225 HTML pages; {'cached': 119, 'pdf_fetched': 257, 'fetched': 1106}
+  Fetch progress: 1250 HTML pages; {'cached': 119, 'pdf_fetched': 266, 'fetched': 1131}
+  Fetch progress: 1275 HTML pages; {'cached': 119, 'pdf_fetched': 272, 'fetched': 1156}
+  Fetch progress: 1300 HTML pages; {'cached': 119, 'pdf_fetched': 274, 'fetched': 1181}
+  Fetch progress: 1325 HTML pages; {'cached': 119, 'pdf_fetched': 280, 'fetched': 1206}
+  Fetch progress: 1350 HTML pages; {'cached': 119, 'pdf_fetched': 284, 'fetched': 1231}
+  Fetch progress: 1375 HTML pages; {'cached': 119, 'pdf_fetched': 286, 'fetched': 1256}
+  Fetch progress: 1400 HTML pages; {'cached': 119, 'pdf_fetched': 290, 'fetched': 1281}
+  Fetch progress: 1425 HTML pages; {'cached': 119, 'pdf_fetched': 295, 'fetched': 1306}
+  Fetch progress: 1450 HTML pages; {'cached': 119, 'pdf_fetched': 296, 'fetched': 1331}
+  Fetch progress: 1475 HTML pages; {'cached': 120, 'pdf_fetched': 296, 'fetched': 1355}
+  Fetch progress: 1500 HTML pages; {'cached': 120, 'pdf_fetched': 304, 'fetched': 1380}
+  Fetch progress: 1525 HTML pages; {'cached': 122, 'pdf_fetched': 309, 'fetched': 1403}
+  Fetch progress: 1550 HTML pages; {'cached': 122, 'pdf_fetched': 318, 'fetched': 1428}
+  Fetch progress: 1575 HTML pages; {'cached': 122, 'pdf_fetched': 324, 'fetched': 1453}
+  Fetch progress: 1600 HTML pages; {'cached': 122, 'pdf_fetched': 326, 'fetched': 1478}
+  Fetch progress: 1625 HTML pages; {'cached': 122, 'pdf_fetched': 328, 'fetched': 1503}
+  Fetch progress: 1650 HTML pages; {'cached': 122, 'pdf_fetched': 334, 'fetched': 1528}
+  Fetch progress: 1675 HTML pages; {'cached': 122, 'pdf_fetched': 334, 'fetched': 1553}
+  Fetch progress: 1700 HTML pages; {'cached': 122, 'pdf_fetched': 335, 'fetched': 1578}
+  Fetch progress: 1725 HTML pages; {'cached': 122, 'pdf_fetched': 337, 'fetched': 1603}
+  Fetch progress: 1750 HTML pages; {'cached': 122, 'pdf_fetched': 340, 'fetched': 1628}
+  Fetch progress: 1775 HTML pages; {'cached': 122, 'pdf_fetched': 343, 'fetched': 1653}
+  Fetch progress: 1800 HTML pages; {'cached': 122, 'pdf_fetched': 343, 'fetched': 1678}
+  Fetch progress: 1825 HTML pages; {'cached': 122, 'pdf_fetched': 357, 'fetched': 1703}
+  Fetch progress: 1850 HTML pages; {'cached': 122, 'pdf_fetched': 369, 'fetched': 1728}
+  Fetch progress: 1875 HTML pages; {'cached': 122, 'pdf_fetched': 376, 'fetched': 1753}
+  Fetch progress: 1900 HTML pages; {'cached': 122, 'pdf_fetched': 377, 'fetched': 1778}
+  Fetch progress: 1925 HTML pages; {'cached': 122, 'pdf_fetched': 381, 'fetched': 1803}
+  Fetch progress: 1950 HTML pages; {'cached': 122, 'pdf_fetched': 390, 'fetched': 1828}
+  Fetch progress: 1975 HTML pages; {'cached': 122, 'pdf_fetched': 396, 'fetched': 1853}
+  Fetch progress: 2000 HTML pages; {'cached': 122, 'pdf_fetched': 407, 'fetched': 1878}
+  Fetch progress: 2025 HTML pages; {'cached': 123, 'pdf_fetched': 407, 'fetched': 1902}
+  Fetch progress: 2050 HTML pages; {'cached': 123, 'pdf_fetched': 407, 'fetched': 1927}
+  Fetch progress: 2075 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 1952}
+  Fetch progress: 2100 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 1977}
+  Fetch progress: 2125 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2002}
+  Fetch progress: 2150 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2027}
+  Fetch progress: 2175 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2052}
+  Fetch progress: 2200 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2077}
+  Fetch progress: 2225 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2102}
+  Fetch progress: 2250 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2127}
+  Fetch progress: 2275 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2152}
+  Fetch progress: 2300 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2177}
+  Fetch progress: 2325 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2202}
+  Fetch progress: 2350 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2227}
+  Fetch progress: 2375 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2252}
+  Fetch progress: 2400 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2277}
+  Fetch progress: 2425 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2302}
+  Fetch progress: 2450 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2327}
+  Fetch progress: 2475 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2352}
+  Fetch progress: 2500 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2377}
+  Fetch progress: 2525 HTML pages; {'cached': 123, 'pdf_fetched': 408, 'fetched': 2402}
+  Fetch progress: 2550 HTML pages; {'cached': 123, 'pdf_fetched': 409, 'fetched': 2427}
+  Fetch progress: 2575 HTML pages; {'cached': 123, 'pdf_fetched': 415, 'fetched': 2452}
+  Fetch progress: 2600 HTML pages; {'cached': 123, 'pdf_fetched': 421, 'fetched': 2477}
+  Fetch progress: 2625 HTML pages; {'cached': 124, 'pdf_fetched': 421, 'fetched': 2501}
+  Fetch progress: 2650 HTML pages; {'cached': 126, 'pdf_fetched': 421, 'fetched': 2524}
+  Fetch progress: 2675 HTML pages; {'cached': 126, 'pdf_fetched': 421, 'fetched': 2549}
+  Fetch progress: 2700 HTML pages; {'cached': 126, 'pdf_fetched': 421, 'fetched': 2574}
+  Fetch progress: 2725 HTML pages; {'cached': 126, 'pdf_fetched': 423, 'fetched': 2599}
+  Fetch progress: 2750 HTML pages; {'cached': 126, 'pdf_fetched': 423, 'fetched': 2624}
+  Fetch progress: 2775 HTML pages; {'cached': 126, 'pdf_fetched': 423, 'fetched': 2649}
+  Fetch progress: 2800 HTML pages; {'cached': 126, 'pdf_fetched': 423, 'fetched': 2674}
+  Fetch progress: 2825 HTML pages; {'cached': 126, 'pdf_fetched': 424, 'fetched': 2699}
+  Fetch progress: 2850 HTML pages; {'cached': 126, 'pdf_fetched': 424, 'fetched': 2724}
+  Fetch progress: 2875 HTML pages; {'cached': 126, 'pdf_fetched': 424, 'fetched': 2749}
+  Fetch progress: 2900 HTML pages; {'cached': 126, 'pdf_fetched': 424, 'fetched': 2774}
+  Fetch progress: 2925 HTML pages; {'cached': 126, 'pdf_fetched': 424, 'fetched': 2799}
+  Fetch progress: 2950 HTML pages; {'cached': 126, 'pdf_fetched': 424, 'fetched': 2824}
+  Fetch progress: 2975 HTML pages; {'cached': 126, 'pdf_fetched': 425, 'fetched': 2849}
+  Fetch progress: 3000 HTML pages; {'cached': 126, 'pdf_fetched': 425, 'fetched': 2874}
+  Fetch progress: 3025 HTML pages; {'cached': 126, 'pdf_fetched': 425, 'fetched': 2899}
+  Fetch progress: 3050 HTML pages; {'cached': 126, 'pdf_fetched': 425, 'fetched': 2924}
+  Fetch progress: 3075 HTML pages; {'cached': 126, 'pdf_fetched': 425, 'fetched': 2949}
+  Fetch progress: 3100 HTML pages; {'cached': 126, 'pdf_fetched': 425, 'fetched': 2974}
+  Fetch progress: 3125 HTML pages; {'cached': 126, 'pdf_fetched': 428, 'fetched': 2999}
+  Fetch progress: 3150 HTML pages; {'cached': 126, 'pdf_fetched': 428, 'fetched': 3024}
+  Fetch progress: 3175 HTML pages; {'cached': 126, 'pdf_fetched': 428, 'fetched': 3049}
+  Fetch progress: 3200 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3074}
+  Fetch progress: 3225 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3099}
+  Fetch progress: 3250 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3124}
+  !! https://www.gov.pl/web/mswia/komunikat-dla-osob-podrozujacych-z-czech-i-slowacji: HTTPError: 404 Client Error: Not Found for url: https://www.strazgraniczna.pl/pl/aktualnosci/8982,Komunikat-dla-osob-podrozujacych-z-Czech-i-Slowacji.html
+  Fetch progress: 3275 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3148, 'failed': 1}
+  Fetch progress: 3300 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3173, 'failed': 1}
+  Fetch progress: 3325 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3198, 'failed': 1}
+  Fetch progress: 3350 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3223, 'failed': 1}
+  Fetch progress: 3375 HTML pages; {'cached': 126, 'pdf_fetched': 432, 'fetched': 3248, 'failed': 1}
+  Fetch progress: 3400 HTML pages; {'cached': 126, 'pdf_fetched': 437, 'fetched': 3273, 'failed': 1}
+  Fetch progress: 3425 HTML pages; {'cached': 126, 'pdf_fetched': 437, 'fetched': 3298, 'failed': 1}
+  Fetch progress: 3450 HTML pages; {'cached': 126, 'pdf_fetched': 439, 'fetched': 3323, 'failed': 1}
+  Fetch progress: 3475 HTML pages; {'cached': 126, 'pdf_fetched': 443, 'fetched': 3348, 'failed': 1}
+  Fetch progress: 3500 HTML pages; {'cached': 126, 'pdf_fetched': 443, 'fetched': 3373, 'failed': 1}
+  Fetch progress: 3525 HTML pages; {'cached': 126, 'pdf_fetched': 474, 'fetched': 3398, 'failed': 1}
+  Fetch progress: 3550 HTML pages; {'cached': 126, 'pdf_fetched': 474, 'fetched': 3423, 'failed': 1}
+  Fetch progress: 3575 HTML pages; {'cached': 126, 'pdf_fetched': 479, 'fetched': 3448, 'failed': 1}
+  Fetch progress: 3600 HTML pages; {'cached': 126, 'pdf_fetched': 479, 'fetched': 3473, 'failed': 1}
+  Fetch progress: 3625 HTML pages; {'cached': 126, 'pdf_fetched': 479, 'fetched': 3498, 'failed': 1}
+  Fetch progress: 3650 HTML pages; {'cached': 126, 'pdf_fetched': 479, 'fetched': 3523, 'failed': 1}
+  Fetch progress: 3675 HTML pages; {'cached': 126, 'pdf_fetched': 480, 'fetched': 3548, 'failed': 1}
+  Fetch progress: 3700 HTML pages; {'cached': 126, 'pdf_fetched': 480, 'fetched': 3573, 'failed': 1}
+  Fetch progress: 3725 HTML pages; {'cached': 126, 'pdf_fetched': 480, 'fetched': 3598, 'failed': 1}
+  Fetch progress: 3750 HTML pages; {'cached': 126, 'pdf_fetched': 480, 'fetched': 3623, 'failed': 1}
+  Fetch progress: 3775 HTML pages; {'cached': 126, 'pdf_fetched': 481, 'fetched': 3648, 'failed': 1}
+  Fetch progress: 3800 HTML pages; {'cached': 126, 'pdf_fetched': 481, 'fetched': 3673, 'failed': 1}
+  Fetch progress: 3825 HTML pages; {'cached': 126, 'pdf_fetched': 483, 'fetched': 3698, 'failed': 1}
+  Fetch progress: 3850 HTML pages; {'cached': 126, 'pdf_fetched': 484, 'fetched': 3723, 'failed': 1}
+  Fetch progress: 3875 HTML pages; {'cached': 126, 'pdf_fetched': 484, 'fetched': 3748, 'failed': 1}
+  Fetch progress: 3900 HTML pages; {'cached': 126, 'pdf_fetched': 486, 'fetched': 3773, 'failed': 1}
+  Fetch progress: 3925 HTML pages; {'cached': 126, 'pdf_fetched': 490, 'fetched': 3798, 'failed': 1}
+  Fetch progress: 3950 HTML pages; {'cached': 126, 'pdf_fetched': 492, 'fetched': 3823, 'failed': 1}
+  Fetch progress: 3975 HTML pages; {'cached': 126, 'pdf_fetched': 492, 'fetched': 3848, 'failed': 1}
+  Fetch progress: 4000 HTML pages; {'cached': 126, 'pdf_fetched': 493, 'fetched': 3873, 'failed': 1}
+  Fetch progress: 4025 HTML pages; {'cached': 126, 'pdf_fetched': 494, 'fetched': 3898, 'failed': 1}
+  Fetch progress: 4050 HTML pages; {'cached': 126, 'pdf_fetched': 494, 'fetched': 3923, 'failed': 1}
+  Fetch progress: 4075 HTML pages; {'cached': 126, 'pdf_fetched': 495, 'fetched': 3948, 'failed': 1}
+  Fetch progress: 4100 HTML pages; {'cached': 126, 'pdf_fetched': 496, 'fetched': 3973, 'failed': 1}
+  Fetch progress: 4125 HTML pages; {'cached': 126, 'pdf_fetched': 496, 'fetched': 3998, 'failed': 1}
+  Fetch progress: 4150 HTML pages; {'cached': 128, 'pdf_fetched': 496, 'fetched': 4021, 'failed': 1}
+  Fetch progress: 4175 HTML pages; {'cached': 128, 'pdf_fetched': 496, 'fetched': 4046, 'failed': 1}
+  Fetch progress: 4200 HTML pages; {'cached': 128, 'pdf_fetched': 496, 'fetched': 4071, 'failed': 1}
+  Fetch progress: 4225 HTML pages; {'cached': 128, 'pdf_fetched': 496, 'fetched': 4096, 'failed': 1}
+  Fetch progress: 4250 HTML pages; {'cached': 128, 'pdf_fetched': 497, 'fetched': 4121, 'failed': 1}
+  Fetch progress: 4275 HTML pages; {'cached': 128, 'pdf_fetched': 500, 'fetched': 4146, 'failed': 1}
+  Fetch progress: 4300 HTML pages; {'cached': 128, 'pdf_fetched': 500, 'fetched': 4171, 'failed': 1}
+  Fetch progress: 4325 HTML pages; {'cached': 128, 'pdf_fetched': 500, 'fetched': 4196, 'failed': 1}
+  Fetch progress: 4350 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4221, 'failed': 1}
+  Fetch progress: 4375 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4246, 'failed': 1}
+  Fetch progress: 4400 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4271, 'failed': 1}
+  Fetch progress: 4425 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4296, 'failed': 1}
+  Fetch progress: 4450 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4321, 'failed': 1}
+  Fetch progress: 4475 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4346, 'failed': 1}
+  Fetch progress: 4500 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4371, 'failed': 1}
+  Fetch progress: 4525 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4396, 'failed': 1}
+  Fetch progress: 4550 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4421, 'failed': 1}
+  Fetch progress: 4575 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4446, 'failed': 1}
+  Fetch progress: 4600 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4471, 'failed': 1}
+  Fetch progress: 4625 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4496, 'failed': 1}
+  Fetch progress: 4650 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4521, 'failed': 1}
+  Fetch progress: 4675 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4546, 'failed': 1}
+  Fetch progress: 4700 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4571, 'failed': 1}
+  Fetch progress: 4725 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4596, 'failed': 1}
+  Fetch progress: 4750 HTML pages; {'cached': 128, 'pdf_fetched': 503, 'fetched': 4621, 'failed': 1}
+  Fetch progress: 4775 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4646, 'failed': 1}
+  Fetch progress: 4800 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4671, 'failed': 1}
+  Fetch progress: 4825 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4696, 'failed': 1}
+  Fetch progress: 4850 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4721, 'failed': 1}
+  Fetch progress: 4875 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4746, 'failed': 1}
+  Fetch progress: 4900 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4771, 'failed': 1}
+  Fetch progress: 4925 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4796, 'failed': 1}
+  Fetch progress: 4950 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4821, 'failed': 1}
+  Fetch progress: 4975 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4846, 'failed': 1}
+  Fetch progress: 5000 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4871, 'failed': 1}
+  Fetch progress: 5025 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4896, 'failed': 1}
+  Fetch progress: 5050 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4921, 'failed': 1}
+  Fetch progress: 5075 HTML pages; {'cached': 128, 'pdf_fetched': 504, 'fetched': 4946, 'failed': 1}
+  Fetch progress: 5100 HTML pages; {'cached': 129, 'pdf_fetched': 505, 'fetched': 4970, 'failed': 1, 'pdf_not_pdf': 9}
+  Fetch progress: 5125 HTML pages; {'cached': 132, 'pdf_fetched': 574, 'fetched': 4992, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5150 HTML pages; {'cached': 132, 'pdf_fetched': 576, 'fetched': 5017, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5175 HTML pages; {'cached': 132, 'pdf_fetched': 578, 'fetched': 5042, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5200 HTML pages; {'cached': 132, 'pdf_fetched': 592, 'fetched': 5067, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5225 HTML pages; {'cached': 132, 'pdf_fetched': 619, 'fetched': 5092, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5250 HTML pages; {'cached': 132, 'pdf_fetched': 647, 'fetched': 5117, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5275 HTML pages; {'cached': 132, 'pdf_fetched': 665, 'fetched': 5142, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5300 HTML pages; {'cached': 132, 'pdf_fetched': 685, 'fetched': 5167, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5325 HTML pages; {'cached': 132, 'pdf_fetched': 698, 'fetched': 5192, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5350 HTML pages; {'cached': 132, 'pdf_fetched': 738, 'fetched': 5217, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5375 HTML pages; {'cached': 132, 'pdf_fetched': 763, 'fetched': 5242, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5400 HTML pages; {'cached': 132, 'pdf_fetched': 777, 'fetched': 5267, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5425 HTML pages; {'cached': 132, 'pdf_fetched': 800, 'fetched': 5292, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5450 HTML pages; {'cached': 132, 'pdf_fetched': 829, 'fetched': 5317, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5475 HTML pages; {'cached': 132, 'pdf_fetched': 852, 'fetched': 5342, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5500 HTML pages; {'cached': 132, 'pdf_fetched': 883, 'fetched': 5367, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5525 HTML pages; {'cached': 134, 'pdf_fetched': 887, 'fetched': 5390, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5550 HTML pages; {'cached': 134, 'pdf_fetched': 888, 'fetched': 5415, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5575 HTML pages; {'cached': 134, 'pdf_fetched': 888, 'fetched': 5440, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5600 HTML pages; {'cached': 134, 'pdf_fetched': 889, 'fetched': 5465, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5625 HTML pages; {'cached': 134, 'pdf_fetched': 889, 'fetched': 5490, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5650 HTML pages; {'cached': 134, 'pdf_fetched': 889, 'fetched': 5515, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5675 HTML pages; {'cached': 134, 'pdf_fetched': 890, 'fetched': 5540, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5700 HTML pages; {'cached': 134, 'pdf_fetched': 890, 'fetched': 5565, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5725 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5590, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5750 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5615, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5775 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5640, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5800 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5665, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5825 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5690, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5850 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5715, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5875 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5740, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5900 HTML pages; {'cached': 134, 'pdf_fetched': 892, 'fetched': 5765, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5925 HTML pages; {'cached': 134, 'pdf_fetched': 893, 'fetched': 5790, 'failed': 1, 'pdf_not_pdf': 13}
+  Fetch progress: 5950 HTML pages; {'cached': 134, 'pdf_fetched': 895, 'fetched': 5815, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 5975 HTML pages; {'cached': 134, 'pdf_fetched': 895, 'fetched': 5840, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6000 HTML pages; {'cached': 134, 'pdf_fetched': 896, 'fetched': 5865, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6025 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 5890, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6050 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 5915, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6075 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 5940, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6100 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 5965, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6125 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 5990, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6150 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 6015, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6175 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 6040, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6200 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 6065, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6225 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 6090, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6250 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 6115, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6275 HTML pages; {'cached': 134, 'pdf_fetched': 897, 'fetched': 6140, 'failed': 1, 'pdf_not_pdf': 14}
+  Fetch progress: 6300 HTML pages; {'cached': 134, 'pdf_fetched': 901, 'fetched': 6165, 'failed': 1, 'pdf_not_pdf': 15}
+  Fetch progress: 6325 HTML pages; {'cached': 134, 'pdf_fetched': 901, 'fetched': 6190, 'failed': 1, 'pdf_not_pdf': 15}
+  Fetch progress: 6350 HTML pages; {'cached': 134, 'pdf_fetched': 902, 'fetched': 6215, 'failed': 1, 'pdf_not_pdf': 15}
+  Fetch progress: 6375 HTML pages; {'cached': 134, 'pdf_fetched': 902, 'fetched': 6240, 'failed': 1, 'pdf_not_pdf': 16}
+  Fetch progress: 6400 HTML pages; {'cached': 134, 'pdf_fetched': 902, 'fetched': 6265, 'failed': 1, 'pdf_not_pdf': 16}
+  Fetch progress: 6425 HTML pages; {'cached': 134, 'pdf_fetched': 905, 'fetched': 6290, 'failed': 1, 'pdf_not_pdf': 16}
+  Fetch progress: 6450 HTML pages; {'cached': 134, 'pdf_fetched': 905, 'fetched': 6315, 'failed': 1, 'pdf_not_pdf': 16}
+  Fetch progress: 6475 HTML pages; {'cached': 134, 'pdf_fetched': 908, 'fetched': 6340, 'failed': 1, 'pdf_not_pdf': 17}
+  Fetch progress: 6500 HTML pages; {'cached': 134, 'pdf_fetched': 908, 'fetched': 6365, 'failed': 1, 'pdf_not_pdf': 17}
+  Fetch progress: 6525 HTML pages; {'cached': 134, 'pdf_fetched': 908, 'fetched': 6390, 'failed': 1, 'pdf_not_pdf': 17}
+  Fetch progress: 6550 HTML pages; {'cached': 134, 'pdf_fetched': 909, 'fetched': 6415, 'failed': 1, 'pdf_not_pdf': 17}
+  Fetch progress: 6575 HTML pages; {'cached': 134, 'pdf_fetched': 910, 'fetched': 6440, 'failed': 1, 'pdf_not_pdf': 18}
+  Fetch progress: 6600 HTML pages; {'cached': 134, 'pdf_fetched': 910, 'fetched': 6465, 'failed': 1, 'pdf_not_pdf': 18}
+  Fetch progress: 6625 HTML pages; {'cached': 134, 'pdf_fetched': 911, 'fetched': 6490, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6650 HTML pages; {'cached': 134, 'pdf_fetched': 911, 'fetched': 6515, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6675 HTML pages; {'cached': 134, 'pdf_fetched': 912, 'fetched': 6540, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6700 HTML pages; {'cached': 134, 'pdf_fetched': 912, 'fetched': 6565, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6725 HTML pages; {'cached': 134, 'pdf_fetched': 912, 'fetched': 6590, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6750 HTML pages; {'cached': 134, 'pdf_fetched': 913, 'fetched': 6615, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6775 HTML pages; {'cached': 134, 'pdf_fetched': 913, 'fetched': 6640, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6800 HTML pages; {'cached': 134, 'pdf_fetched': 913, 'fetched': 6665, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6825 HTML pages; {'cached': 134, 'pdf_fetched': 913, 'fetched': 6690, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6850 HTML pages; {'cached': 134, 'pdf_fetched': 915, 'fetched': 6715, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6875 HTML pages; {'cached': 134, 'pdf_fetched': 916, 'fetched': 6740, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6900 HTML pages; {'cached': 134, 'pdf_fetched': 918, 'fetched': 6765, 'failed': 1, 'pdf_not_pdf': 19}
+  Fetch progress: 6925 HTML pages; {'cached': 134, 'pdf_fetched': 919, 'fetched': 6790, 'failed': 1, 'pdf_not_pdf': 20}
+  Fetch progress: 6950 HTML pages; {'cached': 134, 'pdf_fetched': 920, 'fetched': 6815, 'failed': 1, 'pdf_not_pdf': 21}
+  Fetch progress: 6975 HTML pages; {'cached': 134, 'pdf_fetched': 920, 'fetched': 6840, 'failed': 1, 'pdf_not_pdf': 21}
+  Fetch progress: 7000 HTML pages; {'cached': 134, 'pdf_fetched': 920, 'fetched': 6865, 'failed': 1, 'pdf_not_pdf': 21}
+Fetch: {'cached': 134, 'pdf_fetched': 920, 'fetched': 6877, 'failed': 1, 'pdf_not_pdf': 21}

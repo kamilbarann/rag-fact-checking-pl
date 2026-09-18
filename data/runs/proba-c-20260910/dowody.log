@@ -1,0 +1,10 @@
+  dowody dowody-proba-c-20260910  ->  data/evidence/dowody-proba-c-20260910.jsonl
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 57450.18it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 9452.81it/s]
+  dmg-8fc390f42d9c  20 kandydatow
+  dmg-d045519d30fe  20 kandydatow
+  dmg-872b6041c51a  20 kandydatow
+
+  twierdzen: 3
+  SHA-256:   e4dd654eda991a471dbbdd7d2967306b0ad2bf055625e465929446cda10cd978
+  Ten skrot wchodzi do zamrozenia konfiguracji (config/zamrozenie.yaml).

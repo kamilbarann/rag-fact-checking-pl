@@ -1,0 +1,36 @@
+# Separate reference report; no H1 comparison, H2 or judge validation.
+czesc: testowa
+konfiguracja_zamrozona: true
+zasob: grupa_odniesienia
+oczekiwane_twierdzenia: 52
+twierdzenia: data/eval/grupa_odniesienia.jsonl
+rekordy: data/corpus/demagog_records.jsonl
+statystyka: config/statystyka.yaml
+raporty:
+  odniesienia: data/reports/ewaluacja-odniesienia/falszywe-obalenia
+zadania: {}
+konfiguracje:
+  B-RAG:
+    dziennik: data/runs/odniesienia-b-rag-001.jsonl
+    id_przebiegu: odniesienia-b-rag-001
+    schemat: pipeline_v1
+    config: config/przebieg_odniesienia_b_rag.yaml
+    dowody: data/evidence/dowody-odniesienia-001.jsonl
+  B-LLM:
+    dziennik: data/runs/odniesienia-b-llm-001.jsonl
+    id_przebiegu: odniesienia-b-llm-001
+    schemat: pipeline_v1
+    config: config/przebieg_odniesienia_b_llm.yaml
+    dowody: null
+  G-RAG:
+    dziennik: data/runs/odniesienia-g-rag-001.jsonl
+    id_przebiegu: odniesienia-g-rag-001
+    schemat: pipeline_v1
+    config: config/przebieg_odniesienia_g_rag.yaml
+    dowody: data/evidence/dowody-odniesienia-001.jsonl
+  G-LLM:
+    dziennik: data/runs/odniesienia-g-llm-001.jsonl
+    id_przebiegu: odniesienia-g-llm-001
+    schemat: pipeline_v1
+    config: config/przebieg_odniesienia_g_llm.yaml
+    dowody: null

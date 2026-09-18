@@ -1,0 +1,134 @@
+{
+  "task": "werdykty",
+  "complete": false,
+  "status": "input_error",
+  "planned_count": 3,
+  "planned_ids": [
+    "dmg-872b6041c51a",
+    "dmg-8fc390f42d9c",
+    "dmg-d045519d30fe"
+  ],
+  "blockers": [
+    "ValueError: H1 needs a nonempty planned set with binary reference verdicts"
+  ],
+  "part": "pilotaz_techniczny_C",
+  "provenance": {
+    "created_at": "2026-09-10T12:25:41.178265+00:00",
+    "config": {
+      "czesc": "pilotaz_techniczny_C",
+      "konfiguracja_zamrozona": false,
+      "twierdzenia": "data/runs/proba-c-20260910/twierdzenia.jsonl",
+      "rekordy": "data/corpus/demagog_records.jsonl",
+      "sedzia": {
+        "dostawca": "google",
+        "nazwa": "gemini-2.5-flash",
+        "temperatura": 0,
+        "max_tokenow": 6000
+      },
+      "odstep_sekund": 0.2,
+      "odstep_po_limicie": 30,
+      "statystyka": "config/statystyka.yaml",
+      "raporty": {
+        "werdykty": "data/reports/proba-c-20260910/werdykty",
+        "hit": "data/reports/proba-c-20260910/hit",
+        "wiernosc": "data/reports/proba-c-20260910/wiernosc"
+      },
+      "zadania": {
+        "hit": {
+          "id_przebiegu": "proba-c-20260910-sedzia-hit",
+          "prompt": "prompts/sedzia_hit_v1.md",
+          "wejscie": "data/evidence/dowody-proba-c-20260910.jsonl",
+          "dziennik": "data/runs/proba-c-20260910/sedzia-hit.jsonl",
+          "fragmentow_na_wywolanie": 5
+        },
+        "wiernosc": {
+          "id_przebiegu": "proba-c-20260910-sedzia-wiernosc",
+          "prompt": "prompts/sedzia_wiernosc_v1.md",
+          "dziennik": "data/runs/proba-c-20260910/sedzia-wiernosc.jsonl",
+          "konfiguracje": [
+            "B-RAG",
+            "G-RAG"
+          ]
+        }
+      },
+      "konfiguracje": {
+        "B-RAG": {
+          "dziennik": "data/runs/proba-c-20260910/b_rag.jsonl",
+          "id_przebiegu": "proba-c-20260910-b_rag",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c/przebieg_b_rag.yaml",
+          "dowody": "data/evidence/dowody-proba-c-20260910.jsonl"
+        },
+        "B-LLM": {
+          "dziennik": "data/runs/proba-c-20260910/b_llm.jsonl",
+          "id_przebiegu": "proba-c-20260910-b_llm",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c/przebieg_b_llm.yaml",
+          "dowody": null
+        },
+        "G-RAG": {
+          "dziennik": "data/runs/proba-c-20260910/g_rag.jsonl",
+          "id_przebiegu": "proba-c-20260910-g_rag",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c/przebieg_g_rag.yaml",
+          "dowody": "data/evidence/dowody-proba-c-20260910.jsonl"
+        },
+        "G-LLM": {
+          "dziennik": "data/runs/proba-c-20260910/g_llm.jsonl",
+          "id_przebiegu": "proba-c-20260910-g_llm",
+          "schemat": "pipeline_v1",
+          "config": "config/proba_c/przebieg_g_llm.yaml",
+          "dowody": null
+        }
+      },
+      "porownanie_glowne": [
+        "B-RAG",
+        "B-LLM"
+      ]
+    },
+    "git_commit": "6598554d216e2b15eeb97e4f2318b52c690d2071",
+    "inputs_sha256": {
+      "config/proba_c/przebieg_b_llm.yaml": "49fd3da8e61d79eb0e15af13ff52a8d6d879991f51d5faec0dbcf556b56e3637",
+      "config/proba_c/przebieg_b_rag.yaml": "1415f1b7125f9587e2dccc4ea2a790fb601aae63868ef205717961a1bd6a6317",
+      "config/proba_c/przebieg_g_llm.yaml": "b95e25a7609766709e212918787df70455902211fbc595f37e2a7275d7d4c21f",
+      "config/proba_c/przebieg_g_rag.yaml": "0b90840d3c14fd179e7f619310a44fa49e1c4e2f34e3b733f3d81e0329b0514c",
+      "config/statystyka.yaml": "94b7f85ca9dbaa86bc0f1a3ea881e9b4685a594af77d52a607561a10495a885d",
+      "data/corpus/demagog_records.jsonl": "06ff54c3baf2a517d9123097666e11309be7cca1fbf1d07df8160e5147da8f72",
+      "data/evidence/dowody-proba-c-20260910.jsonl": "e4dd654eda991a471dbbdd7d2967306b0ad2bf055625e465929446cda10cd978",
+      "data/runs/proba-c-20260910/b_llm.jsonl": "08beae2b67e4c3185c4ffbc0167c6541d365790e0c509e8c5a68361550bc6cc8",
+      "data/runs/proba-c-20260910/b_rag.jsonl": "2049f8dedba02eb154512b79278a446df50204c41de0b1e4b78c14a432b09f29",
+      "data/runs/proba-c-20260910/g_llm.jsonl": "eefd6c0de27327c7a07b95fdcb822efc0a0da9823fb9cd3dc73ccdff44fab30b",
+      "data/runs/proba-c-20260910/g_rag.jsonl": "bd5fe029b2fee3de5c4521a15d59c341462297b8683dcb903e03d15570b75433",
+      "data/runs/proba-c-20260910/sedzia-hit.jsonl": "6cf0a44ec64ae6392a7d78a8231ed189f3b486e30da2997e531d5ca1495dff8c",
+      "data/runs/proba-c-20260910/sedzia-wiernosc.jsonl": "b3745788cb545ea4a4c315a1df0208b1985032de2fc69b46b991259b861d1acd",
+      "data/runs/proba-c-20260910/twierdzenia.jsonl": "bf2436d28031677a6cd547f7ecbc59db3e5d45a90470361393a6ce30b5d515e7",
+      "prompts/sedzia_hit_v1.md": "d6b6b06f6de5552b4a03ca3a49e55a5ceac1b25b4ddcd07a40424f78b1e65de5",
+      "prompts/sedzia_wiernosc_v1.md": "3e23a497702901a69e3e20c97d6f81a0cf2ef4a04d8c1d77a5bd4c5b5f27d6bf"
+    },
+    "source_sha256": {
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/audyt_zbioru.py": "f13a0647ce096ce9cd7f615697d895b4b106e1409499e6bbcaaa90bb75f437b9",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/dzienniki.py": "3b6dd6450940bf2518c98da9ce944d4f81773dc73c65679467d9fdcc84d6bdf5",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/kappa.py": "0b406539cbe5aea13dd972cb368d58cb3dbff113c95f831b1cc57c40afc8aad1",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/klasyfikacja.py": "476744ee1bf487ca5ef0d45d5457bba8465f5d84412fe25e5bcc289a0f52be7e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/koder.py": "f76bdc60a5d8240ecd35a2eacfc8277611d3ce8c2130468edc9ad311c2222a5a",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/kontrola_odrzuconych.py": "34725f0f7502d54b6db6d3fc6ad2c950e0d90630a6cb34903a98f7cb53d20696",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/metryki.py": "5bb443124177442d2ae5244aadd49cd0c6f3d8889fc70c869f4f285dc351735b",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/porownaj_prompty.py": "349ba6fef49897d29ae5f5e3df3ffec30c9572ea058e59411606d060d6546823",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/probki.py": "d3ec5e006e8ea72fc865f55ea4b466ccd55ead49b3876faf6bcddaf02919b4ac",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/raport_pilotazu.py": "c0547d37e3ef90c069ce219e5206f0bf762de9a8b62223bb7505de8ff9d595db",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/raporty.py": "1c0926ea3ee63fb948a229ac8daa79ffdbcb53ba233b2699c3790bfadb0f5936",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/sedzia.py": "dfe5eef79416153f2daacadb02d001e2bb94a01af97e9870f9282f383700939a",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/sprzeczne.py": "e705e723a447635e644c0e7b1bd11d697831f0c9123c0db402eab7979e172a1a",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/statystyka.py": "b924415fbf1665f24011c6ee24372dc0f12161045093bdb4b6792e524b48d519",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/walidacja_sedziego.py": "c1fb2bfff54a5251bcb7f678da131191fe57cf3bdba0cc40ff86e98f89cff46e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/wejscia_sedziego.py": "b6c3bed84318cacf083b0abb889879ead04e59ad0034f87d7d8e7c1181277f4e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/zbior.py": "26cdf7cb73d68af9ea043b60db631bf8c12f7c78f6987e898de258c8a132cceb"
+    }
+  },
+  "statistics": {
+    "n_resamples": 10000,
+    "seed": 42,
+    "confidence_level": 0.95
+  }
+}

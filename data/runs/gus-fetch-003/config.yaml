@@ -1,0 +1,408 @@
+# Korpus: sześć instytucji gov.pl z sekcji 3.2.1 oraz GUS.
+# Gov: 1500 stron HTML na instytucję; PDF-y wszystkich instytucji dodatkowo.
+# GUS: dziewięć zatwierdzonych sekcji, brak sufitu HTML (null), fetch dozwolony.
+# domains to lista domen korpusu i filtr pozyskania, nigdy filtr retrievalu
+# względem domeny twierdzenia. Pusta lista/brak domains wyłącza sekcję.
+# Pełny zakres: docs/gus_scope.md; parametry każdego etapu utrwalane w wynikach.
+run_id: gov-006
+pobieranie:
+  namespace: gov
+  cache_root: data/raw
+  delay: 2.0
+  timeout: 30
+  max_retries: 4
+  respect_robots: true
+  max_pages_per_institution: 1500
+  max_discovery_pages_per_institution: 200
+  pdf_institutions:
+  - mz
+  - gis
+  - mswia
+  - rcb
+  - pkw
+  - knf
+  - gus
+parsowanie:
+  min_chars: 200
+output_dir: data/corpus
+instytucje:
+  mz:
+    name: Ministerstwo Zdrowia
+    sitemaps:
+    - https://www.gov.pl/web/zdrowie/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/zdrowie/wiadomosci
+      domains:
+      - zdrowie_publiczne
+    - url: https://www.gov.pl/web/zdrowie/komunikatyzdrowie
+      domains:
+      - zdrowie_publiczne
+    - url: https://www.gov.pl/web/zdrowie/zdrowie-i-profilaktyka
+      domains:
+      - zdrowie_publiczne
+  gis:
+    name: Główny Inspektorat Sanitarny
+    sitemaps:
+    - https://www.gov.pl/web/gis/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/gis/wiadomosci
+      domains:
+      - zdrowie_publiczne
+    - url: https://www.gov.pl/web/gis/ostrzezenia
+      domains:
+      - zdrowie_publiczne
+    - url: https://www.gov.pl/web/gis/choroby-zakazne2
+      domains:
+      - zdrowie_publiczne
+    - url: https://www.gov.pl/web/gis/profilaktyka
+      domains:
+      - zdrowie_publiczne
+  mswia:
+    name: Ministerstwo Spraw Wewnętrznych i Administracji
+    sitemaps:
+    - https://www.gov.pl/web/mswia/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/mswia/aktualnosci
+      domains:
+      - bezpieczenstwo_panstwa
+    - url: https://www.gov.pl/web/mswia/sluzby-i-bezpieczenstwo
+      domains:
+      - bezpieczenstwo_panstwa
+  rcb:
+    name: Rządowe Centrum Bezpieczeństwa
+    sitemaps:
+    - https://www.gov.pl/web/rcb/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/rcb/komunikaty
+      domains:
+      - ratownictwo_kryzysowe
+    - url: https://www.gov.pl/web/rcb/zarzadzanie-kryzysowe
+      domains:
+      - ratownictwo_kryzysowe
+    - url: https://www.gov.pl/web/rcb/poradnik-bezpiecznych-zachowan
+      domains:
+      - ratownictwo_kryzysowe
+  pkw:
+    name: Państwowa Komisja Wyborcza
+    sitemaps:
+    - https://pkw.gov.pl/sitemaps/sitemap_1.xml
+    sections:
+    - url: https://pkw.gov.pl/aktualnosci/informacje
+      domains:
+      - procesy_wyborcze
+    - url: https://pkw.gov.pl/aktualnosci/wyjasnienia-stanowiska-komunikaty
+      domains:
+      - procesy_wyborcze
+  knf:
+    name: Komisja Nadzoru Finansowego
+    sitemaps:
+    - https://www.knf.gov.pl/sitemap.xml
+    sections:
+    - url: https://www.knf.gov.pl/komunikacja/komunikaty
+      domains:
+      - nadzor_finansowy
+  gus:
+    name: Główny Urząd Statystyczny
+    sitemaps:
+    - https://stat.gov.pl/mapa-strony/
+    sections:
+    - url: https://stat.gov.pl/obszary-tematyczne/zdrowie/zdrowie/
+      domains:
+      - zdrowie_publiczne
+      area: Zdrowie
+      name: Zdrowie
+      title_audit_phrase: ochrona zdrowia
+    - url: https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-finansowe/
+      domains:
+      - nadzor_finansowy
+      area: Podmioty gospodarcze. Wyniki finansowe
+      name: Przedsiębiorstwa finansowe
+    - url: https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/srodowisko/
+      domains:
+      - ekologia_regulacyjna
+      area: Środowisko. Energia
+      name: Środowisko
+    - url: https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/energia/
+      domains:
+      - ekologia_regulacyjna
+      area: Środowisko. Energia
+      name: Energia
+    - url: https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/
+      domains:
+      - nadzor_finansowy
+      area: Ceny. Handel
+      name: Wskaźniki cen
+    - url: https://stat.gov.pl/obszary-tematyczne/ceny-handel/ceny/
+      domains:
+      - nadzor_finansowy
+      area: Ceny. Handel
+      name: Ceny
+    - url: https://stat.gov.pl/obszary-tematyczne/ceny-handel/handel/
+      domains: []
+      area: Ceny. Handel
+      name: Handel
+    - url: https://stat.gov.pl/obszary-tematyczne/dzieci-i-rodzina/dzieci/
+      domains: []
+      area: Dzieci i rodzina
+      name: Dzieci
+    - url: https://stat.gov.pl/obszary-tematyczne/dzieci-i-rodzina/rodzina/
+      domains: []
+      area: Dzieci i rodzina
+      name: Rodzina
+    - url: https://stat.gov.pl/obszary-tematyczne/edukacja/edukacja/
+      domains: []
+      area: Edukacja
+      name: Edukacja
+    - url: https://stat.gov.pl/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/
+      domains: []
+      area: Gospodarka społeczna, wolontariat
+      name: Gospodarka społeczna. Trzeci sektor
+    - url: https://stat.gov.pl/obszary-tematyczne/gospodarka-spoleczna-wolontariat/wolontariat-i-praca-niezarobkowa-na-rzecz-innych/
+      domains: []
+      area: Gospodarka społeczna, wolontariat
+      name: Wolontariat i praca niezarobkowa na rzecz innych
+    - url: https://stat.gov.pl/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/
+      domains: []
+      area: Infrastruktura komunalna. Nieruchomości
+      name: Nieruchomości, budynki, infrastruktura komunalna
+    - url: https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/
+      domains: []
+      area: Inne opracowania
+      name: Informacje o sytuacji społeczno-gospodarczej
+    - url: https://stat.gov.pl/obszary-tematyczne/inne-opracowania/miasta-wojewodztwa/
+      domains: []
+      area: Inne opracowania
+      name: Miasta, województwa
+    - url: https://stat.gov.pl/obszary-tematyczne/inne-opracowania/wyznania-religijne/
+      domains: []
+      area: Inne opracowania
+      name: Wyznania Religijne
+    - url: https://stat.gov.pl/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/
+      domains: []
+      area: Inne opracowania
+      name: Inne opracowania zbiorcze
+    - url: https://stat.gov.pl/obszary-tematyczne/koniunktura/koniunktura/
+      domains: []
+      area: Koniunktura
+      name: Koniunktura
+    - url: https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/zeszyty-metodologiczne/
+      domains: []
+      area: Kultura. Turystyka. Sport
+      name: Zeszyty metodologiczne
+    - url: https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/kultura/
+      domains: []
+      area: Kultura. Turystyka. Sport
+      name: Kultura
+    - url: https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/turystyka/
+      domains: []
+      area: Kultura. Turystyka. Sport
+      name: Turystyka
+    - url: https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/sport/
+      domains: []
+      area: Kultura. Turystyka. Sport
+      name: Sport
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/ludnosc/
+      domains:
+      - zdrowie_publiczne
+      area: Ludność
+      name: Ludność
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/prognoza-ludnosci/
+      domains: []
+      area: Ludność
+      name: Prognoza ludności
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/trwanie-zycia/
+      domains:
+      - zdrowie_publiczne
+      area: Ludność
+      name: Trwanie życia
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/migracje-zagraniczne-ludnosci/
+      domains: []
+      area: Ludność
+      name: Migracje zagraniczne ludności
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/migracje-wewnetrzne-ludnosci/
+      domains: []
+      area: Ludność
+      name: Migracje wewnętrzne ludności
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/polonia-i-polacy-w-swiecie/
+      domains: []
+      area: Ludność
+      name: Polonia i Polacy w świecie
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/statystyka-przyczyn-zgonow/
+      domains:
+      - zdrowie_publiczne
+      area: Ludność
+      name: Statystyka przyczyn zgonów
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/regulacje-prawne-unii-europejskiej/
+      domains: []
+      area: Ludność
+      name: Regulacje prawne Unii Europejskiej
+    - url: https://stat.gov.pl/obszary-tematyczne/ludnosc/dane-historyczne/
+      domains: []
+      area: Ludność
+      name: Dane historyczne
+    - url: https://stat.gov.pl/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/nauka-i-technika/
+      domains: []
+      area: Nauka i technika. Społeczeństwo informacyjne
+      name: Nauka i technika
+    - url: https://stat.gov.pl/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/spoleczenstwo-informacyjne/
+      domains: []
+      area: Nauka i technika. Społeczeństwo informacyjne
+      name: Społeczeństwo informacyjne
+    - url: https://stat.gov.pl/obszary-tematyczne/osoby-starsze/osoby-starsze/
+      domains: []
+      area: Osoby starsze
+      name: Osoby starsze
+    - url: https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/
+      domains: []
+      area: Podmioty gospodarcze. Wyniki finansowe
+      name: Przedsiębiorstwa niefinansowe
+    - url: https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/
+      domains: []
+      area: Podmioty gospodarcze. Wyniki finansowe
+      name: Zmiany strukturalne grup podmiotów
+    - url: https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/inne/
+      domains: []
+      area: Podmioty gospodarcze. Wyniki finansowe
+      name: Inne
+    - url: https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/
+      domains: []
+      area: Przemysł. Budownictwo. Środki trwałe
+      name: Przemysł
+    - url: https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/
+      domains: []
+      area: Przemysł. Budownictwo. Środki trwałe
+      name: Budownictwo
+    - url: https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/
+      domains: []
+      area: Przemysł. Budownictwo. Środki trwałe
+      name: Środki trwałe
+    - url: https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/nabyte-uprawnienia-emerytalno-rentowe-w-ramach-ubezpieczen-spolecznych/
+      domains: []
+      area: Rachunki narodowe
+      name: Nabyte uprawnienia emerytalno-rentowe w ramach ubezpieczeń społecznych
+    - url: https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/kwartalne-rachunki-narodowe/
+      domains: []
+      area: Rachunki narodowe
+      name: Kwartalne rachunki narodowe
+    - url: https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/roczne-rachunki-narodowe/
+      domains: []
+      area: Rachunki narodowe
+      name: Roczne rachunki narodowe
+    - url: https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/rachunki-regionalne/
+      domains: []
+      area: Rachunki narodowe
+      name: Rachunki regionalne
+    - url: https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/
+      domains: []
+      area: Rachunki narodowe
+      name: Statystyka sektora instytucji rządowych i samorządowych
+    - url: https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/europejski-system-rachunkow-narodowych-i-regionalnych-esa-2010/
+      domains: []
+      area: Rachunki narodowe
+      name: Europejski System Rachunków Narodowych i Regionalnych (ESA 2010)
+    - url: https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/
+      domains: []
+      area: Roczniki statystyczne
+      name: Roczniki Statystyczne
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/psr-2020/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: PSR 2020
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/psr-2010/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: PSR 2010
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: Produkcja zwierzęca, Zwierzęta gospodarskie
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: Rolnictwo
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/uprawy-rolne-i-ogrodnicze/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: Uprawy rolne i ogrodnicze
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/rybolowstwo/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: Rybołówstwo
+    - url: https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/
+      domains: []
+      area: Rolnictwo. Leśnictwo
+      name: Leśnictwo
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/zasady-metodyczne-rocznik-pracy/
+      domains: []
+      area: Rynek pracy
+      name: Zasady metodyczne, Rocznik Pracy
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/
+      domains: []
+      area: Rynek pracy
+      name: Bezrobocie rejestrowane
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/
+      domains: []
+      area: Rynek pracy
+      name: Pracujący. Zatrudnieni. Wynagrodzenia. Koszty pracy
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/
+      domains: []
+      area: Rynek pracy
+      name: Pracujący. Bezrobotni. Bierni zawodowo wg BAEL
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/
+      domains: []
+      area: Rynek pracy
+      name: Warunki pracy. Wypadki przy pracy
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/opracowania/
+      domains: []
+      area: Rynek pracy
+      name: Opracowania
+    - url: https://stat.gov.pl/obszary-tematyczne/rynek-pracy/popyt-na-prace/
+      domains: []
+      area: Rynek pracy
+      name: Popyt na pracę
+    - url: https://stat.gov.pl/obszary-tematyczne/transport-i-lacznosc/transport/
+      domains: []
+      area: Transport i łączność
+      name: Transport
+    - url: https://stat.gov.pl/obszary-tematyczne/transport-i-lacznosc/lacznosc/
+      domains: []
+      area: Transport i łączność
+      name: Łączność
+    - url: https://stat.gov.pl/obszary-tematyczne/warunki-zycia/dochody-wydatki-i-warunki-zycia-ludnosci/
+      domains: []
+      area: Warunki życia
+      name: Dochody, wydatki i warunki życia ludności
+    - url: https://stat.gov.pl/obszary-tematyczne/warunki-zycia/ubostwo-pomoc-spoleczna/
+      domains: []
+      area: Warunki życia
+      name: Ubóstwo. Pomoc społeczna
+    - url: https://stat.gov.pl/obszary-tematyczne/wymiar-sprawiedliwosci/wymiar-sprawiedliwosci/
+      domains: []
+      area: Wymiar sprawiedliwości
+      name: Wymiar sprawiedliwości
+    mapping_status: approved
+    selection_source:
+      url: https://stat.gov.pl/mapa-strony/
+      fetched_at: '2026-09-06T02:29:29'
+      sha256: dcface8ba20d3c09a3b4182f6809d6ce3fb865c665de9955e3e2edb9cfa46a7f
+      section_count: 66
+    excluded_collections:
+    - name: Porównania Międzynarodowe
+      url: http://stat.gov.pl/statystyka-miedzynarodowa/porownania-miedzynarodowe/
+    - name: Spisy Powszechne
+      url: https://stat.gov.pl/spisy-powszechne/narodowe-spisy-powszechne/
+    - name: Statystyki eksperymentalne
+      url: https://stat.gov.pl/statystyki-eksperymentalne/
+    - name: 100 lat GUS - publikacje jubileuszowe
+      url: http://100latgus.stat.gov.pl/jubileusz/publikacje-okolicznosciowe
+    fetch_status: ready
+    max_pages: null
+    max_discovery_pages: null
+    enumerate_pdfs: true
+    excluded_collections_reason: Zbiory przekrojowe powielają treści sekcji podstawowych
+      i wprowadziłyby duplikaty do korpusu (decyzja badacza).
+    # Dolna granica publikacji z docs/spec.md, sekcja 3.3.1 (2020-01-01).
+    # Rok danych w tytule/nagłówku archiwum nie jest rokiem publikacji.
+    min_publication_year: 2020
+    publication_year_source: docs/spec.md, sekcja 3.3.1
+    unknown_publication_date: exclude

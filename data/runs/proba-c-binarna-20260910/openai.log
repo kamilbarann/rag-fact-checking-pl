@@ -1,0 +1,22 @@
+  przebieg proba-c-binarna-20260910-g_rag, konfiguracja G-RAG
+  dowody:   data/evidence/dowody-proba-c-binarna-20260910.jsonl  (3 twierdzen, wariant gesty_reranking)
+  SHA-256:  439bb8aff1598260b5aeb51971a70976b1c5f31e54cc349b19f33bde9f0e1a9a
+  dziennik: data/runs/proba-c-binarna-20260910/g_rag.jsonl
+
+  dmg-d045519d30fe  nierozstrzygnięte
+  dmg-872b6041c51a  nierozstrzygnięte
+  dmg-f83046e70ea0  potwierdzone
+
+  podsumowanie:
+    nierozstrzygnięte        2
+    potwierdzone             1
+  przebieg proba-c-binarna-20260910-g_llm, konfiguracja G-LLM
+  bez retrievalu: model nie dostaje fragmentow
+  dziennik: data/runs/proba-c-binarna-20260910/g_llm.jsonl
+
+  dmg-d045519d30fe  nierozstrzygnięte
+  dmg-872b6041c51a  nierozstrzygnięte
+  dmg-f83046e70ea0  nierozstrzygnięte
+
+  podsumowanie:
+    nierozstrzygnięte        3

@@ -1,0 +1,5 @@
+# Proba techniczna C na starym pilotazu; bez wnioskowania koncowego.
+id_dowodow: dowody-proba-c-20260910
+claims_file: data/runs/proba-c-20260910/twierdzenia.jsonl
+plik: data/evidence/dowody-proba-c-20260910.jsonl
+wyszukiwanie: config/wyszukiwanie.yaml

@@ -1,0 +1,219 @@
+{
+  "purpose": "technical_pilot_C_not_final_experiment",
+  "planned_ids": [
+    "dmg-8fc390f42d9c",
+    "dmg-d045519d30fe",
+    "dmg-872b6041c51a"
+  ],
+  "planned_count": 3,
+  "groups": 3,
+  "overlap_with_900_and_repeat30": 0,
+  "configurations": {
+    "B-RAG": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-8fc390f42d9c",
+            "dmg-d045519d30fe"
+          ],
+          "structural_error": [
+            "dmg-872b6041c51a"
+          ],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 4,
+      "attempt_statuses": {
+        "ok": 2,
+        "structural_error": 2
+      },
+      "journal_sha256": "2049f8dedba02eb154512b79278a446df50204c41de0b1e4b78c14a432b09f29"
+    },
+    "B-LLM": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-8fc390f42d9c",
+            "dmg-d045519d30fe"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 3,
+      "attempt_statuses": {
+        "ok": 3
+      },
+      "journal_sha256": "08beae2b67e4c3185c4ffbc0167c6541d365790e0c509e8c5a68361550bc6cc8"
+    },
+    "G-RAG": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-8fc390f42d9c",
+            "dmg-d045519d30fe"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 3,
+      "attempt_statuses": {
+        "ok": 3
+      },
+      "journal_sha256": "bd5fe029b2fee3de5c4521a15d59c341462297b8683dcb903e03d15570b75433"
+    },
+    "G-LLM": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-8fc390f42d9c",
+            "dmg-d045519d30fe"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 3,
+      "attempt_statuses": {
+        "ok": 3
+      },
+      "journal_sha256": "eefd6c0de27327c7a07b95fdcb822efc0a0da9823fb9cd3dc73ccdff44fab30b"
+    }
+  },
+  "judge": {
+    "hit": {
+      "expected_units": 12,
+      "complete": true,
+      "missing_ids": [],
+      "error_ids": [],
+      "journal_rows": 12,
+      "historical_error_rows": 0,
+      "pairs": 60,
+      "journal_sha256": "6cf0a44ec64ae6392a7d78a8231ed189f3b486e30da2997e531d5ca1495dff8c"
+    },
+    "wiernosc": {
+      "expected_units": 5,
+      "complete": true,
+      "missing_ids": [],
+      "error_ids": [],
+      "journal_rows": 5,
+      "historical_error_rows": 0,
+      "pairs": null,
+      "journal_sha256": "b3745788cb545ea4a4c315a1df0208b1985032de2fc69b46b991259b861d1acd"
+    }
+  },
+  "manual_join_examples": [
+    {
+      "configuration": "B-RAG",
+      "id": "dmg-8fc390f42d9c",
+      "article": "https://demagog.org.pl/fake_news/telefon-niszczy-dna-i-powoduje-raka-sprawdzamy-co-mowi-nauka/",
+      "citations": [
+        1,
+        3
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-db51edaa2a93-0008",
+        "wikipedia-0ef95bb12b54-0004"
+      ]
+    },
+    {
+      "configuration": "B-RAG",
+      "id": "dmg-d045519d30fe",
+      "article": "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-fa352073da89-0004",
+        "wikipedia-e5c596a6d1e3-0006",
+        "wikipedia-04b0502c6cff-0005"
+      ]
+    },
+    {
+      "configuration": "G-RAG",
+      "id": "dmg-8fc390f42d9c",
+      "article": "https://demagog.org.pl/fake_news/telefon-niszczy-dna-i-powoduje-raka-sprawdzamy-co-mowi-nauka/",
+      "citations": [
+        1,
+        2,
+        3
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-db51edaa2a93-0008",
+        "wikipedia-db51edaa2a93-0007",
+        "wikipedia-0ef95bb12b54-0004"
+      ]
+    },
+    {
+      "configuration": "G-RAG",
+      "id": "dmg-d045519d30fe",
+      "article": "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-fa352073da89-0004",
+        "wikipedia-e5c596a6d1e3-0006",
+        "wikipedia-04b0502c6cff-0005"
+      ]
+    },
+    {
+      "configuration": "G-RAG",
+      "id": "dmg-872b6041c51a",
+      "article": "https://demagog.org.pl/fake_news/wygenerowane-wybuchy-i-wyjete-z-kontekstu-filmy-fake-newsy-o-iranie-nie-ustaja/",
+      "citations": [
+        1,
+        4
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-65dfb9505970-0022",
+        "wikipedia-db89ee06045e-0003"
+      ]
+    }
+  ],
+  "forms_verified": true
+}

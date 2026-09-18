@@ -1,0 +1,171 @@
+{
+  "purpose": "h3_apparatus_check",
+  "formal_h3_inference": false,
+  "expected_measurements": 10,
+  "closed_measurements": 5,
+  "outcomes": {
+    "ok": 5,
+    "interrupted": 1
+  },
+  "warmups_excluded": 1,
+  "warmup_totals_ms": [
+    54031.13700001268
+  ],
+  "stage_medians_ms": {
+    "kodowanie": 498.8735000079032,
+    "wyszukiwanie": 138.6758330045268,
+    "reranking": 2855.2482500090264,
+    "generowanie": 51150.68083300139,
+    "razem": 54677.646625001216
+  },
+  "interrupted_attempts": [
+    {
+      "claim": "dmg-f83046e70ea0",
+      "repetition": 2,
+      "attempts": [
+        {
+          "started_at": "2026-09-08T08:01:26.279089+00:00",
+          "status": "interrupted",
+          "generation": null,
+          "error": "KeyboardInterrupt: ",
+          "czasy_ms": {
+            "kodowanie": 465.34429100574926,
+            "wyszukiwanie": 124.98550000600517,
+            "reranking": 3939.6305000118446,
+            "generowanie": 5583.624124992639,
+            "razem": 10114.0355419775
+          },
+          "retrieval": {
+            "kandydaci": [
+              {
+                "id_fragmentu": "mz-3bef9e93272e-0000",
+                "ocena_kosinusowa": 0.6922878
+              },
+              {
+                "id_fragmentu": "wikipedia-7daf4cfe7490-0006",
+                "ocena_kosinusowa": 0.680761
+              },
+              {
+                "id_fragmentu": "gus-6bfd7c9e368d-0004",
+                "ocena_kosinusowa": 0.65986425
+              },
+              {
+                "id_fragmentu": "gus-ebdc7af48f53-0004",
+                "ocena_kosinusowa": 0.65880066
+              },
+              {
+                "id_fragmentu": "mz-701bbbed5acd-0001",
+                "ocena_kosinusowa": 0.6381395
+              },
+              {
+                "id_fragmentu": "gus-6bfd7c9e368d-0010",
+                "ocena_kosinusowa": 0.63675433
+              },
+              {
+                "id_fragmentu": "gus-6bfd7c9e368d-0005",
+                "ocena_kosinusowa": 0.63541794
+              },
+              {
+                "id_fragmentu": "wikipedia-7daf4cfe7490-0005",
+                "ocena_kosinusowa": 0.63511014
+              },
+              {
+                "id_fragmentu": "gus-492c8e7d2b13-0011",
+                "ocena_kosinusowa": 0.62622476
+              },
+              {
+                "id_fragmentu": "wikipedia-7daf4cfe7490-0002",
+                "ocena_kosinusowa": 0.62327975
+              },
+              {
+                "id_fragmentu": "gus-ebdc7af48f53-0011",
+                "ocena_kosinusowa": 0.620464
+              },
+              {
+                "id_fragmentu": "gus-b76bb11be822-0010",
+                "ocena_kosinusowa": 0.6174615
+              },
+              {
+                "id_fragmentu": "gus-ebdc7af48f53-0005",
+                "ocena_kosinusowa": 0.61641556
+              },
+              {
+                "id_fragmentu": "gus-b76bb11be822-0013",
+                "ocena_kosinusowa": 0.6149375
+              },
+              {
+                "id_fragmentu": "mz-3b1214ac0f3c-0002",
+                "ocena_kosinusowa": 0.61148745
+              },
+              {
+                "id_fragmentu": "gus-09f2da3298ff-0009",
+                "ocena_kosinusowa": 0.60966784
+              },
+              {
+                "id_fragmentu": "gus-c563671023f4-0008",
+                "ocena_kosinusowa": 0.60886914
+              },
+              {
+                "id_fragmentu": "gus-d1dab1b44131-0005",
+                "ocena_kosinusowa": 0.60451454
+              },
+              {
+                "id_fragmentu": "gus-a402d059f03c-0011",
+                "ocena_kosinusowa": 0.6043609
+              },
+              {
+                "id_fragmentu": "mz-d4383ac255d4-0002",
+                "ocena_kosinusowa": 0.60009724
+              }
+            ],
+            "po_rerankingu": [
+              {
+                "id_fragmentu": "wikipedia-7daf4cfe7490-0006",
+                "ocena_rerankera": 2.548402786254883
+              },
+              {
+                "id_fragmentu": "mz-3bef9e93272e-0000",
+                "ocena_rerankera": 2.143578052520752
+              },
+              {
+                "id_fragmentu": "gus-ebdc7af48f53-0011",
+                "ocena_rerankera": 1.8032219409942627
+              },
+              {
+                "id_fragmentu": "gus-ebdc7af48f53-0005",
+                "ocena_rerankera": 1.3787645101547241
+              },
+              {
+                "id_fragmentu": "gus-d1dab1b44131-0005",
+                "ocena_rerankera": 1.198377251625061
+              }
+            ],
+            "czasy_ms": {
+              "kodowanie": 465.34429100574926,
+              "wyszukiwanie": 124.98550000600517,
+              "reranking": 3939.6305000118446
+            }
+          },
+          "finished_at": "2026-09-08T08:01:36.393810+00:00"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "purpose": "h3_apparatus_check",
+    "frozen": false,
+    "commit": "6274f6829d6922602b4415949f557f238bc77740",
+    "selection": "first_five_rows_of_pilot_30_no_verdict_selection",
+    "input_sha256": {
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/retrieval.yaml": "db0ba450943476c74e0f59b10b1674e9a0645e6c2dcb6821d7fa7906174b3471",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/generation.yaml": "ff5de3047fadc0d9599e7529661dfa42a453643740a5075f93a71846b6ca6b74",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/verdict_rag_v1.md": "350df20a2ff04f87c48e566c630946d676b87d152c9b8447ad7ce21144b2c34e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/verdict_repair_v1.md": "b6ce991b9a27ae28438cc0ac3a51483f453d215e9e662f1b7241d0754f7c476d",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/verdict_no_retrieval_v1.md": "6cad1164d37478cd34aa692438d6977d3aa7bcb8f81acd2e6cfa13bbd608695f",
+      "data/pilot/probka_30.csv": "724d1d3c443cfdb37ae2c7c6272879eeb8d7ce16de22505c98312bf1859b31a1",
+      "data/pilot/klucz_30.csv": "d2689056abaad9d07a4012424642fc43c0f8bcaf358590a1bf061e0677a2c1e3"
+    },
+    "h3_source_sha256": "9740b3da5257ffa46451af135282e1445f4c3789aaa9da3cbb75f5f856e91f86"
+  },
+  "limitation": "Ollama ignores llama.cpp cache_prompt=false; this probe is not a cold-KV H3 result."
+}

@@ -1,0 +1,16 @@
+{
+  "hit": {
+    "expected_units": 12,
+    "successful_units": 12,
+    "journal_rows": 12,
+    "historical_errors": 0,
+    "complete": true
+  },
+  "wiernosc": {
+    "expected_units": 5,
+    "successful_units": 5,
+    "journal_rows": 5,
+    "historical_errors": 0,
+    "complete": true
+  }
+}

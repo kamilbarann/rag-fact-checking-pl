@@ -1,0 +1,5 @@
+# Prepare only after the approved export; retrieval parameters are unchanged.
+id_dowodow: dowody-testowy-001
+claims_file: data/eval/twierdzenia_testowe.jsonl
+plik: data/evidence/dowody-testowy-001.jsonl
+wyszukiwanie: config/wyszukiwanie.yaml

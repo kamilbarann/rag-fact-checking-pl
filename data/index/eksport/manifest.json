@@ -1,0 +1,13 @@
+{
+  "kolekcja": "korpus",
+  "punktow": 122754,
+  "wymiar": 1024,
+  "typ": "float32",
+  "id_min": 0,
+  "id_max": 122753,
+  "id_ciagle": true,
+  "norma_min": 0.9999998807907104,
+  "norma_max": 1.0000001192092896,
+  "suma_ladunkow_sha256": "3825626e4316dd170aac0a3e2074dcbfd6880db07e40c7ec5ec2b49f3e460b7f",
+  "wektory_sha256": "d977b2f1156649adaa7ea119399ca0d2f6e064150d9b8bcad14e6bbe040a0202"
+}

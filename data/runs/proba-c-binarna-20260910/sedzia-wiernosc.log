@@ -1,0 +1,6 @@
+  zadanie wiernosc, przebieg proba-c-binarna-20260910-sedzia-wiernosc, model gemini-2.5-flash
+  jednostek: 5, gotowych: 0, do zrobienia: 5
+
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+
+  data/runs/proba-c-binarna-20260910/sedzia-wiernosc.jsonl

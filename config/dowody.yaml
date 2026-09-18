@@ -1,0 +1,18 @@
+# Budowa pliku dowodow: wyszukiwanie RAZ na twierdzenie, przed generowaniem.
+#
+# Plik dowodow jest jedynym zrodlem fragmentow dla konfiguracji porownawczych
+# tab. 2.3. Powod: wyszukiwanie przyblizone na tej kolekcji zwraca inna
+# dwudziestke w 12 zapytaniach na 50, wiec dwie konfiguracje odpytujace indeks
+# osobno dostawalyby rozny material, a roznica materialu wygladalaby dokladnie
+# jak roznica miedzy generatorami. Szczegoly w src/pipeline/dowody.py.
+#
+# Budowa wymaga serwera Qdranta z indeksem HNSW; tryb lokalny jest odrzucany,
+# bo odpowiada pelnym przegladem i nie jest architektura z sekcji 3.4.
+#
+# Ten plik buduje dowody dla dziesieciu twierdzen pilotazu, zeby sprawdzic
+# sciezke od konca do konca. Dowody dla zbioru ewaluacyjnego powstana, gdy
+# zbior bedzie zakodowany.
+id_dowodow: dowody-kontrolny-001
+claims_file: data/runs/kontrolny-wejscie.jsonl
+plik: data/evidence/dowody-kontrolny-001.jsonl
+wyszukiwanie: config/wyszukiwanie.yaml

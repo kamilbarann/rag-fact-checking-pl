@@ -1,0 +1,217 @@
+{
+  "purpose": "technical_pilot_C_not_final_experiment",
+  "planned_ids": [
+    "dmg-d045519d30fe",
+    "dmg-872b6041c51a",
+    "dmg-f83046e70ea0"
+  ],
+  "planned_count": 3,
+  "groups": 3,
+  "overlap_with_900_and_repeat30": 0,
+  "configurations": {
+    "B-RAG": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-d045519d30fe",
+            "dmg-f83046e70ea0"
+          ],
+          "structural_error": [
+            "dmg-872b6041c51a"
+          ],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 4,
+      "attempt_statuses": {
+        "ok": 2,
+        "structural_error": 2
+      },
+      "journal_sha256": "a41e1702300d945f898933569e197469deb2cce486569e980a7ab401772a2597"
+    },
+    "B-LLM": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-d045519d30fe",
+            "dmg-f83046e70ea0"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 3,
+      "attempt_statuses": {
+        "ok": 3
+      },
+      "journal_sha256": "9e48ccffef0c11dd485bd1a495becbd2d7475cd5e58c28bb7c70e0608c8e82a2"
+    },
+    "G-RAG": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-d045519d30fe",
+            "dmg-f83046e70ea0"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 3,
+      "attempt_statuses": {
+        "ok": 3
+      },
+      "journal_sha256": "a96c15535577fa59f3cfdf5db72e809771b43850a59d33e5ae60322c2004e01b"
+    },
+    "G-LLM": {
+      "coverage": {
+        "planned_count": 3,
+        "actual_count": 3,
+        "closed_count": 3,
+        "status_ids": {
+          "ok": [
+            "dmg-872b6041c51a",
+            "dmg-d045519d30fe",
+            "dmg-f83046e70ea0"
+          ],
+          "structural_error": [],
+          "transport_error": [],
+          "incomplete": []
+        },
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "unclosed_ids": [],
+        "damaged_tail": null,
+        "complete": true
+      },
+      "request_count": 3,
+      "attempt_statuses": {
+        "ok": 3
+      },
+      "journal_sha256": "0b35e89a9b947c57bfb6dea45afbe2f396daeeb1066d48400bd6389e1df3f0d3"
+    }
+  },
+  "judge": {
+    "hit": {
+      "expected_units": 12,
+      "complete": false,
+      "missing_ids": [],
+      "error_ids": [
+        "dmg-f83046e70ea0#1"
+      ],
+      "journal_rows": 13,
+      "historical_error_rows": 2,
+      "pairs": 60,
+      "journal_sha256": "48289acc2d031a25d3fd65c11c2ec9c1159d22113c76b3c6b1f7656d13fc01e0"
+    },
+    "wiernosc": {
+      "expected_units": 5,
+      "complete": true,
+      "missing_ids": [],
+      "error_ids": [],
+      "journal_rows": 5,
+      "historical_error_rows": 0,
+      "pairs": null,
+      "journal_sha256": "3d9dbc11adef1d09123c22b353d9e8a8ede05188c2184d945a69267a4ebfca8d"
+    }
+  },
+  "manual_join_examples": [
+    {
+      "configuration": "B-RAG",
+      "id": "dmg-d045519d30fe",
+      "article": "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-fa352073da89-0004",
+        "wikipedia-e5c596a6d1e3-0006",
+        "wikipedia-04b0502c6cff-0005"
+      ]
+    },
+    {
+      "configuration": "B-RAG",
+      "id": "dmg-f83046e70ea0",
+      "article": "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/",
+      "citations": [
+        1,
+        2
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-7daf4cfe7490-0006",
+        "mz-3bef9e93272e-0000"
+      ]
+    },
+    {
+      "configuration": "G-RAG",
+      "id": "dmg-d045519d30fe",
+      "article": "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/",
+      "citations": [
+        1,
+        2,
+        4
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-fa352073da89-0004",
+        "wikipedia-e5c596a6d1e3-0006",
+        "wikipedia-04b0502c6cff-0005"
+      ]
+    },
+    {
+      "configuration": "G-RAG",
+      "id": "dmg-872b6041c51a",
+      "article": "https://demagog.org.pl/fake_news/wygenerowane-wybuchy-i-wyjete-z-kontekstu-filmy-fake-newsy-o-iranie-nie-ustaja/",
+      "citations": [
+        1,
+        4
+      ],
+      "cited_fragment_ids": [
+        "wikipedia-65dfb9505970-0022",
+        "wikipedia-db89ee06045e-0003"
+      ]
+    },
+    {
+      "configuration": "G-RAG",
+      "id": "dmg-f83046e70ea0",
+      "article": "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/",
+      "citations": [
+        2
+      ],
+      "cited_fragment_ids": [
+        "mz-3bef9e93272e-0000"
+      ]
+    }
+  ],
+  "forms_verified": true
+}

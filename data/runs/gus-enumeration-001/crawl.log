@@ -1,0 +1,72 @@
+Command: ['/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/.venv/bin/python', '-u', '-m', 'src.corpus.gov', 'enumerate', '--config', '/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/gus-enumeration-001/config.yaml', '--institution', 'gus', '--output-dir', 'data/corpus/gus-inventory']
+  gus: 150 documents, 10 discovery pages, exhausted
+  PDF inventory: 25 HTML inspected, 208 pending, 29 PDF URLs, 0 errors
+  PDF inventory: 50 HTML inspected, 347 pending, 73 PDF URLs, 0 errors
+  PDF inventory: 75 HTML inspected, 423 pending, 121 PDF URLs, 0 errors
+Command: ['/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/.venv/bin/python', '-u', '-m', 'src.corpus.gov', 'enumerate', '--config', '/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/gus-enumeration-001/config.yaml', '--institution', 'gus', '--output-dir', 'data/corpus/gus-inventory']
+  gus: 151 documents, 10 discovery pages, exhausted
+  PDF inventory: 25 HTML inspected, 209 pending, 29 PDF URLs, 0 errors
+  PDF inventory: 50 HTML inspected, 348 pending, 73 PDF URLs, 0 errors
+  PDF inventory: 75 HTML inspected, 424 pending, 121 PDF URLs, 0 errors
+  PDF inventory: 100 HTML inspected, 1349 pending, 164 PDF URLs, 0 errors
+  PDF inventory: 125 HTML inspected, 1426 pending, 187 PDF URLs, 0 errors
+  PDF inventory: 150 HTML inspected, 1431 pending, 211 PDF URLs, 0 errors
+  PDF inventory: 175 HTML inspected, 1406 pending, 240 PDF URLs, 0 errors
+  PDF inventory: 200 HTML inspected, 1381 pending, 265 PDF URLs, 0 errors
+  PDF inventory: 225 HTML inspected, 1356 pending, 285 PDF URLs, 0 errors
+  PDF inventory: 250 HTML inspected, 1331 pending, 309 PDF URLs, 0 errors
+  PDF inventory: 275 HTML inspected, 1306 pending, 334 PDF URLs, 0 errors
+  PDF inventory: 300 HTML inspected, 1281 pending, 358 PDF URLs, 0 errors
+  PDF inventory: 325 HTML inspected, 1256 pending, 383 PDF URLs, 0 errors
+  PDF inventory: 350 HTML inspected, 1231 pending, 408 PDF URLs, 0 errors
+  PDF inventory: 375 HTML inspected, 1206 pending, 433 PDF URLs, 0 errors
+  PDF inventory: 400 HTML inspected, 1181 pending, 457 PDF URLs, 0 errors
+  PDF inventory: 425 HTML inspected, 1156 pending, 482 PDF URLs, 0 errors
+  PDF inventory: 450 HTML inspected, 1131 pending, 507 PDF URLs, 0 errors
+  PDF inventory: 475 HTML inspected, 1106 pending, 532 PDF URLs, 0 errors
+  PDF inventory: 500 HTML inspected, 1081 pending, 558 PDF URLs, 0 errors
+  PDF inventory: 525 HTML inspected, 1056 pending, 585 PDF URLs, 0 errors
+  PDF inventory: 550 HTML inspected, 1031 pending, 610 PDF URLs, 0 errors
+  PDF inventory: 575 HTML inspected, 1006 pending, 635 PDF URLs, 0 errors
+  PDF inventory: 600 HTML inspected, 981 pending, 660 PDF URLs, 0 errors
+  PDF inventory: 625 HTML inspected, 956 pending, 685 PDF URLs, 0 errors
+  PDF inventory: 650 HTML inspected, 931 pending, 710 PDF URLs, 0 errors
+  PDF inventory: 675 HTML inspected, 906 pending, 735 PDF URLs, 0 errors
+  PDF inventory: 700 HTML inspected, 881 pending, 760 PDF URLs, 0 errors
+  PDF inventory: 725 HTML inspected, 856 pending, 785 PDF URLs, 0 errors
+  PDF inventory: 750 HTML inspected, 831 pending, 810 PDF URLs, 0 errors
+  PDF inventory: 775 HTML inspected, 806 pending, 835 PDF URLs, 0 errors
+  PDF inventory: 800 HTML inspected, 781 pending, 860 PDF URLs, 0 errors
+  PDF inventory: 825 HTML inspected, 756 pending, 885 PDF URLs, 0 errors
+  PDF inventory: 850 HTML inspected, 731 pending, 910 PDF URLs, 0 errors
+  PDF inventory: 875 HTML inspected, 706 pending, 936 PDF URLs, 0 errors
+  PDF inventory: 900 HTML inspected, 681 pending, 961 PDF URLs, 0 errors
+  PDF inventory: 925 HTML inspected, 657 pending, 986 PDF URLs, 0 errors
+  PDF inventory: 950 HTML inspected, 632 pending, 1011 PDF URLs, 0 errors
+  PDF inventory: 975 HTML inspected, 607 pending, 1036 PDF URLs, 0 errors
+  PDF inventory: 1000 HTML inspected, 582 pending, 1061 PDF URLs, 0 errors
+  PDF inventory: 1025 HTML inspected, 557 pending, 1082 PDF URLs, 0 errors
+  PDF inventory: 1050 HTML inspected, 532 pending, 1107 PDF URLs, 0 errors
+  PDF inventory: 1075 HTML inspected, 507 pending, 1132 PDF URLs, 0 errors
+  PDF inventory: 1100 HTML inspected, 482 pending, 1157 PDF URLs, 0 errors
+  !! PDF inventory: {'url': 'https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/ze-wzgledu-na-termin-dostepnosci-danych-dotyczacych-systemu-wag-dane-dostepne-sa-w-marcu-wstepny-eksperymentalny-szybki-szacunek-cen-konsumpcyjnych-nie-bedzie-publikowany-,8,26.html', 'error': 'HTTPError: 404 Client Error: Not Found for url: https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/ze-wzgledu-na-termin-dostepnosci-danych-dotyczacych-systemu-wag-dane-dostepne-sa-w-marcu-wstepny-eksperymentalny-szybki-szacunek-cen-konsumpcyjnych-nie-bedzie-publikowany-,8,26.html'}
+  PDF inventory: 1124 HTML inspected, 457 pending, 1180 PDF URLs, 1 errors
+  PDF inventory: 1149 HTML inspected, 432 pending, 1205 PDF URLs, 1 errors
+  PDF inventory: 1174 HTML inspected, 407 pending, 1230 PDF URLs, 1 errors
+  PDF inventory: 1199 HTML inspected, 382 pending, 1255 PDF URLs, 1 errors
+  PDF inventory: 1224 HTML inspected, 357 pending, 1280 PDF URLs, 1 errors
+  PDF inventory: 1249 HTML inspected, 332 pending, 1305 PDF URLs, 1 errors
+  PDF inventory: 1274 HTML inspected, 307 pending, 1330 PDF URLs, 1 errors
+  PDF inventory: 1299 HTML inspected, 282 pending, 1355 PDF URLs, 1 errors
+  PDF inventory: 1324 HTML inspected, 257 pending, 1380 PDF URLs, 1 errors
+  PDF inventory: 1349 HTML inspected, 232 pending, 1405 PDF URLs, 1 errors
+  PDF inventory: 1374 HTML inspected, 207 pending, 1430 PDF URLs, 1 errors
+  PDF inventory: 1399 HTML inspected, 182 pending, 1455 PDF URLs, 1 errors
+  PDF inventory: 1424 HTML inspected, 157 pending, 1480 PDF URLs, 1 errors
+  PDF inventory: 1449 HTML inspected, 132 pending, 1505 PDF URLs, 1 errors
+  PDF inventory: 1474 HTML inspected, 107 pending, 1530 PDF URLs, 1 errors
+  PDF inventory: 1499 HTML inspected, 82 pending, 1537 PDF URLs, 1 errors
+  PDF inventory: 1524 HTML inspected, 57 pending, 1553 PDF URLs, 1 errors
+  PDF inventory: 1549 HTML inspected, 32 pending, 1576 PDF URLs, 1 errors
+  PDF inventory: 1574 HTML inspected, 7 pending, 1595 PDF URLs, 1 errors
+Enumeration 2026-09-06: 1582 URLs -> data/corpus/gus-inventory/gov_urls.jsonl

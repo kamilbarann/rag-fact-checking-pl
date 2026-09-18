@@ -1,0 +1,82 @@
+# Konfiguracja porownawcza G-RAG z tab. 2.3 metodologii.
+# GPT-5.6 Terra z retrievalem. Model frontier z retrievalem.
+#
+# Cztery konfiguracje zamiast szesciu z tab. 2.3: C-RAG i C-LLM (Claude Sonnet 4.6)
+# nie sa uruchamiane. Powod i zakres odstepstwa opisane w docs/decyzje.md.
+#
+# Blok models jest identyczny we wszystkich czterech plikach. Rozni je wylacznie
+# model_profile, retrieval, run_id i dziennik. Zmiana profilu lub trybu wymaga
+# nowego run_id.
+run_id: testowy-g-rag-001
+model_profile: openai
+retrieval: true
+journal: data/runs/testowy-g-rag-001.jsonl
+prompts:
+  # verdict_rag_v1: wersja wybrana po porownaniu z v2 i v3, patrz docs/decyzje.md.
+  rag: prompts/verdict_rag_v1.md
+  no_retrieval: prompts/verdict_no_retrieval_v1.md
+  repair: prompts/verdict_repair_v1.md
+generation:
+  temperature: 0
+  max_tokens: 512
+  seed: 42
+  structural_retries: 1
+transport:
+  timeout_seconds: 120
+  max_attempts: 3
+  initial_delay_seconds: 2
+  max_delay_seconds: 30
+models:
+  bielik:
+    provider: bielik
+    model: Bielik-11B-v3.0-Instruct
+    endpoint: http://127.0.0.1:18080/v1/chat/completions
+    api_key_env: null
+    seed_supported: true
+    # Target: llama.cpp-compatible server with this alias and four-bit weights.
+    # Required Colab version, not the locally observed Ollama 0.33.2.
+    deployment:
+      quantization_bits: 4
+      # SHA-256 computed over the complete 6,724,051,584-byte Q4_K_M GGUF.
+      weights_sha256: c16841621efe93c7c8ebf1b374709a96276f3741e649f83ed90131a7b5ad23a8
+      # Install this exact version with the [server] extra and CUDA support.
+      # Verify the installed version before freezing; see docs/zamrozenie.md.
+      server_version: llama-cpp-python==0.3.35
+      # Ustawienia serwera inferencyjnego wpływające na WYJŚCIE, nie na samą
+      # szybkość. Bez nich przebieg z oknem 4096 i z oknem 8192 zamrażały się
+      # identycznie, mimo że pierwszy obcinał najdłuższemu promptowi ponad
+      # tysiąc tokenów, a model odpowiadał bez części własnej instrukcji.
+      runtime:
+        # Musi pomieścić prompt i odpowiedź. Najdłuższy zmierzony prompt RAG ma
+        # 4827 tokenów, limit odpowiedzi 512.
+        context_window: 8192
+        # Domyślna wartość serwera. Pomiar nie wykazał różnicy przy 1024 ani
+        # 2048, więc nie zamrażamy zmiany, której efektu nie widać.
+        batch_size: 512
+        # Observed n_ubatch in the L4 startup log on 2026-09-11.
+        micro_batch_size: 512
+        flash_attention: "disabled"
+        kv_cache_type: "f16"
+        # 51 z 51 warstw na akceleratorze. Inny podział to inne obliczenie.
+        gpu_layers: 51
+  openai:
+    provider: openai
+    model: gpt-5.6-terra
+    endpoint: https://api.openai.com/v1/chat/completions
+    api_key_env: OPENAI_API_KEY
+    seed_supported: true
+    reasoning_effort: none
+  anthropic:
+    provider: anthropic
+    model: claude-sonnet-4-6
+    endpoint: https://api.anthropic.com/v1/messages
+    api_key_env: ANTHROPIC_API_KEY
+    api_version: '2023-06-01'
+    seed_supported: false
+  gemini:
+    # Interfejs czwartego modelu z metodologii; prompt sędziego poza tym etapem.
+    provider: gemini
+    model: gemini-2.5-flash
+    endpoint: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent
+    api_key_env: GEMINI_API_KEY
+    seed_supported: true

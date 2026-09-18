@@ -1,0 +1,54 @@
+# Lokalne poświadczenia; jedyny publiczny szablon ma puste pola.
+.env
+.env.*
+!.env.example
+
+# Środowisko, cache i pliki systemowe.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+~$*
+tmp_pack_*
+
+# Dane źródłowe i nieobjęte publiczną migawką zasoby pomocnicze.
+data/raw/
+data/corpus/
+data/pilot/
+data/evidence/
+data/evaluation/
+data/runs/*.zip
+data/index/*
+!data/index/eksport/
+data/index/eksport/*
+!data/index/eksport/manifest.json
+
+# Dokumentacja kwalifikacji i trzy zatwierdzone pliki wykonawcze.
+docs/*
+!docs/kodeks_kwalifikacji.md
+notebooks/*
+!notebooks/colab_pipeline.py
+!notebooks/colab_pipeline.ipynb
+!notebooks/colab_probe_vscode.py
+
+# Instrukcje robocze, sesje i plany nie należą do materiałów badania.
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+.codex/
+.agents/
+.aider*
+PLAN.md
+START.md
+ROADMAP*
+roadmap*
+roadmapa*
+
+# Publiczne pliki Markdown: README, kodeks i zamrożone prompty badawcze.
+*.md
+!README.md
+!docs/kodeks_kwalifikacji.md
+!prompts/*.md

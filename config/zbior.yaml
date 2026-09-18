@@ -1,0 +1,29 @@
+# Budowa zbioru ewaluacyjnego: grupa odniesienia i podzial (spec 3.3.1, 3.3.2).
+# Historical split configuration. The approved 2026-09-10 workflow is
+# config/audyt_zbioru.yaml; do not export with the legacy 0.7 split commands.
+
+rekordy: "data/corpus/demagog_records.jsonl"
+
+# Kodowanie badacza, na ktorym budowany jest zbior. WYLACZNIE pliki kodowane
+# jedna wersja kodeksu. Probka walidacyjna 120 byla kodowana wersja 2 i jest
+# tu celowo nieobecna: zbior z dwoch wersji regul decyzyjnych bylby
+# niespojnoscia trudniejsza do obronienia niz mniejsza licznosc.
+kodowanie:
+  - "data/pilot/kodowanie_kodowanie_reczne_500_czesc1_p1.csv"
+  - "data/pilot/kodowanie_kodowanie_reczne_500_czesc2_p1.csv"
+  - "data/pilot/kodowanie_kodowanie_reczne_400_czesc3_p1.csv"
+
+# Dziennik klasyfikacji wspomaganej. Nie zasila juz zbioru; zostaje do
+# raportowania zgodnosci jako osobnego ustalenia.
+dziennik_klasyfikacji: "data/runs/klasyfikacja_abc.jsonl"
+
+wyjscie_grupa_odniesienia: "data/eval/grupa_odniesienia.jsonl"
+wyjscie_podzial: "data/eval/podzial.json"
+
+# Zakladany udzial czesci rozwojowej. Wartosc zakladana, nie osiagana:
+# przy zmiennej wielkosci grup niezaleznosci dokladna stratyfikacja jest
+# nieosiagalna, wiec przydzial idzie zachlannie w te strone, a raportowane
+# sa proporcje faktycznie osiagniete.
+udzial_rozwojowej: 0.7
+
+ziarno: 20260906

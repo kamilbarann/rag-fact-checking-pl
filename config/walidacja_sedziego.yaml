@@ -1,0 +1,69 @@
+# Approved 2026-09-10; plan only. Do not draw before frozen protocol and test data.
+status: approved_plan_not_sampled
+population: main_test_only
+expected_claims: 77
+evaluation_config: config/ewaluacja_testowa.yaml
+population_claims_file: data/eval/twierdzenia_testowe.jsonl
+freeze_manifest: data/runs/freezes/konfiguracja-testowa-v2/manifest.json
+excluded_resources: [development_h3, reference_group, exploratory]
+generator: random.Random.sample
+rng: MT19937
+ordering: sorted_permanent_ids
+sampling_replacement: false
+hit:
+  sampling_unit: claim
+  scoring_unit: claim_fragment_pair
+  claims: 30
+  all_candidates_per_claim: 20
+  seed: 20260910
+  expected_pairs: 600
+  uncertainty_group: demagog_article_url
+  hidden: [judge_rating, generator_response, ranking_position]
+faithfulness:
+  sampling_unit: generator_response
+  eligible: current_faithfulness_metric_denominator
+  independent_draws: true
+  configurations:
+    B-RAG: {responses: 15, seed: 20260911}
+    G-RAG: {responses: 15, seed: 20260912}
+  shortage: all_available_report_actual_count
+  empty_citations: not_applicable
+  hidden: [judge_rating, generator_identity]
+selection_independent_of: [judge_rating, generator_verdict_correctness]
+# Acceptance rules settled by the author on 2026-09-11, before the judge ran on
+# real material and before any rating was seen. Full reasoning: docs/decyzje.md,
+# entry "2026-09-11 - kryteria akceptacji walidacji sedziego", points 1 to 7.
+acceptance:
+  status: approved
+  hit:
+    # Historical number carried over from methodology section 2.4. It is now
+    # scoped by agreement_level: it binds at the pair level and nowhere else.
+    historical_kappa_threshold: 0.7
+    # Point 1. The threshold applies only to agreement on claim-fragment pairs,
+    # that is to the 600 ratings, because that is the measure with the largest
+    # number of observations.
+    agreement_level: claim_fragment_pair
+    # Point 1, second half. Agreement of the three Hit indicators computed on
+    # the 30 claims is reported descriptively, with no threshold attached.
+    hit_indicators_on_claims: descriptive_no_threshold
+    # Point 2. Deliberately absent: exactly one measure is bound, so no rule
+    # could be used to pick a more convenient coefficient after seeing ratings.
+    combination_rule_if_multiple_measures: not_applicable_single_bound_measure
+    # Point 3. An undefined coefficient under a single shared category is not a
+    # failed criterion; report percent agreement with margins and describe the
+    # undefinedness as a property of the measure.
+    undefined_kappa_policy: report_percent_agreement_with_margins_not_a_failure
+    # Point 4. No additional manual rating; the scope of conclusions narrows
+    # instead. A difference found despite instrument noise stays evidential, a
+    # non-conclusive result is uninformative rather than evidence of no effect,
+    # and the 30 own ratings are reported alongside as a parallel Hit@5 estimate.
+    fallback: no_additional_manual_rating_conclusion_scope_narrowed
+  faithfulness:
+    # Point 5. No numeric threshold for either aspect: 15 answers per
+    # configuration cannot carry a threshold decision. Results are exploratory.
+    criterion: no_numeric_threshold_exploratory_status
+    # Point 6. As point 3, extended to an empty citation-correctness
+    # denominator: the result is undefined and reported as undefined, not zero.
+    undefined_kappa_policy: report_percent_agreement_with_margins_undefined_stays_undefined
+    # Point 7. Nothing to trigger it, since no threshold can be missed.
+    fallback: not_applicable_no_threshold_to_fail

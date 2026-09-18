@@ -1,0 +1,24 @@
+# Przebieg kontrolny przez PLIK DOWODOW, nie przez zywy indeks.
+#
+# Sprawdza sciezke, ktora pojda cztery konfiguracje tab. 2.3: wyszukiwanie
+# wykonane raz, wczesniej, przez src/pipeline/dowody.py, a przebieg tylko
+# odtwarza zapisana pule. Ten przebieg nie odpytuje Qdranta w ogole.
+#
+# Nie jest to przebieg ewaluacyjny i nie liczy sie na nim zadnej metryki.
+run_id: kontrolny-dowody-001
+configuration_name: B-RAG
+generation_config: config/generation_kontrolny_dowody.yaml
+claims_file: data/runs/kontrolny-wejscie.jsonl
+journal: data/runs/kontrolny-dowody-001.jsonl
+corpus:
+  version: development-unfrozen
+  manifest_sha256: null
+retrieval:
+  enabled: true
+  backend_id: dowody-odtworzenie
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  dowody: data/evidence/dowody-kontrolny-001.jsonl
+  dowody_sha256: e8c95cfd20e6657f70725e4e3e2fa8a38ea0974efe9428afc588f103c8256d87
+  wariant: gesty_reranking

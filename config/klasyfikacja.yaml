@@ -1,0 +1,32 @@
+# Klasyfikacja wspomagana kryterium A+B+C (sekcja 8 kodeksu kwalifikacji).
+# Parametry przebiegu, nie w kodzie i nie w argumentach wywolania.
+
+id_przebiegu: "kwal-001"
+
+prompt: "prompts/klasyfikacja_abc_v1.md"
+
+model:
+  # Dostawca wybrany po tym, ktory klucz jest uzupelniony w .env.
+  dostawca: "google"
+  # Nazwa stabilna, nie preview: model wycofany po przebiegu unieważnilby
+  # odtwarzalnosc klasyfikacji, a kappa Cohena odnosi sie do konkretnego modelu.
+  nazwa: "gemini-2.5-flash"
+  # Tryb zachlanny za CLAUDE.md. SDK Google przyjmuje ten parametr; SDK
+  # anthropic 1.4.0 juz nie, co odnotowano w docs/decyzje.md.
+  temperatura: 0
+  # Zapas ponad osiem wierszy odpowiedzi, bo model rozumujacy zalicza tokeny
+  # rozumowania do limitu wyjscia i przy ciasnym limicie ucialby odpowiedz.
+  max_tokenow: 6000
+
+# Zakres: podprobka 1200 oraz proba walidacyjna 120. Te 120 sluza wylacznie
+# porownaniu z kodowaniem badacza przy liczeniu kappy Cohena. Do zbioru
+# ewaluacyjnego wchodza etykiety badacza, nigdy etykiety modelu.
+wejscie:
+  - "data/pilot/klasyfikacja_1200.csv"
+  - "data/pilot/walidacja_120.csv"
+
+dziennik: "data/runs/klasyfikacja_abc.jsonl"
+
+# Odstep miedzy wywolaniami i liczba ponowien przy bledzie dostawcy.
+odstep_sekund: 0.2
+ponowienia: 5

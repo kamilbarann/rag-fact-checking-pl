@@ -1,0 +1,10 @@
+{
+  "run_id": "gus-fetch-003",
+  "runner_pid": 96698,
+  "stage": "fetch",
+  "state": "complete",
+  "child_pid": 96700,
+  "updated_at": "2026-09-06T17:29:12.511693+00:00",
+  "caffeinate_pid": 96699,
+  "exit_code": 0
+}

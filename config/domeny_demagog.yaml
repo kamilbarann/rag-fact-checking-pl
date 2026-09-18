@@ -1,0 +1,108 @@
+# Kategorie tematyczne portalu Demagog, w ktorych moga znajdowac sie twierdzenia
+# z poszczegolnych domen kryterium A (sekcja 2.1.2 metodologii).
+#
+# UWAGA CO DO ODCZYTU. To NIE jest odwzorowanie domen na kategorie ani definicja
+# domeny przez kategorie. Lista `kategorie_kandydujace` mowi wylacznie tyle, ze
+# twierdzenie nalezace do danej domeny ma szanse byc otagowane ta kategoria przez
+# redakcje portalu. Wiersz czytany doslownie jako rownowaznosc bylby bledem
+# operacjonalizacji: `nadzor_finansowy` obejmuje nadzor nad systemem bankowym,
+# a nie polityke fiskalna, mimo ze kandydujaca kategoria `finanse` zawiera jedno
+# i drugie. O przynaleznosci twierdzenia do domeny rozstrzyga wylacznie krok drugi
+# kwalifikacji, wykonywany recznie wedlug pelnego kryterium A+B+C.
+#
+# UWAGA CO DO POZIOMU HIERARCHII. Taksonomia `tematy` portalu ma 36 slugow
+# najwyzszego poziomu i 123 liscie. Ta tabela wymienia wylacznie rodzicow.
+# Na podstronie opracowania tagi wystepuja jako slugi plaskie (`koronawirus`,
+# nie `zdrowie/koronawirus`), dlatego parser normalizuje kazdy tag do rodzica
+# po mapie zbudowanej z `tematy-sitemap.xml`, a dopiero potem szuka go tutaj.
+#
+# UWAGA CO DO NADMIAROWOSCI. Tabela sluzy pierwszemu, automatycznemu krokowi
+# kwalifikacji z sekcji 3.3.1 i jest celowo nadmiarowa: ma nie zgubic opracowania,
+# ktore moze nalezec do domeny. Dopisanie domeny do kategorii juz wymienionej przy
+# innej domenie nie zwieksza liczby rekordow wpuszczanych do kroku drugiego,
+# a jedynie rozszerza liste domen kandydujacych przy rekordzie.
+
+# Brzmienie nazw i zakresow za sekcja 2.1.2. Nie zmieniac bez zmiany w tekscie pracy.
+domeny:
+
+  zdrowie_publiczne:
+    nazwa: "Zdrowie publiczne"
+    zakres: "szczepienia, leki, pandemie, polityka zdrowotna"
+    kategorie_kandydujace: [zdrowie]
+
+  bezpieczenstwo_panstwa:
+    nazwa: "Bezpieczenstwo panstwa"
+    zakres: "sluzby specjalne, wojsko, sytuacje kryzysowe"
+    # Dzieci `bezpieczenstwo`: nato, policja, sluzby-specjalne, wojsko.
+    kategorie_kandydujace: [bezpieczenstwo]
+
+  procesy_wyborcze:
+    nazwa: "Procesy wyborcze"
+    zakres: "organizacja wyborow, liczenie glosow, integralnosc procesu"
+    # Dzieci `wybory`: referendum, wybory-europarlamentarne, wybory-parlamentarne,
+    # wybory-prezydenckie, wybory-samorzadowe.
+    kategorie_kandydujace: [wybory]
+
+  nadzor_finansowy:
+    nazwa: "Nadzor finansowy"
+    zakres: "dzialalnosc NBP, KNF, stabilnosc systemu bankowego"
+    # `finanse` (dzieci: budzet, podatki) jest kategoria portalu najblizsza tej
+    # domenie, ale znacznie od niej szersza.
+    # `gospodarka` dolaczona po pomiarze czulosci filtra. Przeglad 20 losowych
+    # rekordow tej kategorii nie wykazal twierdzen o nadzorze bankowym, ale byl
+    # na to pytanie za slaby: w probce 405 twierdzen sa tylko 3 takie przypadki.
+    # Celowane wyszukiwanie znalazlo jedno, wprost o prezesie NBP, otagowane
+    # wlasnie `gospodarka`.
+    kategorie_kandydujace: [finanse, gospodarka]
+
+  instytucje_europejskie:
+    nazwa: "Instytucje europejskie i miedzynarodowe"
+    zakres: "Unia Europejska, WHO, NATO"
+    # `bezpieczenstwo` wymienione, bo NATO jest w taksonomii portalu jego dzieckiem.
+    # `wybory` wymienione, bo wybory europarlamentarne sa jego dzieckiem.
+    kategorie_kandydujace: [sprawy-miedzynarodowe, bezpieczenstwo, wybory]
+
+  ratownictwo_kryzysowe:
+    nazwa: "Ratownictwo i zarzadzanie kryzysowe"
+    zakres: "Rzadowe Centrum Bezpieczenstwa, sluzby ratunkowe"
+    # Portal nie ma kategorii odpowiadajacej tej domenie. Najblizsza jest
+    # `bezpieczenstwo` wraz z dzieckiem `policja`. Domena moze wyjsc pusta,
+    # co wymaga osobnej decyzji.
+    kategorie_kandydujace: [bezpieczenstwo]
+
+  ekologia_regulacyjna:
+    nazwa: "Ekologia w wymiarze regulacyjnym"
+    zakres: "Europejski Zielony Lad, polityka klimatyczna"
+    kategorie_kandydujace: [ekologia, klimat, energetyka]
+
+# Slugi najwyzszego poziomu swiadomie nieprzypisane do zadnej domeny.
+# Lista jest wyczerpujaca wzgledem 36 slugow najwyzszego poziomu taksonomii,
+# zeby dalo sie skontrolowac, ze zaden nie zostal pominiety przez przeoczenie.
+bez_domeny:
+  administracja-publiczna: "Ustroj i funkcjonowanie urzedow, poza zakresem wszystkich siedmiu domen."
+  celebryci:               "Osoby publiczne spoza polityki, brak zwiazku z wrazliwoscia spoleczna."
+  cyfryzacja:              "Uslugi cyfrowe panstwa, nie nadzor ani bezpieczenstwo w rozumieniu kryterium A."
+  edukacja:                "Szkolnictwo, domena nieujeta w kryterium A."
+  edukacja-medialna:       "Kompetencje medialne odbiorcow, temat metodologiczny portalu."
+  fact-checking:           "Typ wpisu o warsztacie portalu, nie tematyka twierdzenia."
+  fake-news:               "Typ wpisu, nie tematyka twierdzenia."
+  faktoidy:                "Typ wpisu, nie tematyka twierdzenia."
+  historia:                "Zdarzenia przeszle, brak zwiazku z biezaca wrazliwoscia instytucjonalna."
+  infrastruktura:          "Budownictwo i transport, domena nieujeta w kryterium A."
+  internetowe-oszustwa:    "Oszustwa wobec osob prywatnych, nie podwazanie instytucji."
+  kosmos:                  "Astronomia i loty kosmiczne, domena nieujeta w kryterium A."
+  kultura:                 "Sztuka i zycie kulturalne, domena nieujeta w kryterium A."
+  media:                   "Rynek medialny, nie tematyka wrazliwa w rozumieniu kryterium A."
+  nowe-media:              "Platformy i formaty medialne, jak wyzej."
+  obietnice-wyborcze:      "Obietnice dotycza przyszlosci, wiec odpadaja na kryterium B niezaleznie od tematyki."
+  polityka:                "Kategoria ogolna, zbyt szeroka, by wskazywac ktorakolwiek domene."
+  polityka-krajowa:        "Biezaca polityka i sprawy samorzadowe, kategoria ogolna."
+  polityka-spoleczna:      "Swiadczenia, emerytury i demografia, poza zakresem siedmiu domen."
+  religia:                 "Zycie religijne, domena nieujeta w kryterium A."
+  rolnictwo:               "Produkcja rolna, poza regulacyjnym wymiarem ekologii."
+  social-media:            "Kanal rozpowszechniania, nie tematyka twierdzenia."
+  sport:                   "Domena nieujeta w kryterium A."
+  stowarzyszenie-i-portal: "Wpisy o samym Demagogu, nie material faktograficzny."
+  technologia:             "Technologie cywilne i AI; przeglad 20 rekordow nie wykazal twierdzen o cyberbezpieczenstwie panstwa."
+  turystyka:               "Domena nieujeta w kryterium A."
+  wymiar-sprawiedliwosci:  "Sady i konstytucja, domena nieujeta w kryterium A."

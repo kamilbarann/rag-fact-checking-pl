@@ -1,0 +1,19 @@
+# Approved comparison plan; the corpus export is pinned, RAG uses shared evidence.
+# The pipeline owns run_id and journal and overrides the generation profile in memory.
+run_id: rozwojowy-b-llm-001
+configuration_name: B-LLM
+generation_config: config/generation_b_llm.yaml
+claims_file: data/eval/twierdzenia_rozwojowe.jsonl
+journal: data/runs/rozwojowy-b-llm-001.jsonl
+corpus:
+  version: qdrant-export-175264560791
+  manifest_sha256: 1752645607916d6a0944a78f9d4fbf2995fcdf03373a3e5d43af763e1b12e13c
+retrieval:
+  enabled: false
+  backend_id: none
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  dowody: null
+  dowody_sha256: null
+  wariant: null

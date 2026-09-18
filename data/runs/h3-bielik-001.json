@@ -1,0 +1,1472 @@
+{
+  "observation_rule": "closed_service_completion_ok_or_structural_error",
+  "complete": true,
+  "expected_measurements": 200,
+  "outcomes": {
+    "ok": 155,
+    "structural_error": 45
+  },
+  "all_closed": {
+    "observations": 200,
+    "stages_ms": {
+      "kodowanie": {
+        "median": 19.523141000263422,
+        "p90": 22.550358700027573
+      },
+      "wyszukiwanie": {
+        "median": 7.875130499996885,
+        "p90": 22.188651399847004
+      },
+      "reranking": {
+        "median": 624.47227749999,
+        "p90": 770.9173926994481
+      },
+      "generowanie": {
+        "median": 10142.603405000045,
+        "p90": 18040.177691100056
+      },
+      "razem": {
+        "median": 10830.075932500222,
+        "p90": 18696.343870100194
+      }
+    }
+  },
+  "ok_only": {
+    "observations": 155,
+    "stages_ms": {
+      "kodowanie": {
+        "median": 19.545713999832515,
+        "p90": 22.594082199429977
+      },
+      "wyszukiwanie": {
+        "median": 7.878479000282823,
+        "p90": 19.458402199779812
+      },
+      "reranking": {
+        "median": 654.9214319993553,
+        "p90": 768.5441785997682
+      },
+      "generowanie": {
+        "median": 9727.055486000609,
+        "p90": 11715.750645599474
+      },
+      "razem": {
+        "median": 10405.957691999902,
+        "p90": 12648.11164419989
+      }
+    }
+  },
+  "structural_errors": 45,
+  "structural_error_rate": 0.225,
+  "cache_failure": null,
+  "purpose": "h3_latency",
+  "id_przebiegu": "h3-bielik-001",
+  "confidence_level": 0.95,
+  "stages_ms": {
+    "kodowanie": {
+      "median": 19.523141000263422,
+      "p90": 22.550358700027573,
+      "intervals": {
+        "classical": {
+          "estimate": 19.523141000263422,
+          "ci_low": 19.414958000197657,
+          "ci_high": 19.60281150013543,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "claim",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": null,
+          "group_members": null
+        },
+        "grouped": {
+          "estimate": 19.523141000263422,
+          "ci_low": 19.417166000039288,
+          "ci_high": 19.60281150013543,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "article_url",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": 40,
+          "group_members": {
+            "https://demagog.org.pl/fake_news/bill-gates-hoduje-genetycznie-modyfikowane-komary-fake-news/": [
+              "dmg-b911c9885437"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-kotem-a-grypa-lwem-fake-news/": [
+              "dmg-d5caf2bceb6b"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-to-pseudo-pandemia-falszywe-informacje/": [
+              "dmg-7c20864cb936"
+            ],
+            "https://demagog.org.pl/fake_news/czy-orban-ujawnil-unijna-korupcje-uwaga-na-rosyjska-propagande/": [
+              "dmg-563ec2614c9e"
+            ],
+            "https://demagog.org.pl/fake_news/konspiracyjny-film-z-2009-roku-o-pandemii-falszywe-doniesienia/": [
+              "dmg-481063cbfe26"
+            ],
+            "https://demagog.org.pl/fake_news/martyka-zarzuca-medykom-brak-skutecznosci-w-leczeniu-covid-19/": [
+              "dmg-f5d6275daa91"
+            ],
+            "https://demagog.org.pl/fake_news/miernik-5g-potwierdzil-zabojcze-promieniowanie-fake-news/": [
+              "dmg-7eaff8c90d43"
+            ],
+            "https://demagog.org.pl/fake_news/neurotoksyny-i-choroby-przewlekle-po-szczepieniach-u-dzieci-to-falsz/": [
+              "dmg-f0d0b71bd16b"
+            ],
+            "https://demagog.org.pl/fake_news/pfizer-wreszcie-sie-przyznal-efekty-uboczne-sa-znane-od-dawna/": [
+              "dmg-cf08b21096f7"
+            ],
+            "https://demagog.org.pl/fake_news/ratkowska-o-szczepionkach-nowotworach-i-lekarzach-wyjasniamy/": [
+              "dmg-1455467494b0"
+            ],
+            "https://demagog.org.pl/fake_news/szczepienia-na-hpv-bezpieczne-i-zalecane-ale-nie-obowiazkowe/": [
+              "dmg-99adfa23a4ca"
+            ],
+            "https://demagog.org.pl/fake_news/szczepionka-na-wzw-b-badana-dluzej-niz-5-dni-dezinformacja-zdrowotna-piotra-witczaka/": [
+              "dmg-8dc922acda28"
+            ],
+            "https://demagog.org.pl/fake_news/wloski-reportaz-dowodzi-szkodliwosci-szczepionek-falsz/": [
+              "dmg-622215921502"
+            ],
+            "https://demagog.org.pl/fake_news/zabojcze-plany-depopulacji-grupy-bilderberg-falsz/": [
+              "dmg-f83f686c67bb"
+            ],
+            "https://demagog.org.pl/fake_news/zielony-lad-to-spisek-swiatowego-forum-ekonomicznego-falsz/": [
+              "dmg-5bf3e11b0711"
+            ],
+            "https://demagog.org.pl/fake_news/zmarl-nagle-popularny-film-o-szczepionkach-powiela-fake-newsy/": [
+              "dmg-6615f213ec86"
+            ],
+            "https://demagog.org.pl/fake_news/zydzi-przenosza-izrael-do-ukrainy-to-teoria-spiskowa/": [
+              "dmg-e0af1b563e49"
+            ],
+            "https://demagog.org.pl/wypowiedzi/co-moze-zrobic-zaufany-sygnalista-wyjasniamy-przepisy-dsa/": [
+              "dmg-61226bd66bec"
+            ],
+            "https://demagog.org.pl/wypowiedzi/czy-sedziom-w-niemczech-przysluguje-immunitet/": [
+              "dmg-0f2466747f1b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/dyrektywa-azylowa-nakazuje-wyplaty-25-tys-zl-na-osobe-falsz/": [
+              "dmg-17a6e8f8524f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-dzieci-w-polsce-jest-otylych/": [
+              "dmg-3ded972219b3"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-przypada-na-lokal-wyborczy-w-polsce-i-w-panstwach-europy/": [
+              "dmg-f54a6204c701"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-zachorowuje-i-umiera-dziennie-na-nowotwory/": [
+              "dmg-efb5d04c13c6"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-prob-samobojczych-wsrod-dzieci-i-mlodziezy-odnotowano-w-2020-roku/": [
+              "dmg-51c7a87cd792"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-samobojstw-dzieci-zakonczylo-sie-w-zeszlym-roku-zgonem/": [
+              "dmg-63fcab98c96a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jacek-wilk-o-ukrywanej-umowie-z-ukraina-to-falsz/": [
+              "dmg-1fda01d5834b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-szybko-rosnie-liczba-potwierdzonych-przypadkow-koronawirusa/": [
+              "dmg-fa1402c3d7bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-wygladaja-statystyki-eutanazji-w-holandii/": [
+              "dmg-48cc88d9a99d"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jaki-odsetek-polskiego-spoleczenstwa-ma-problem-z-alkoholem/": [
+              "dmg-b3053d5c4a99"
+            ],
+            "https://demagog.org.pl/wypowiedzi/kolejne-wzrosty-cen-na-rynku-pradu-i-gazu/": [
+              "dmg-45be48a98172"
+            ],
+            "https://demagog.org.pl/wypowiedzi/malopolska-gielda-rolna-inwestycji-nie-porzucono-dla-ukrainy/": [
+              "dmg-801bec4861bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/referendum-w-moldawii-grzegorz-braun-powiela-rosyjska-dezinformacje/": [
+              "dmg-4cd9f5c0dee1"
+            ],
+            "https://demagog.org.pl/wypowiedzi/rosnie-liczba-zakazen-wirusem-hiv-rekordowy-rok-2023/": [
+              "dmg-e7c89db819b9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/szczepienia-na-covid-19-skuteczne-w-12-proc-to-dezinformacja/": [
+              "dmg-a06db55a92b7"
+            ],
+            "https://demagog.org.pl/wypowiedzi/tanie-papierosy-w-polsce-polakow-stac-na-wiecej-paczek/": [
+              "dmg-6d40adb46d5b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/unia-nie-zabierze-naszych-oszczednosci-bledna-interpretacja-skalika/": [
+              "dmg-683b1c26ce58"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wsparcie-dla-przedsiebiorcow-po-powodzi/": [
+              "dmg-1d4904f4086f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/": [
+              "dmg-12b3873aa0a9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zolnierze-usa-na-czele-defilady-wojska-polskiego-to-nieprawda/": [
+              "dmg-17dad0d96b7a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zwroty-pan-i-pani-nie-zostaly-zakazane-w-ue-wyjasniamy/": [
+              "dmg-88ecb6f8d64e"
+            ]
+          }
+        }
+      }
+    },
+    "wyszukiwanie": {
+      "median": 7.875130499996885,
+      "p90": 22.188651399847004,
+      "intervals": {
+        "classical": {
+          "estimate": 7.875130499996885,
+          "ci_low": 7.771348500227759,
+          "ci_high": 7.992921999175451,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "claim",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": null,
+          "group_members": null
+        },
+        "grouped": {
+          "estimate": 7.875130499996885,
+          "ci_low": 7.77122599993163,
+          "ci_high": 7.992334999926243,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "article_url",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": 40,
+          "group_members": {
+            "https://demagog.org.pl/fake_news/bill-gates-hoduje-genetycznie-modyfikowane-komary-fake-news/": [
+              "dmg-b911c9885437"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-kotem-a-grypa-lwem-fake-news/": [
+              "dmg-d5caf2bceb6b"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-to-pseudo-pandemia-falszywe-informacje/": [
+              "dmg-7c20864cb936"
+            ],
+            "https://demagog.org.pl/fake_news/czy-orban-ujawnil-unijna-korupcje-uwaga-na-rosyjska-propagande/": [
+              "dmg-563ec2614c9e"
+            ],
+            "https://demagog.org.pl/fake_news/konspiracyjny-film-z-2009-roku-o-pandemii-falszywe-doniesienia/": [
+              "dmg-481063cbfe26"
+            ],
+            "https://demagog.org.pl/fake_news/martyka-zarzuca-medykom-brak-skutecznosci-w-leczeniu-covid-19/": [
+              "dmg-f5d6275daa91"
+            ],
+            "https://demagog.org.pl/fake_news/miernik-5g-potwierdzil-zabojcze-promieniowanie-fake-news/": [
+              "dmg-7eaff8c90d43"
+            ],
+            "https://demagog.org.pl/fake_news/neurotoksyny-i-choroby-przewlekle-po-szczepieniach-u-dzieci-to-falsz/": [
+              "dmg-f0d0b71bd16b"
+            ],
+            "https://demagog.org.pl/fake_news/pfizer-wreszcie-sie-przyznal-efekty-uboczne-sa-znane-od-dawna/": [
+              "dmg-cf08b21096f7"
+            ],
+            "https://demagog.org.pl/fake_news/ratkowska-o-szczepionkach-nowotworach-i-lekarzach-wyjasniamy/": [
+              "dmg-1455467494b0"
+            ],
+            "https://demagog.org.pl/fake_news/szczepienia-na-hpv-bezpieczne-i-zalecane-ale-nie-obowiazkowe/": [
+              "dmg-99adfa23a4ca"
+            ],
+            "https://demagog.org.pl/fake_news/szczepionka-na-wzw-b-badana-dluzej-niz-5-dni-dezinformacja-zdrowotna-piotra-witczaka/": [
+              "dmg-8dc922acda28"
+            ],
+            "https://demagog.org.pl/fake_news/wloski-reportaz-dowodzi-szkodliwosci-szczepionek-falsz/": [
+              "dmg-622215921502"
+            ],
+            "https://demagog.org.pl/fake_news/zabojcze-plany-depopulacji-grupy-bilderberg-falsz/": [
+              "dmg-f83f686c67bb"
+            ],
+            "https://demagog.org.pl/fake_news/zielony-lad-to-spisek-swiatowego-forum-ekonomicznego-falsz/": [
+              "dmg-5bf3e11b0711"
+            ],
+            "https://demagog.org.pl/fake_news/zmarl-nagle-popularny-film-o-szczepionkach-powiela-fake-newsy/": [
+              "dmg-6615f213ec86"
+            ],
+            "https://demagog.org.pl/fake_news/zydzi-przenosza-izrael-do-ukrainy-to-teoria-spiskowa/": [
+              "dmg-e0af1b563e49"
+            ],
+            "https://demagog.org.pl/wypowiedzi/co-moze-zrobic-zaufany-sygnalista-wyjasniamy-przepisy-dsa/": [
+              "dmg-61226bd66bec"
+            ],
+            "https://demagog.org.pl/wypowiedzi/czy-sedziom-w-niemczech-przysluguje-immunitet/": [
+              "dmg-0f2466747f1b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/dyrektywa-azylowa-nakazuje-wyplaty-25-tys-zl-na-osobe-falsz/": [
+              "dmg-17a6e8f8524f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-dzieci-w-polsce-jest-otylych/": [
+              "dmg-3ded972219b3"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-przypada-na-lokal-wyborczy-w-polsce-i-w-panstwach-europy/": [
+              "dmg-f54a6204c701"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-zachorowuje-i-umiera-dziennie-na-nowotwory/": [
+              "dmg-efb5d04c13c6"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-prob-samobojczych-wsrod-dzieci-i-mlodziezy-odnotowano-w-2020-roku/": [
+              "dmg-51c7a87cd792"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-samobojstw-dzieci-zakonczylo-sie-w-zeszlym-roku-zgonem/": [
+              "dmg-63fcab98c96a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jacek-wilk-o-ukrywanej-umowie-z-ukraina-to-falsz/": [
+              "dmg-1fda01d5834b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-szybko-rosnie-liczba-potwierdzonych-przypadkow-koronawirusa/": [
+              "dmg-fa1402c3d7bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-wygladaja-statystyki-eutanazji-w-holandii/": [
+              "dmg-48cc88d9a99d"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jaki-odsetek-polskiego-spoleczenstwa-ma-problem-z-alkoholem/": [
+              "dmg-b3053d5c4a99"
+            ],
+            "https://demagog.org.pl/wypowiedzi/kolejne-wzrosty-cen-na-rynku-pradu-i-gazu/": [
+              "dmg-45be48a98172"
+            ],
+            "https://demagog.org.pl/wypowiedzi/malopolska-gielda-rolna-inwestycji-nie-porzucono-dla-ukrainy/": [
+              "dmg-801bec4861bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/referendum-w-moldawii-grzegorz-braun-powiela-rosyjska-dezinformacje/": [
+              "dmg-4cd9f5c0dee1"
+            ],
+            "https://demagog.org.pl/wypowiedzi/rosnie-liczba-zakazen-wirusem-hiv-rekordowy-rok-2023/": [
+              "dmg-e7c89db819b9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/szczepienia-na-covid-19-skuteczne-w-12-proc-to-dezinformacja/": [
+              "dmg-a06db55a92b7"
+            ],
+            "https://demagog.org.pl/wypowiedzi/tanie-papierosy-w-polsce-polakow-stac-na-wiecej-paczek/": [
+              "dmg-6d40adb46d5b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/unia-nie-zabierze-naszych-oszczednosci-bledna-interpretacja-skalika/": [
+              "dmg-683b1c26ce58"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wsparcie-dla-przedsiebiorcow-po-powodzi/": [
+              "dmg-1d4904f4086f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/": [
+              "dmg-12b3873aa0a9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zolnierze-usa-na-czele-defilady-wojska-polskiego-to-nieprawda/": [
+              "dmg-17dad0d96b7a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zwroty-pan-i-pani-nie-zostaly-zakazane-w-ue-wyjasniamy/": [
+              "dmg-88ecb6f8d64e"
+            ]
+          }
+        }
+      }
+    },
+    "reranking": {
+      "median": 624.47227749999,
+      "p90": 770.9173926994481,
+      "intervals": {
+        "classical": {
+          "estimate": 624.47227749999,
+          "ci_low": 610.8333390002372,
+          "ci_high": 676.7988000001424,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "claim",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": null,
+          "group_members": null
+        },
+        "grouped": {
+          "estimate": 624.47227749999,
+          "ci_low": 610.9056875002352,
+          "ci_high": 676.7988000001424,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "article_url",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": 40,
+          "group_members": {
+            "https://demagog.org.pl/fake_news/bill-gates-hoduje-genetycznie-modyfikowane-komary-fake-news/": [
+              "dmg-b911c9885437"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-kotem-a-grypa-lwem-fake-news/": [
+              "dmg-d5caf2bceb6b"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-to-pseudo-pandemia-falszywe-informacje/": [
+              "dmg-7c20864cb936"
+            ],
+            "https://demagog.org.pl/fake_news/czy-orban-ujawnil-unijna-korupcje-uwaga-na-rosyjska-propagande/": [
+              "dmg-563ec2614c9e"
+            ],
+            "https://demagog.org.pl/fake_news/konspiracyjny-film-z-2009-roku-o-pandemii-falszywe-doniesienia/": [
+              "dmg-481063cbfe26"
+            ],
+            "https://demagog.org.pl/fake_news/martyka-zarzuca-medykom-brak-skutecznosci-w-leczeniu-covid-19/": [
+              "dmg-f5d6275daa91"
+            ],
+            "https://demagog.org.pl/fake_news/miernik-5g-potwierdzil-zabojcze-promieniowanie-fake-news/": [
+              "dmg-7eaff8c90d43"
+            ],
+            "https://demagog.org.pl/fake_news/neurotoksyny-i-choroby-przewlekle-po-szczepieniach-u-dzieci-to-falsz/": [
+              "dmg-f0d0b71bd16b"
+            ],
+            "https://demagog.org.pl/fake_news/pfizer-wreszcie-sie-przyznal-efekty-uboczne-sa-znane-od-dawna/": [
+              "dmg-cf08b21096f7"
+            ],
+            "https://demagog.org.pl/fake_news/ratkowska-o-szczepionkach-nowotworach-i-lekarzach-wyjasniamy/": [
+              "dmg-1455467494b0"
+            ],
+            "https://demagog.org.pl/fake_news/szczepienia-na-hpv-bezpieczne-i-zalecane-ale-nie-obowiazkowe/": [
+              "dmg-99adfa23a4ca"
+            ],
+            "https://demagog.org.pl/fake_news/szczepionka-na-wzw-b-badana-dluzej-niz-5-dni-dezinformacja-zdrowotna-piotra-witczaka/": [
+              "dmg-8dc922acda28"
+            ],
+            "https://demagog.org.pl/fake_news/wloski-reportaz-dowodzi-szkodliwosci-szczepionek-falsz/": [
+              "dmg-622215921502"
+            ],
+            "https://demagog.org.pl/fake_news/zabojcze-plany-depopulacji-grupy-bilderberg-falsz/": [
+              "dmg-f83f686c67bb"
+            ],
+            "https://demagog.org.pl/fake_news/zielony-lad-to-spisek-swiatowego-forum-ekonomicznego-falsz/": [
+              "dmg-5bf3e11b0711"
+            ],
+            "https://demagog.org.pl/fake_news/zmarl-nagle-popularny-film-o-szczepionkach-powiela-fake-newsy/": [
+              "dmg-6615f213ec86"
+            ],
+            "https://demagog.org.pl/fake_news/zydzi-przenosza-izrael-do-ukrainy-to-teoria-spiskowa/": [
+              "dmg-e0af1b563e49"
+            ],
+            "https://demagog.org.pl/wypowiedzi/co-moze-zrobic-zaufany-sygnalista-wyjasniamy-przepisy-dsa/": [
+              "dmg-61226bd66bec"
+            ],
+            "https://demagog.org.pl/wypowiedzi/czy-sedziom-w-niemczech-przysluguje-immunitet/": [
+              "dmg-0f2466747f1b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/dyrektywa-azylowa-nakazuje-wyplaty-25-tys-zl-na-osobe-falsz/": [
+              "dmg-17a6e8f8524f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-dzieci-w-polsce-jest-otylych/": [
+              "dmg-3ded972219b3"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-przypada-na-lokal-wyborczy-w-polsce-i-w-panstwach-europy/": [
+              "dmg-f54a6204c701"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-zachorowuje-i-umiera-dziennie-na-nowotwory/": [
+              "dmg-efb5d04c13c6"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-prob-samobojczych-wsrod-dzieci-i-mlodziezy-odnotowano-w-2020-roku/": [
+              "dmg-51c7a87cd792"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-samobojstw-dzieci-zakonczylo-sie-w-zeszlym-roku-zgonem/": [
+              "dmg-63fcab98c96a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jacek-wilk-o-ukrywanej-umowie-z-ukraina-to-falsz/": [
+              "dmg-1fda01d5834b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-szybko-rosnie-liczba-potwierdzonych-przypadkow-koronawirusa/": [
+              "dmg-fa1402c3d7bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-wygladaja-statystyki-eutanazji-w-holandii/": [
+              "dmg-48cc88d9a99d"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jaki-odsetek-polskiego-spoleczenstwa-ma-problem-z-alkoholem/": [
+              "dmg-b3053d5c4a99"
+            ],
+            "https://demagog.org.pl/wypowiedzi/kolejne-wzrosty-cen-na-rynku-pradu-i-gazu/": [
+              "dmg-45be48a98172"
+            ],
+            "https://demagog.org.pl/wypowiedzi/malopolska-gielda-rolna-inwestycji-nie-porzucono-dla-ukrainy/": [
+              "dmg-801bec4861bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/referendum-w-moldawii-grzegorz-braun-powiela-rosyjska-dezinformacje/": [
+              "dmg-4cd9f5c0dee1"
+            ],
+            "https://demagog.org.pl/wypowiedzi/rosnie-liczba-zakazen-wirusem-hiv-rekordowy-rok-2023/": [
+              "dmg-e7c89db819b9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/szczepienia-na-covid-19-skuteczne-w-12-proc-to-dezinformacja/": [
+              "dmg-a06db55a92b7"
+            ],
+            "https://demagog.org.pl/wypowiedzi/tanie-papierosy-w-polsce-polakow-stac-na-wiecej-paczek/": [
+              "dmg-6d40adb46d5b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/unia-nie-zabierze-naszych-oszczednosci-bledna-interpretacja-skalika/": [
+              "dmg-683b1c26ce58"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wsparcie-dla-przedsiebiorcow-po-powodzi/": [
+              "dmg-1d4904f4086f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/": [
+              "dmg-12b3873aa0a9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zolnierze-usa-na-czele-defilady-wojska-polskiego-to-nieprawda/": [
+              "dmg-17dad0d96b7a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zwroty-pan-i-pani-nie-zostaly-zakazane-w-ue-wyjasniamy/": [
+              "dmg-88ecb6f8d64e"
+            ]
+          }
+        }
+      }
+    },
+    "generowanie": {
+      "median": 10142.603405000045,
+      "p90": 18040.177691100056,
+      "intervals": {
+        "classical": {
+          "estimate": 10142.603405000045,
+          "ci_low": 9137.600476999978,
+          "ci_high": 11360.1624060002,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "claim",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": null,
+          "group_members": null
+        },
+        "grouped": {
+          "estimate": 10142.603405000045,
+          "ci_low": 9137.600476999978,
+          "ci_high": 11391.67035399987,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "article_url",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": 40,
+          "group_members": {
+            "https://demagog.org.pl/fake_news/bill-gates-hoduje-genetycznie-modyfikowane-komary-fake-news/": [
+              "dmg-b911c9885437"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-kotem-a-grypa-lwem-fake-news/": [
+              "dmg-d5caf2bceb6b"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-to-pseudo-pandemia-falszywe-informacje/": [
+              "dmg-7c20864cb936"
+            ],
+            "https://demagog.org.pl/fake_news/czy-orban-ujawnil-unijna-korupcje-uwaga-na-rosyjska-propagande/": [
+              "dmg-563ec2614c9e"
+            ],
+            "https://demagog.org.pl/fake_news/konspiracyjny-film-z-2009-roku-o-pandemii-falszywe-doniesienia/": [
+              "dmg-481063cbfe26"
+            ],
+            "https://demagog.org.pl/fake_news/martyka-zarzuca-medykom-brak-skutecznosci-w-leczeniu-covid-19/": [
+              "dmg-f5d6275daa91"
+            ],
+            "https://demagog.org.pl/fake_news/miernik-5g-potwierdzil-zabojcze-promieniowanie-fake-news/": [
+              "dmg-7eaff8c90d43"
+            ],
+            "https://demagog.org.pl/fake_news/neurotoksyny-i-choroby-przewlekle-po-szczepieniach-u-dzieci-to-falsz/": [
+              "dmg-f0d0b71bd16b"
+            ],
+            "https://demagog.org.pl/fake_news/pfizer-wreszcie-sie-przyznal-efekty-uboczne-sa-znane-od-dawna/": [
+              "dmg-cf08b21096f7"
+            ],
+            "https://demagog.org.pl/fake_news/ratkowska-o-szczepionkach-nowotworach-i-lekarzach-wyjasniamy/": [
+              "dmg-1455467494b0"
+            ],
+            "https://demagog.org.pl/fake_news/szczepienia-na-hpv-bezpieczne-i-zalecane-ale-nie-obowiazkowe/": [
+              "dmg-99adfa23a4ca"
+            ],
+            "https://demagog.org.pl/fake_news/szczepionka-na-wzw-b-badana-dluzej-niz-5-dni-dezinformacja-zdrowotna-piotra-witczaka/": [
+              "dmg-8dc922acda28"
+            ],
+            "https://demagog.org.pl/fake_news/wloski-reportaz-dowodzi-szkodliwosci-szczepionek-falsz/": [
+              "dmg-622215921502"
+            ],
+            "https://demagog.org.pl/fake_news/zabojcze-plany-depopulacji-grupy-bilderberg-falsz/": [
+              "dmg-f83f686c67bb"
+            ],
+            "https://demagog.org.pl/fake_news/zielony-lad-to-spisek-swiatowego-forum-ekonomicznego-falsz/": [
+              "dmg-5bf3e11b0711"
+            ],
+            "https://demagog.org.pl/fake_news/zmarl-nagle-popularny-film-o-szczepionkach-powiela-fake-newsy/": [
+              "dmg-6615f213ec86"
+            ],
+            "https://demagog.org.pl/fake_news/zydzi-przenosza-izrael-do-ukrainy-to-teoria-spiskowa/": [
+              "dmg-e0af1b563e49"
+            ],
+            "https://demagog.org.pl/wypowiedzi/co-moze-zrobic-zaufany-sygnalista-wyjasniamy-przepisy-dsa/": [
+              "dmg-61226bd66bec"
+            ],
+            "https://demagog.org.pl/wypowiedzi/czy-sedziom-w-niemczech-przysluguje-immunitet/": [
+              "dmg-0f2466747f1b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/dyrektywa-azylowa-nakazuje-wyplaty-25-tys-zl-na-osobe-falsz/": [
+              "dmg-17a6e8f8524f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-dzieci-w-polsce-jest-otylych/": [
+              "dmg-3ded972219b3"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-przypada-na-lokal-wyborczy-w-polsce-i-w-panstwach-europy/": [
+              "dmg-f54a6204c701"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-zachorowuje-i-umiera-dziennie-na-nowotwory/": [
+              "dmg-efb5d04c13c6"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-prob-samobojczych-wsrod-dzieci-i-mlodziezy-odnotowano-w-2020-roku/": [
+              "dmg-51c7a87cd792"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-samobojstw-dzieci-zakonczylo-sie-w-zeszlym-roku-zgonem/": [
+              "dmg-63fcab98c96a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jacek-wilk-o-ukrywanej-umowie-z-ukraina-to-falsz/": [
+              "dmg-1fda01d5834b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-szybko-rosnie-liczba-potwierdzonych-przypadkow-koronawirusa/": [
+              "dmg-fa1402c3d7bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-wygladaja-statystyki-eutanazji-w-holandii/": [
+              "dmg-48cc88d9a99d"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jaki-odsetek-polskiego-spoleczenstwa-ma-problem-z-alkoholem/": [
+              "dmg-b3053d5c4a99"
+            ],
+            "https://demagog.org.pl/wypowiedzi/kolejne-wzrosty-cen-na-rynku-pradu-i-gazu/": [
+              "dmg-45be48a98172"
+            ],
+            "https://demagog.org.pl/wypowiedzi/malopolska-gielda-rolna-inwestycji-nie-porzucono-dla-ukrainy/": [
+              "dmg-801bec4861bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/referendum-w-moldawii-grzegorz-braun-powiela-rosyjska-dezinformacje/": [
+              "dmg-4cd9f5c0dee1"
+            ],
+            "https://demagog.org.pl/wypowiedzi/rosnie-liczba-zakazen-wirusem-hiv-rekordowy-rok-2023/": [
+              "dmg-e7c89db819b9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/szczepienia-na-covid-19-skuteczne-w-12-proc-to-dezinformacja/": [
+              "dmg-a06db55a92b7"
+            ],
+            "https://demagog.org.pl/wypowiedzi/tanie-papierosy-w-polsce-polakow-stac-na-wiecej-paczek/": [
+              "dmg-6d40adb46d5b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/unia-nie-zabierze-naszych-oszczednosci-bledna-interpretacja-skalika/": [
+              "dmg-683b1c26ce58"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wsparcie-dla-przedsiebiorcow-po-powodzi/": [
+              "dmg-1d4904f4086f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/": [
+              "dmg-12b3873aa0a9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zolnierze-usa-na-czele-defilady-wojska-polskiego-to-nieprawda/": [
+              "dmg-17dad0d96b7a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zwroty-pan-i-pani-nie-zostaly-zakazane-w-ue-wyjasniamy/": [
+              "dmg-88ecb6f8d64e"
+            ]
+          }
+        }
+      }
+    },
+    "razem": {
+      "median": 10830.075932500222,
+      "p90": 18696.343870100194,
+      "intervals": {
+        "classical": {
+          "estimate": 10830.075932500222,
+          "ci_low": 9811.157011999967,
+          "ci_high": 12084.13507226216,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "claim",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": null,
+          "group_members": null
+        },
+        "grouped": {
+          "estimate": 10830.075932500222,
+          "ci_low": 9811.157011999967,
+          "ci_high": 12132.395983500373,
+          "status": "ok",
+          "n_claims": 40,
+          "claim_ids": [
+            "dmg-0f2466747f1b",
+            "dmg-12b3873aa0a9",
+            "dmg-1455467494b0",
+            "dmg-17a6e8f8524f",
+            "dmg-17dad0d96b7a",
+            "dmg-1d4904f4086f",
+            "dmg-1fda01d5834b",
+            "dmg-3ded972219b3",
+            "dmg-45be48a98172",
+            "dmg-481063cbfe26",
+            "dmg-48cc88d9a99d",
+            "dmg-4cd9f5c0dee1",
+            "dmg-51c7a87cd792",
+            "dmg-563ec2614c9e",
+            "dmg-5bf3e11b0711",
+            "dmg-61226bd66bec",
+            "dmg-622215921502",
+            "dmg-63fcab98c96a",
+            "dmg-6615f213ec86",
+            "dmg-683b1c26ce58",
+            "dmg-6d40adb46d5b",
+            "dmg-7c20864cb936",
+            "dmg-7eaff8c90d43",
+            "dmg-801bec4861bd",
+            "dmg-88ecb6f8d64e",
+            "dmg-8dc922acda28",
+            "dmg-99adfa23a4ca",
+            "dmg-a06db55a92b7",
+            "dmg-b3053d5c4a99",
+            "dmg-b911c9885437",
+            "dmg-cf08b21096f7",
+            "dmg-d5caf2bceb6b",
+            "dmg-e0af1b563e49",
+            "dmg-e7c89db819b9",
+            "dmg-efb5d04c13c6",
+            "dmg-f0d0b71bd16b",
+            "dmg-f54a6204c701",
+            "dmg-f5d6275daa91",
+            "dmg-f83f686c67bb",
+            "dmg-fa1402c3d7bd"
+          ],
+          "paired": false,
+          "contrast": null,
+          "n_resamples": 10000,
+          "valid_resamples": 10000,
+          "undefined_resamples": 0,
+          "confidence_level": 0.95,
+          "seed": 42,
+          "python_version": "3.13.15",
+          "method": "percentile",
+          "quantile_method": "linear",
+          "resampling_unit": "article_url",
+          "rng": "random.Random/MT19937/randrange",
+          "n_groups": 40,
+          "group_members": {
+            "https://demagog.org.pl/fake_news/bill-gates-hoduje-genetycznie-modyfikowane-komary-fake-news/": [
+              "dmg-b911c9885437"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-kotem-a-grypa-lwem-fake-news/": [
+              "dmg-d5caf2bceb6b"
+            ],
+            "https://demagog.org.pl/fake_news/covid-19-to-pseudo-pandemia-falszywe-informacje/": [
+              "dmg-7c20864cb936"
+            ],
+            "https://demagog.org.pl/fake_news/czy-orban-ujawnil-unijna-korupcje-uwaga-na-rosyjska-propagande/": [
+              "dmg-563ec2614c9e"
+            ],
+            "https://demagog.org.pl/fake_news/konspiracyjny-film-z-2009-roku-o-pandemii-falszywe-doniesienia/": [
+              "dmg-481063cbfe26"
+            ],
+            "https://demagog.org.pl/fake_news/martyka-zarzuca-medykom-brak-skutecznosci-w-leczeniu-covid-19/": [
+              "dmg-f5d6275daa91"
+            ],
+            "https://demagog.org.pl/fake_news/miernik-5g-potwierdzil-zabojcze-promieniowanie-fake-news/": [
+              "dmg-7eaff8c90d43"
+            ],
+            "https://demagog.org.pl/fake_news/neurotoksyny-i-choroby-przewlekle-po-szczepieniach-u-dzieci-to-falsz/": [
+              "dmg-f0d0b71bd16b"
+            ],
+            "https://demagog.org.pl/fake_news/pfizer-wreszcie-sie-przyznal-efekty-uboczne-sa-znane-od-dawna/": [
+              "dmg-cf08b21096f7"
+            ],
+            "https://demagog.org.pl/fake_news/ratkowska-o-szczepionkach-nowotworach-i-lekarzach-wyjasniamy/": [
+              "dmg-1455467494b0"
+            ],
+            "https://demagog.org.pl/fake_news/szczepienia-na-hpv-bezpieczne-i-zalecane-ale-nie-obowiazkowe/": [
+              "dmg-99adfa23a4ca"
+            ],
+            "https://demagog.org.pl/fake_news/szczepionka-na-wzw-b-badana-dluzej-niz-5-dni-dezinformacja-zdrowotna-piotra-witczaka/": [
+              "dmg-8dc922acda28"
+            ],
+            "https://demagog.org.pl/fake_news/wloski-reportaz-dowodzi-szkodliwosci-szczepionek-falsz/": [
+              "dmg-622215921502"
+            ],
+            "https://demagog.org.pl/fake_news/zabojcze-plany-depopulacji-grupy-bilderberg-falsz/": [
+              "dmg-f83f686c67bb"
+            ],
+            "https://demagog.org.pl/fake_news/zielony-lad-to-spisek-swiatowego-forum-ekonomicznego-falsz/": [
+              "dmg-5bf3e11b0711"
+            ],
+            "https://demagog.org.pl/fake_news/zmarl-nagle-popularny-film-o-szczepionkach-powiela-fake-newsy/": [
+              "dmg-6615f213ec86"
+            ],
+            "https://demagog.org.pl/fake_news/zydzi-przenosza-izrael-do-ukrainy-to-teoria-spiskowa/": [
+              "dmg-e0af1b563e49"
+            ],
+            "https://demagog.org.pl/wypowiedzi/co-moze-zrobic-zaufany-sygnalista-wyjasniamy-przepisy-dsa/": [
+              "dmg-61226bd66bec"
+            ],
+            "https://demagog.org.pl/wypowiedzi/czy-sedziom-w-niemczech-przysluguje-immunitet/": [
+              "dmg-0f2466747f1b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/dyrektywa-azylowa-nakazuje-wyplaty-25-tys-zl-na-osobe-falsz/": [
+              "dmg-17a6e8f8524f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-dzieci-w-polsce-jest-otylych/": [
+              "dmg-3ded972219b3"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-przypada-na-lokal-wyborczy-w-polsce-i-w-panstwach-europy/": [
+              "dmg-f54a6204c701"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-osob-zachorowuje-i-umiera-dziennie-na-nowotwory/": [
+              "dmg-efb5d04c13c6"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-prob-samobojczych-wsrod-dzieci-i-mlodziezy-odnotowano-w-2020-roku/": [
+              "dmg-51c7a87cd792"
+            ],
+            "https://demagog.org.pl/wypowiedzi/ile-samobojstw-dzieci-zakonczylo-sie-w-zeszlym-roku-zgonem/": [
+              "dmg-63fcab98c96a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jacek-wilk-o-ukrywanej-umowie-z-ukraina-to-falsz/": [
+              "dmg-1fda01d5834b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-szybko-rosnie-liczba-potwierdzonych-przypadkow-koronawirusa/": [
+              "dmg-fa1402c3d7bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jak-wygladaja-statystyki-eutanazji-w-holandii/": [
+              "dmg-48cc88d9a99d"
+            ],
+            "https://demagog.org.pl/wypowiedzi/jaki-odsetek-polskiego-spoleczenstwa-ma-problem-z-alkoholem/": [
+              "dmg-b3053d5c4a99"
+            ],
+            "https://demagog.org.pl/wypowiedzi/kolejne-wzrosty-cen-na-rynku-pradu-i-gazu/": [
+              "dmg-45be48a98172"
+            ],
+            "https://demagog.org.pl/wypowiedzi/malopolska-gielda-rolna-inwestycji-nie-porzucono-dla-ukrainy/": [
+              "dmg-801bec4861bd"
+            ],
+            "https://demagog.org.pl/wypowiedzi/referendum-w-moldawii-grzegorz-braun-powiela-rosyjska-dezinformacje/": [
+              "dmg-4cd9f5c0dee1"
+            ],
+            "https://demagog.org.pl/wypowiedzi/rosnie-liczba-zakazen-wirusem-hiv-rekordowy-rok-2023/": [
+              "dmg-e7c89db819b9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/szczepienia-na-covid-19-skuteczne-w-12-proc-to-dezinformacja/": [
+              "dmg-a06db55a92b7"
+            ],
+            "https://demagog.org.pl/wypowiedzi/tanie-papierosy-w-polsce-polakow-stac-na-wiecej-paczek/": [
+              "dmg-6d40adb46d5b"
+            ],
+            "https://demagog.org.pl/wypowiedzi/unia-nie-zabierze-naszych-oszczednosci-bledna-interpretacja-skalika/": [
+              "dmg-683b1c26ce58"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wsparcie-dla-przedsiebiorcow-po-powodzi/": [
+              "dmg-1d4904f4086f"
+            ],
+            "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/": [
+              "dmg-12b3873aa0a9"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zolnierze-usa-na-czele-defilady-wojska-polskiego-to-nieprawda/": [
+              "dmg-17dad0d96b7a"
+            ],
+            "https://demagog.org.pl/wypowiedzi/zwroty-pan-i-pani-nie-zostaly-zakazane-w-ue-wyjasniamy/": [
+              "dmg-88ecb6f8d64e"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "warmups_excluded": 1,
+  "prompt_cache_control": {
+    "settings": {
+      "policy": "clear_context_per_request",
+      "min_relative_median_drop": 0.2,
+      "familywise_alpha": 0.01
+    },
+    "checks": [
+      {
+        "repetition": 2,
+        "status": "passed",
+        "n_claims": 40,
+        "n_groups": 40,
+        "groups_decreased": 23,
+        "non_tied_groups": 40,
+        "first_median_ms": 3365.1765029999297,
+        "later_median_ms": 3358.8329925000835,
+        "relative_median_drop": 0.001885045403767438,
+        "p_value": 0.21479525392169307,
+        "alpha_per_look": 0.0025,
+        "reason": null
+      },
+      {
+        "repetition": 3,
+        "status": "passed",
+        "n_claims": 40,
+        "n_groups": 40,
+        "groups_decreased": 17,
+        "non_tied_groups": 40,
+        "first_median_ms": 3365.1765029999297,
+        "later_median_ms": 3358.8329925000835,
+        "relative_median_drop": 0.001885045403767438,
+        "p_value": 0.8659063744726154,
+        "alpha_per_look": 0.0025,
+        "reason": null
+      },
+      {
+        "repetition": 4,
+        "status": "passed",
+        "n_claims": 40,
+        "n_groups": 40,
+        "groups_decreased": 18,
+        "non_tied_groups": 40,
+        "first_median_ms": 3365.1765029999297,
+        "later_median_ms": 3358.8329925000835,
+        "relative_median_drop": 0.001885045403767438,
+        "p_value": 0.7852047460783069,
+        "alpha_per_look": 0.0025,
+        "reason": null
+      },
+      {
+        "repetition": 5,
+        "status": "passed",
+        "n_claims": 40,
+        "n_groups": 40,
+        "groups_decreased": 17,
+        "non_tied_groups": 40,
+        "first_median_ms": 3365.1765029999297,
+        "later_median_ms": 3358.8329925000835,
+        "relative_median_drop": 0.001885045403767438,
+        "p_value": 0.8659063744726154,
+        "alpha_per_look": 0.0025,
+        "reason": null
+      }
+    ],
+    "failure_reason": null
+  },
+  "prompt_prefill_median_ms": 3360.202287500215,
+  "h3": {
+    "classical": "inconclusive",
+    "grouped": "inconclusive"
+  },
+  "provenance": {
+    "freeze_sha256": "28fd9dd7edbb624d09b7b153a1182a306111a9a6363a26c36417ca3bafac14d9",
+    "commit": "e7903d889a413b97a0692a5b0c7b67d901a153f2",
+    "claims_sha256": "fbd90ad50a90222dd025889c028fa9a38b42c90450c1258c9a53e18a3111099e",
+    "domain_counts": {
+      "zdrowie_publiczne": 23,
+      "bezpieczenstwo_panstwa": 5,
+      "instytucje_europejskie": 7,
+      "ratownictwo_kryzysowe": 1,
+      "ekologia_regulacyjna": 2,
+      "procesy_wyborcze": 2
+    }
+  },
+  "environment": {
+    "hostname": "24b14862a753",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+    "python": "3.13.15",
+    "torch": "2.14.0+cu130",
+    "device": "cuda:0",
+    "gpu": "NVIDIA L4",
+    "model": {
+      "provider": "bielik",
+      "model": "Bielik-11B-v3.0-Instruct",
+      "endpoint": "http://127.0.0.1:18080/h3/v1/chat/completions",
+      "api_key_env": null,
+      "seed_supported": true,
+      "deployment": {
+        "quantization_bits": 4,
+        "weights_sha256": "c16841621efe93c7c8ebf1b374709a96276f3741e649f83ed90131a7b5ad23a8",
+        "server_version": "llama-cpp-python==0.3.35",
+        "runtime": {
+          "context_window": 8192,
+          "batch_size": 512,
+          "micro_batch_size": 512,
+          "flash_attention": "disabled",
+          "kv_cache_type": "f16",
+          "gpu_layers": 51
+        }
+      }
+    },
+    "encoder_batch_size": 1,
+    "reranker_batch_size": 1,
+    "cache_prompt": false,
+    "prompt_cache_control": {
+      "protocol": 1,
+      "policy": "clear_context_per_request",
+      "server_version": "llama-cpp-python==0.3.35",
+      "measurement_path": "/h3/v1/chat/completions",
+      "gpu_offload": true,
+      "source_sha256": "cffe45c598c3578f722b36b234def356610c91e1b1fe48d452c87433ceedadf5"
+    },
+    "collection": {
+      "url": "http://127.0.0.1:6333",
+      "name": "korpus",
+      "tryb": "serwer",
+      "points_count": 122754,
+      "exact": true,
+      "count_method": "Qdrant count(exact=True) over HTTP",
+      "hnsw": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10000,
+        "max_indexing_threads": 0,
+        "on_disk": false
+      },
+      "status": "green"
+    }
+  }
+}

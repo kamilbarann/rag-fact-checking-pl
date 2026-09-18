@@ -1,0 +1,26 @@
+{
+  "published": true,
+  "blockers": [],
+  "resource_counts": {
+    "main_development": 40,
+    "main_test": 77,
+    "reference_development": 0,
+    "reference_test": 52,
+    "exploratory_development": 0,
+    "exploratory_test": 25
+  },
+  "borderline_count_separate": 3,
+  "audit_sha256": "e3ac07b0e5660cdc1ced737a9e9cdf17a054e5b86597fcf8f9b8550831b3dcbb",
+  "repeat_reference_sha256": "14fc4af083297014d597f4277ec33e812bb1fbaea9f08a3614aa3e5050e75054",
+  "decision_history_current_sha256": "77211f9082d11b18e71b9aad3b3615b53039d94dacf0e81b646486bac977420f",
+  "outputs_sha256": {
+    "development": "5db1af4faeac45689a8d410b60caca74b94f655f78b5a2f4c6f19e76136e303f",
+    "test": "78df9db5a4b1538fd9b94f32247b87667b29fe230ecc5e3ead41ece36a75b9c2",
+    "reference": "2125e608b26feee4b134e81c938af0e0a5216ec144b3bf15dc252a40be534317",
+    "exploratory": "2b677d2521ef95ca4abc7438cd9891a1be2f967640e463e211671506fabe5faf",
+    "split": "f4479cea68e17a13bc7a3bc1dcc18b425af6aaf7570c9de023d96455f687fc76",
+    "h3": "fbd90ad50a90222dd025889c028fa9a38b42c90450c1258c9a53e18a3111099e"
+  },
+  "second_coding_sha256": "58128dbd577e96e0dd06733cbf828a5e8ab29c66bed7b6ccf845178da59ff2ad",
+  "scope_review": "article_url_scope_limitation_accepted"
+}

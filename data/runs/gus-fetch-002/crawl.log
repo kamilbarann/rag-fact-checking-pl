@@ -1,0 +1,22 @@
+Command: ['/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/.venv/bin/python', '-u', '-m', 'src.corpus.gov', 'fetch', '--config', '/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/gus-fetch-002/config.yaml', '--institution', 'gus', '--output-dir', 'data/corpus/gus-since-2020']
+  Fetch progress: 25 HTML pages; {'cached': 25, 'pdf_cached': 29}
+  Fetch progress: 50 HTML pages; {'cached': 50, 'pdf_cached': 77}
+  Fetch progress: 75 HTML pages; {'cached': 75, 'pdf_cached': 125}
+  Fetch progress: 100 HTML pages; {'cached': 100, 'pdf_cached': 143, 'pdf_fetched': 4}
+  Fetch progress: 125 HTML pages; {'cached': 125, 'pdf_cached': 143, 'pdf_fetched': 29}
+  Fetch progress: 150 HTML pages; {'cached': 150, 'pdf_cached': 143, 'pdf_fetched': 49}
+  Fetch progress: 175 HTML pages; {'cached': 175, 'pdf_cached': 143, 'pdf_fetched': 74}
+  Fetch progress: 200 HTML pages; {'cached': 200, 'pdf_cached': 143, 'pdf_fetched': 99}
+  Fetch progress: 225 HTML pages; {'cached': 225, 'pdf_cached': 143, 'pdf_fetched': 124}
+  Fetch progress: 250 HTML pages; {'cached': 250, 'pdf_cached': 143, 'pdf_fetched': 149}
+  Fetch progress: 275 HTML pages; {'cached': 275, 'pdf_cached': 143, 'pdf_fetched': 174}
+  Fetch progress: 300 HTML pages; {'cached': 300, 'pdf_cached': 143, 'pdf_fetched': 199}
+  Fetch progress: 325 HTML pages; {'cached': 325, 'pdf_cached': 143, 'pdf_fetched': 224}
+  Fetch progress: 350 HTML pages; {'cached': 350, 'pdf_cached': 143, 'pdf_fetched': 249}
+  Fetch progress: 375 HTML pages; {'cached': 375, 'pdf_cached': 143, 'pdf_fetched': 274}
+  Fetch progress: 400 HTML pages; {'cached': 400, 'pdf_cached': 143, 'pdf_fetched': 299}
+  Fetch progress: 425 HTML pages; {'cached': 425, 'pdf_cached': 143, 'pdf_fetched': 324}
+  Fetch progress: 450 HTML pages; {'cached': 450, 'pdf_cached': 143, 'pdf_fetched': 349}
+  Fetch progress: 475 HTML pages; {'cached': 475, 'pdf_cached': 143, 'pdf_fetched': 374}
+  Fetch progress: 500 HTML pages; {'cached': 500, 'pdf_cached': 143, 'pdf_fetched': 399}
+  Fetch progress: 525 HTML pages; {'cached': 525, 'pdf_cached': 143, 'pdf_fetched': 424}

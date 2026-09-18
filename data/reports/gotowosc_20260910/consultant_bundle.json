@@ -1,0 +1,12 @@
+{
+  "archive": "data/runs/gotowosc-konsultant-20260911.zip",
+  "sha256": "6d8f9fc2c0ab625c86f520ce44ed3a5c2f6964bda0aa3cf75d436e00b496dc13",
+  "bytes": 21000,
+  "purpose": "consultant_readiness_report_no_coding_labels",
+  "source_code_commit": "d70579e96f51c3a8383b829b6f26f8a30506bb85",
+  "files_sha256": {
+    "docs/gotowosc_eksperymentu_20260911.md": "655826119b5b885560d33507c81be5b3a0460828d81fa518524e55cf97f469d5",
+    "docs/audyt_zbioru_900_20260910.md": "d4d44e0a637352a7d75bb9d29b33ee2b659951c6feca6a40be8e0dd73f559727",
+    "docs/walidacja_sedziego.md": "825cb4f523f71a4643a3158809a5f4d163db382f2d061f0cbf558964f5401c11"
+  }
+}

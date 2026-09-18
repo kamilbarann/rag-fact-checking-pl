@@ -1,0 +1,101 @@
+# Parametry pozyskania i selekcji polskojezycznej Wikipedii (spec 3.2.1).
+# Warstwa wtorna, kontekstowa korpusu referencyjnego.
+
+zrzut:
+  # Adres katalogu "latest" sluzy wylacznie do odczytania, na ktory zrzut
+  # datowany wskazuje. Pobierany jest zawsze adres datowany, bo specyfikacja
+  # wymaga jednej jawnej daty wykonania wspolnej dla wszystkich artykulow,
+  # a "latest" moze przeskoczyc na nowszy zrzut w trakcie pobierania.
+  baza: "https://dumps.wikimedia.org/plwiki"
+  plik: "pages-articles.xml.bz2"
+  katalog: "data/raw/wikipedia"
+  # Rozmiar kawalka strumienia. 8 MiB to kompromis miedzy liczba zapisow
+  # a iloscia pracy traconej przy zerwaniu polaczenia.
+  kawalek_bajtow: 8388608
+  ponowienia: 8
+  # Suma kontrolna z pliku sha1sums zrzutu. Sprawdzana po pobraniu.
+  weryfikuj_sume: true
+
+# Selekcja tematyczna, etap pierwszy: przejscie drzewa kategorii.
+kategorie:
+  # Spec 3.2.1: przejscie w glab do trzeciego poziomu. Poziom 0 to kategoria
+  # nasienna, wiec 3 oznacza kategorie nasienna i trzy poziomy podkategorii.
+  glebokosc: 3
+  # Sufit bezpieczenstwa, nie narzedzie selekcji. Graf kategorii Wikipedii jest
+  # cykliczny i ma krawedzie prowadzace poza dziedzine, wiec przejscie bez
+  # ogranicznika potrafi objac znaczna czesc encyklopedii. Sufity licza sie na
+  # kategorie nasienna; przekroczenie jest raportowane, nie ucinane po cichu.
+  sufit_kategorii_na_nasienie: 400
+  sufit_artykulow_na_nasienie: 6000
+  sufit_artykulow_lacznie: 60000
+  # Kategorie porzadkowe, ktore nie grupuja tresci merytorycznych (spec 3.2.1).
+  # Rozpoznawane po fragmencie nazwy, bez rozroznienia wielkosci liter.
+  porzadkowe_wzorce:
+    - "według"
+    - "wedlug"
+    - "urodzeni w"
+    - "zmarli w"
+    - "haseł"
+    - "hasel"
+    - "artykuły"
+    - "artykuly"
+    - "strony"
+    - "szablony"
+    - "wikipedia"
+    - "wikiprojekt"
+    - "listy"
+    - "ujednoznacznienie"
+    - "kategorie"
+    - "do sprawdzenia"
+    - "do przetłumaczenia"
+    - "do przetlumaczenia"
+    - "z brakującymi"
+    - "z brakujacymi"
+    - "z pustymi"
+    - "nieprzetłumaczone"
+    - "nieprzetlumaczone"
+    - "encyklopedia"
+    - "zalążki"
+    - "zalazki"
+
+# Selekcja tematyczna, etap drugi: zawezenie slowami kluczowymi sprawdzanymi
+# w tytule i pierwszym akapicie (spec 3.2.1). Lista w osobnym pliku.
+plik_kategorii: "config/kategorie_wikipedia.yaml"
+
+slowa_kluczowe:
+  # `pierwszy_akapit` odpowiada brzmieniu spec 3.2.1. `caly_tekst` jest
+  # wariantem szerszym i stanowi odstepstwo od specyfikacji, wiec wymaga wpisu
+  # w decyzje.md. Wariant wybierany po pomiarze, nigdy pod z gory zadana
+  # liczebnosc korpusu.
+  gdzie: "suma"
+  # Prog czestosci dla wariantu `caly_tekst`. Jedno przypadkowe wystapienie
+  # tematu nie moze wpuszczac artykulu, bo w tekscie o dowolnej dlugosci
+  # znajdzie sie predzej czy pozniej.
+  min_trafien: 2
+
+ekstrakcja:
+  # Spec 3.2.1: wylacznie artykuly merytoryczne.
+  odrzuc_przekierowania: true
+  odrzuc_ujednoznaczniajace: true
+  # Przestrzenie nazw zrzutu: 0 to artykuly, 14 to kategorie. Kategorie sa
+  # czytane po to, zeby zbudowac graf, nie po to, zeby trafic do korpusu.
+  przestrzen_artykulow: 0
+  przestrzen_kategorii: 14
+  # Spec 3.2.1: usuniete szablony, tabele nawigacyjne, przypisy oraz sekcje
+  # bibliograficzne; zachowana tresc zasadnicza wraz z naglowkami sekcji.
+  usun_sekcje:
+    - "przypisy"
+    - "bibliografia"
+    - "linki zewnętrzne"
+    - "linki zewnetrzne"
+    - "zobacz też"
+    - "zobacz tez"
+    - "literatura"
+    - "uwagi"
+    - "źródła"
+    - "zrodla"
+  # Odsiew z normalizacji (spec 3.2.1), wspolny dla calego korpusu.
+  # Podniesiony z 200 na 500 po obejrzeniu rozkladu dlugosci: ponizej 500
+  # znakow tekst artykulu jest zwykle jednym zdaniem definicyjnym, ktore nie
+  # niesie materialu dowodowego, a zajmuje miejsce w puli kandydatow.
+  min_znakow: 500

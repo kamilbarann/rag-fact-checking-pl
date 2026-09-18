@@ -1,0 +1,26 @@
+# Ekstrakcja publikacji GUS z pobranych PDF-ow do kontraktu korpusu.
+
+id_przebiegu: "gus-pdf-001"
+tylko_host: "stat.gov.pl"
+
+# Domeny GUS za zatwierdzona mapa sekcji (decyzje.md, 2026-09-06).
+domeny: [ekologia_regulacyjna, nadzor_finansowy, zdrowie_publiczne]
+
+ekstrakcja:
+  # Limit liczony od poczatku pliku. Publikacje GUS otwiera komentarz
+  # merytoryczny, tablice ida dalej, wiec limit zachowuje czesc dowodowa
+  # i odcina tabelaryczna. Regula wykluczania calych plikow powyzej 250 tys.
+  # znakow zostala wycofana: przecinala jednorodna populacje publikacji.
+  limit_znakow: 30000
+  min_znakow: 500
+  # Ile pierwszych wierszy tekstu przeszukac w poszukiwaniu daty publikacji.
+  wierszy_naglowka: 12
+
+# Manifesty stron, z ktorych bierzemy date zapasowa wraz z jej rodzajem.
+manifesty_stron:
+  - "data/corpus/gus-dated/gov_downloads.jsonl"
+  - "data/corpus/gov_downloads.jsonl"
+  - "data/corpus/gus-since-2020/gov_downloads.jsonl"
+
+wyjscie: "data/corpus/gus_pdf_documents.jsonl"
+problemy: "data/corpus/gus_pdf_problemy.jsonl"

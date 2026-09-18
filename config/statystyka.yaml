@@ -1,0 +1,12 @@
+# Point 29. Report both claim-level and article-URL cluster intervals.
+# Each variant uses these parameters; repeated timings stay with their claim.
+bootstrap:
+  n_resamples: 10000
+  confidence_level: 0.95
+  seed: 42
+  method: percentile
+  quantile_method: linear
+mcnemar:
+  method: exact
+  alternative: two-sided
+  alpha: 0.05

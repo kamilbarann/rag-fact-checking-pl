@@ -1,0 +1,15 @@
+{
+  "archive": "data/runs/gotowosc-konsultant-20260911-p2.zip",
+  "sha256": "56ee843d42f0a78885fa6fdfa3338f3d86b9d461a0fabcb4aadf015d79a09c71",
+  "bytes": 27528,
+  "purpose": "consultant_readiness_after_P2_and_evidence_no_individual_claims_or_coding",
+  "base_commit": "744d3be5be1d46ac286046c76dff805c658ce8c8",
+  "files_sha256": {
+    "docs/gotowosc_eksperymentu_20260911.md": "f2ccbb8111c8677a3562e72b7b67c6868764252acf194786f064a3fbff7cd9db",
+    "docs/audyt_zbioru_900_20260910.md": "1bdad20c0721932a5fa5b3087cbb1fa3940526f08260e886c3d1705cb8eeff63",
+    "docs/walidacja_sedziego.md": "825cb4f523f71a4643a3158809a5f4d163db382f2d061f0cbf558964f5401c11",
+    "data/reports/gotowosc_20260910/powtorka.json": "1d6f690170d9ab0702dd3311e69de2d6ed053054acc74e18704003f1a029119a",
+    "data/reports/gotowosc_20260910/weryfikacja_eksportu_korpusu.json": "0d4c2e6b388ad017575c881d6012ccb4c16ed312f2cd10e1e6bbfce57af8549e",
+    "data/reports/gotowosc_20260910/dowody.json": "d294a429904afff4729bb528331d5b1a0ee0179077a3700dca6e8698403c193d"
+  }
+}

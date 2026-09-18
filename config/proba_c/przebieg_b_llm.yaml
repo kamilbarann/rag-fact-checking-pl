@@ -1,0 +1,18 @@
+# Proba techniczna C na starym pilotazu; bez wnioskowania koncowego.
+run_id: proba-c-20260910-b_llm
+configuration_name: B-LLM
+generation_config: config/proba_c/generation_b_llm.yaml
+claims_file: data/runs/proba-c-20260910/twierdzenia.jsonl
+journal: data/runs/proba-c-20260910/b_llm.jsonl
+corpus:
+  version: technical-pilot-C-unfrozen
+  manifest_sha256: null
+retrieval:
+  enabled: false
+  backend_id: none
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  dowody: null
+  dowody_sha256: null
+  wariant: null

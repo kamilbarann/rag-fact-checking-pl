@@ -1,0 +1,20 @@
+# Point 24: the retrieval implementation is injected after point 20 lands.
+run_id: pipeline-dev-001
+configuration_name: B-RAG
+generation_config: config/generation.yaml
+claims_file: data/runs/pipeline-input.jsonl
+journal: data/runs/pipeline-dev-001.jsonl
+corpus:
+  version: development-unfrozen
+  manifest_sha256: null
+retrieval:
+  enabled: true
+  backend_id: unconnected
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  # Historyczny przebieg diagnostyczny na zywym indeksie, sprzed pliku
+  # dowodow. Konfiguracje porownawcze tab. 2.3 wskazuja plik dowodow.
+  dowody: null
+  dowody_sha256: null
+  wariant: gesty_reranking

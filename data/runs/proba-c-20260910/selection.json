@@ -1,0 +1,13 @@
+{
+  "purpose": "technical_pilot_C_not_final_experiment",
+  "selection": "first_3_rows_in_existing_control_input_order_no_new_draw",
+  "source": "data/runs/kontrolny-wejscie.jsonl",
+  "source_sha256": "40eeab32a3069ae92d91973fb8677fd457bb5664797fcdca6e8af6c297ad148f",
+  "claims_sha256": "bf2436d28031677a6cd547f7ecbc59db3e5d45a90470361393a6ce30b5d515e7",
+  "ids": [
+    "dmg-8fc390f42d9c",
+    "dmg-d045519d30fe",
+    "dmg-872b6041c51a"
+  ],
+  "overlap_with_900_and_repeat30": 0
+}

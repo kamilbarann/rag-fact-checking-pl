@@ -1,0 +1,20 @@
+# Approved comparison plan; the corpus export is pinned, RAG uses shared evidence.
+# The pipeline owns run_id and journal and overrides the generation profile in memory.
+# DO NOT RUN before the actual freeze.
+run_id: testowy-g-rag-001
+configuration_name: G-RAG
+generation_config: config/generation_g_rag.yaml
+claims_file: data/eval/twierdzenia_testowe.jsonl
+journal: data/runs/testowy-g-rag-001.jsonl
+corpus:
+  version: qdrant-export-175264560791
+  manifest_sha256: 1752645607916d6a0944a78f9d4fbf2995fcdf03373a3e5d43af763e1b12e13c
+retrieval:
+  enabled: true
+  backend_id: dowody-odtworzenie
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  dowody: data/evidence/dowody-testowy-001.jsonl
+  dowody_sha256: 8abf39b98e543298dc1f1c058f8e7e3b8fb70b4e30827c8860fdf494594741ed
+  wariant: gesty_reranking

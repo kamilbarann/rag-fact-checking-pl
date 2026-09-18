@@ -1,0 +1,23 @@
+# Klasyfikacja wspomagana proby walidacyjnej 120 promptem w wersji 2.
+#
+# Te same 120 twierdzen i ten sam model, co w przebiegu kappa-120-001. Rozni sie
+# wylacznie wersja instrukcji, zeby roznica kappy miedzy przebiegami mierzyla
+# zmiane instrumentu, a nie zmiane czegokolwiek innego. Osobny id_przebiegu
+# trzyma oba przebiegi rozdzielnie w tym samym dzienniku.
+id_przebiegu: "kappa-120-v2-001"
+
+prompt: "prompts/klasyfikacja_abc_v2.md"
+
+model:
+  dostawca: "google"
+  nazwa: "gemini-2.5-flash"
+  temperatura: 0
+  max_tokenow: 6000
+
+wejscie:
+  - "data/pilot/walidacja_120.csv"
+
+dziennik: "data/runs/klasyfikacja_abc.jsonl"
+
+odstep_sekund: 0.2
+ponowienia: 5

@@ -1,0 +1,1520 @@
+{
+  "schema_version": 1,
+  "purpose": "audit_and_split_proposal_not_final_export",
+  "configuration": {
+    "records": "data/corpus/demagog_records.jsonl",
+    "domains": "config/domeny_demagog.yaml",
+    "codebook": "docs/kodeks_kwalifikacji.md",
+    "parts": [
+      {
+        "name": "czesc1",
+        "expected": 250,
+        "sample": "data/pilot/kodowanie_reczne_500_czesc1.csv",
+        "key": "data/pilot/klucz_kodowanie_reczne_500_czesc1.csv",
+        "coding": "data/pilot/kodowanie_kodowanie_reczne_500_czesc1_p1.csv"
+      },
+      {
+        "name": "czesc2",
+        "expected": 250,
+        "sample": "data/pilot/kodowanie_reczne_500_czesc2.csv",
+        "key": "data/pilot/klucz_kodowanie_reczne_500_czesc2.csv",
+        "coding": "data/pilot/kodowanie_kodowanie_reczne_500_czesc2_p1.csv"
+      },
+      {
+        "name": "czesc3",
+        "expected": 400,
+        "sample": "data/pilot/kodowanie_reczne_400_czesc3.csv",
+        "key": "data/pilot/klucz_kodowanie_reczne_400_czesc3.csv",
+        "coding": "data/pilot/kodowanie_kodowanie_reczne_400_czesc3_p1.csv"
+      }
+    ],
+    "provenance": {
+      "assessment_origin": "researcher_independent",
+      "basis": "Author declaration, 2026-09-10: Wszystkie samodzielnie",
+      "codebook_version": 3,
+      "codebook_version_confirmed": true,
+      "review_history": "not_recorded"
+    },
+    "prior_samples": [
+      "data/pilot/probka_30.csv",
+      "data/pilot/walidacja_120.csv",
+      "data/pilot/odrzucone_30.csv"
+    ],
+    "prior_journal_globs": [
+      "data/runs/kontrolny*.jsonl",
+      "data/runs/h3-probe-*/journal.jsonl",
+      "data/evidence/dowody-kontrolny*.jsonl"
+    ],
+    "ann_reconstruction": {
+      "sample": "data/pilot/klasyfikacja_1200.csv",
+      "count": 50,
+      "rule": "evenly_spaced_v1",
+      "evidence": "docs/decyzje.md",
+      "include_in_exclusions": true
+    },
+    "proposal": {
+      "status": "approved",
+      "reference_policy": "main_priority",
+      "development_minimum": 40,
+      "seed": 20260906,
+      "final_export_approved": false
+    },
+    "repeat": {
+      "status": "approved",
+      "frame": "all_900",
+      "count": 30,
+      "seed": 20260906,
+      "minimum_24h_confirmed": false,
+      "output": "data/pilot/powtorka_30_z_900_v3.csv"
+    },
+    "report": "data/reports/audyt_zbioru_900_20260910.json",
+    "outputs": {
+      "development": "data/eval/twierdzenia_rozwojowe.jsonl",
+      "test": "data/eval/twierdzenia_testowe.jsonl",
+      "reference": "data/eval/grupa_odniesienia.jsonl",
+      "exploratory": "data/eval/twierdzenia_eksploracyjne.jsonl",
+      "split": "data/eval/podzial.json",
+      "h3": "data/evaluation/h3_candidates.jsonl"
+    }
+  },
+  "configuration_path": "config/audyt_zbioru.yaml",
+  "parts": [
+    {
+      "name": "czesc1",
+      "file": "data/pilot/kodowanie_kodowanie_reczne_500_czesc1_p1.csv",
+      "count": 250,
+      "bom": false,
+      "sha256": "df2e3141f981e9c242b3c7e392be239f1073aeca9b1b4cc9879f421326c6570c",
+      "ids_match": true,
+      "order_matches_sample": true,
+      "outcomes": {
+        "graniczne": 1,
+        "spelnia": 46,
+        "nie_spelnia": 203
+      },
+      "missing_times": 0,
+      "validation_errors": {}
+    },
+    {
+      "name": "czesc2",
+      "file": "data/pilot/kodowanie_kodowanie_reczne_500_czesc2_p1.csv",
+      "count": 250,
+      "bom": true,
+      "sha256": "7d49a9d4b3279e2aefd1d7da39137f845777fc84d885af2dfdcb40239e2077e1",
+      "ids_match": true,
+      "order_matches_sample": true,
+      "outcomes": {
+        "nie_spelnia": 220,
+        "spelnia": 29,
+        "graniczne": 1
+      },
+      "missing_times": 250,
+      "validation_errors": {}
+    },
+    {
+      "name": "czesc3",
+      "file": "data/pilot/kodowanie_kodowanie_reczne_400_czesc3_p1.csv",
+      "count": 400,
+      "bom": true,
+      "sha256": "c2b36f062aeedb97d70603bf23f4a624253fe9cb897fcb7198155f07bb9d54ba",
+      "ids_match": true,
+      "order_matches_sample": true,
+      "outcomes": {
+        "nie_spelnia": 327,
+        "spelnia": 72,
+        "graniczne": 1
+      },
+      "missing_times": 400,
+      "validation_errors": {}
+    }
+  ],
+  "source_records": 10765,
+  "coding_provenance": {
+    "assessment_origin": "researcher_independent",
+    "basis": "Author declaration, 2026-09-10: Wszystkie samodzielnie",
+    "codebook_version": 3,
+    "codebook_version_confirmed": true,
+    "review_history": "not_recorded"
+  },
+  "funnel": {
+    "expected": 900,
+    "unique": 900,
+    "A_yes": 534,
+    "A_and_B_yes": 522,
+    "outcomes": {
+      "graniczne": 3,
+      "spelnia": 147,
+      "nie_spelnia": 750
+    },
+    "missing_times": 650
+  },
+  "summaries": {
+    "all_900": {
+      "claims": 900,
+      "articles": 837,
+      "group_sizes": {
+        "1": 793,
+        "2": 36,
+        "3": 6,
+        "4": 1,
+        "13": 1
+      },
+      "largest_group": 13,
+      "domains": {
+        "bezpieczenstwo_panstwa": 48,
+        "ekologia_regulacyjna": 67,
+        "instytucje_europejskie": 63,
+        "nadzor_finansowy": 6,
+        "not_assigned": 366,
+        "procesy_wyborcze": 17,
+        "ratownictwo_kryzysowe": 12,
+        "zdrowie_publiczne": 321
+      },
+      "verdicts": {
+        "brak_kontekstu": 63,
+        "czesciowa_prawda": 36,
+        "falsz": 570,
+        "manipulacja": 71,
+        "prawda": 152,
+        "przerobka": 8
+      },
+      "mapped_verdicts": {
+        "exploratory": 178,
+        "obalone": 570,
+        "potwierdzone": 152
+      },
+      "domain_by_verdict": {
+        "": {
+          "brak_kontekstu": 26,
+          "czesciowa_prawda": 16,
+          "falsz": 214,
+          "manipulacja": 32,
+          "prawda": 72,
+          "przerobka": 6
+        },
+        "bezpieczenstwo_panstwa": {
+          "brak_kontekstu": 1,
+          "czesciowa_prawda": 4,
+          "falsz": 28,
+          "manipulacja": 4,
+          "prawda": 11
+        },
+        "ekologia_regulacyjna": {
+          "brak_kontekstu": 7,
+          "czesciowa_prawda": 5,
+          "falsz": 37,
+          "manipulacja": 5,
+          "prawda": 13
+        },
+        "instytucje_europejskie": {
+          "brak_kontekstu": 5,
+          "czesciowa_prawda": 1,
+          "falsz": 28,
+          "manipulacja": 13,
+          "prawda": 16
+        },
+        "nadzor_finansowy": {
+          "brak_kontekstu": 1,
+          "czesciowa_prawda": 1,
+          "falsz": 1,
+          "manipulacja": 2,
+          "prawda": 1
+        },
+        "procesy_wyborcze": {
+          "brak_kontekstu": 2,
+          "falsz": 10,
+          "manipulacja": 1,
+          "prawda": 4
+        },
+        "ratownictwo_kryzysowe": {
+          "brak_kontekstu": 2,
+          "falsz": 6,
+          "manipulacja": 1,
+          "prawda": 2,
+          "przerobka": 1
+        },
+        "zdrowie_publiczne": {
+          "brak_kontekstu": 19,
+          "czesciowa_prawda": 9,
+          "falsz": 246,
+          "manipulacja": 13,
+          "prawda": 33,
+          "przerobka": 1
+        }
+      }
+    },
+    "qualified": {
+      "claims": 147,
+      "articles": 147,
+      "group_sizes": {
+        "1": 147
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 18,
+        "ekologia_regulacyjna": 19,
+        "instytucje_europejskie": 24,
+        "nadzor_finansowy": 1,
+        "procesy_wyborcze": 3,
+        "ratownictwo_kryzysowe": 4,
+        "zdrowie_publiczne": 78
+      },
+      "verdicts": {
+        "brak_kontekstu": 3,
+        "czesciowa_prawda": 3,
+        "falsz": 93,
+        "manipulacja": 20,
+        "prawda": 28
+      },
+      "mapped_verdicts": {
+        "exploratory": 26,
+        "obalone": 93,
+        "potwierdzone": 28
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "falsz": 13,
+          "manipulacja": 2,
+          "prawda": 3
+        },
+        "ekologia_regulacyjna": {
+          "czesciowa_prawda": 3,
+          "falsz": 6,
+          "manipulacja": 5,
+          "prawda": 5
+        },
+        "instytucje_europejskie": {
+          "falsz": 17,
+          "manipulacja": 4,
+          "prawda": 3
+        },
+        "nadzor_finansowy": {
+          "manipulacja": 1
+        },
+        "procesy_wyborcze": {
+          "falsz": 2,
+          "prawda": 1
+        },
+        "ratownictwo_kryzysowe": {
+          "falsz": 4
+        },
+        "zdrowie_publiczne": {
+          "brak_kontekstu": 3,
+          "falsz": 51,
+          "manipulacja": 8,
+          "prawda": 16
+        }
+      }
+    },
+    "main": {
+      "claims": 121,
+      "articles": 121,
+      "group_sizes": {
+        "1": 121
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 16,
+        "ekologia_regulacyjna": 11,
+        "instytucje_europejskie": 20,
+        "procesy_wyborcze": 3,
+        "ratownictwo_kryzysowe": 4,
+        "zdrowie_publiczne": 67
+      },
+      "verdicts": {
+        "falsz": 93,
+        "prawda": 28
+      },
+      "mapped_verdicts": {
+        "obalone": 93,
+        "potwierdzone": 28
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "falsz": 13,
+          "prawda": 3
+        },
+        "ekologia_regulacyjna": {
+          "falsz": 6,
+          "prawda": 5
+        },
+        "instytucje_europejskie": {
+          "falsz": 17,
+          "prawda": 3
+        },
+        "procesy_wyborcze": {
+          "falsz": 2,
+          "prawda": 1
+        },
+        "ratownictwo_kryzysowe": {
+          "falsz": 4
+        },
+        "zdrowie_publiczne": {
+          "falsz": 51,
+          "prawda": 16
+        }
+      }
+    },
+    "reference": {
+      "claims": 52,
+      "articles": 52,
+      "group_sizes": {
+        "1": 52
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 8,
+        "ekologia_regulacyjna": 8,
+        "instytucje_europejskie": 13,
+        "nadzor_finansowy": 1,
+        "procesy_wyborcze": 3,
+        "ratownictwo_kryzysowe": 2,
+        "zdrowie_publiczne": 17
+      },
+      "verdicts": {
+        "prawda": 52
+      },
+      "mapped_verdicts": {
+        "potwierdzone": 52
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "prawda": 8
+        },
+        "ekologia_regulacyjna": {
+          "prawda": 8
+        },
+        "instytucje_europejskie": {
+          "prawda": 13
+        },
+        "nadzor_finansowy": {
+          "prawda": 1
+        },
+        "procesy_wyborcze": {
+          "prawda": 3
+        },
+        "ratownictwo_kryzysowe": {
+          "prawda": 2
+        },
+        "zdrowie_publiczne": {
+          "prawda": 17
+        }
+      }
+    },
+    "exploratory": {
+      "claims": 26,
+      "articles": 26,
+      "group_sizes": {
+        "1": 26
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 2,
+        "ekologia_regulacyjna": 8,
+        "instytucje_europejskie": 4,
+        "nadzor_finansowy": 1,
+        "zdrowie_publiczne": 11
+      },
+      "verdicts": {
+        "brak_kontekstu": 3,
+        "czesciowa_prawda": 3,
+        "manipulacja": 20
+      },
+      "mapped_verdicts": {
+        "exploratory": 26
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "manipulacja": 2
+        },
+        "ekologia_regulacyjna": {
+          "czesciowa_prawda": 3,
+          "manipulacja": 5
+        },
+        "instytucje_europejskie": {
+          "manipulacja": 4
+        },
+        "nadzor_finansowy": {
+          "manipulacja": 1
+        },
+        "zdrowie_publiczne": {
+          "brak_kontekstu": 3,
+          "manipulacja": 8
+        }
+      }
+    },
+    "reference_before_priority": {
+      "claims": 80,
+      "articles": 80,
+      "group_sizes": {
+        "1": 80
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 11,
+        "ekologia_regulacyjna": 13,
+        "instytucje_europejskie": 16,
+        "nadzor_finansowy": 1,
+        "procesy_wyborcze": 4,
+        "ratownictwo_kryzysowe": 2,
+        "zdrowie_publiczne": 33
+      },
+      "verdicts": {
+        "prawda": 80
+      },
+      "mapped_verdicts": {
+        "potwierdzone": 80
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "prawda": 11
+        },
+        "ekologia_regulacyjna": {
+          "prawda": 13
+        },
+        "instytucje_europejskie": {
+          "prawda": 16
+        },
+        "nadzor_finansowy": {
+          "prawda": 1
+        },
+        "procesy_wyborcze": {
+          "prawda": 4
+        },
+        "ratownictwo_kryzysowe": {
+          "prawda": 2
+        },
+        "zdrowie_publiczne": {
+          "prawda": 33
+        }
+      }
+    },
+    "main_reference_overlap": {
+      "claims": 28,
+      "articles": 28,
+      "group_sizes": {
+        "1": 28
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 3,
+        "ekologia_regulacyjna": 5,
+        "instytucje_europejskie": 3,
+        "procesy_wyborcze": 1,
+        "zdrowie_publiczne": 16
+      },
+      "verdicts": {
+        "prawda": 28
+      },
+      "mapped_verdicts": {
+        "potwierdzone": 28
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "prawda": 3
+        },
+        "ekologia_regulacyjna": {
+          "prawda": 5
+        },
+        "instytucje_europejskie": {
+          "prawda": 3
+        },
+        "procesy_wyborcze": {
+          "prawda": 1
+        },
+        "zdrowie_publiczne": {
+          "prawda": 16
+        }
+      }
+    }
+  },
+  "borderline_ids": [
+    "dmg-4a9dbe169f62",
+    "dmg-7094edd2b174",
+    "dmg-d76aa44d2a45"
+  ],
+  "exposure": {
+    "data/pilot/probka_30.csv": {
+      "claims": 30,
+      "articles": 30,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 7,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/pilot/walidacja_120.csv": {
+      "claims": 120,
+      "articles": 117,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 8,
+      "affected": {
+        "main": [
+          "dmg-efd556480311"
+        ],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/pilot/odrzucone_30.csv": {
+      "claims": 30,
+      "articles": 30,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 0,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/runs/kontrolny-001.jsonl": {
+      "claims": 10,
+      "articles": 10,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 3,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/runs/kontrolny-dowody-001.jsonl": {
+      "claims": 10,
+      "articles": 10,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 3,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/runs/kontrolny-v2-001.jsonl": {
+      "claims": 10,
+      "articles": 10,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 3,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/runs/kontrolny-v3-001.jsonl": {
+      "claims": 10,
+      "articles": 10,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 3,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/runs/kontrolny-wejscie.jsonl": {
+      "claims": 10,
+      "articles": 10,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 3,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/runs/h3-probe-20260908/journal.jsonl": {
+      "claims": 5,
+      "articles": 5,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 2,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "data/evidence/dowody-kontrolny-001.jsonl": {
+      "claims": 10,
+      "articles": 10,
+      "direct_overlap_900": 0,
+      "article_overlap_900": 3,
+      "affected": {
+        "main": [],
+        "reference": [],
+        "exploratory": []
+      }
+    },
+    "reconstructed_ann_50": {
+      "claims": 50,
+      "articles": 50,
+      "direct_overlap_900": 22,
+      "article_overlap_900": 26,
+      "affected": {
+        "main": [
+          "dmg-2b18d7475488",
+          "dmg-6a5fc38f8ae0",
+          "dmg-8cca2c7557e1",
+          "dmg-efd556480311"
+        ],
+        "reference": [],
+        "exploratory": [
+          "dmg-2666d1d1f07b"
+        ]
+      }
+    }
+  },
+  "earlier_unique_claims": 180,
+  "ann_provenance": "Reconstructed from documented count and current sampling rule; no historical ID journal",
+  "excluded_articles": [
+    "https://demagog.org.pl/fake_news/10-dowodow-ze-jestes-niewolnikiem-to-fake-newsy/",
+    "https://demagog.org.pl/fake_news/140-zl-stawki-zywieniowej-dla-uchodzcy-w-osrodku-straz-graniczna-wyjasnia/",
+    "https://demagog.org.pl/fake_news/5-tys-zl-bonusu-za-wplate-100-zl-to-prosta-droga-zeby-zostac-oszukanym/",
+    "https://demagog.org.pl/fake_news/aktorzy-na-zdjeciach-z-azowstalu-fake-news/",
+    "https://demagog.org.pl/fake_news/apel-ukraincow-do-morawieckiego-to-prorosyjska-propaganda/",
+    "https://demagog.org.pl/fake_news/atak-iranskich-dronow-na-izrael-post-powiela-stare-nagranie/",
+    "https://demagog.org.pl/fake_news/atak-mikrofalowy-na-mieszkancow-wsi-falszywe-informacje/",
+    "https://demagog.org.pl/fake_news/badania-dowodza-ze-imane-khelif-jest-jednak-mezczyzna-sprawdzamy-nowy-raport/",
+    "https://demagog.org.pl/fake_news/big-pharma-tworzy-choroby-przez-zanizanie-norm-to-nieprawda/",
+    "https://demagog.org.pl/fake_news/celowe-kataklizmy-i-mutanty-teoria-spiskowa-krola-sanjayi/",
+    "https://demagog.org.pl/fake_news/chanuka-to-swieto-satanistow-antysemickie-tezy-polskiego-zyda/",
+    "https://demagog.org.pl/fake_news/chemioterapia-szczepionki-odpornosc-analizujemy-dezinformacje/",
+    "https://demagog.org.pl/fake_news/chlorowana-woda-w-basenie-pod-kontrola-nie-szkodzi-zdrowiu/",
+    "https://demagog.org.pl/fake_news/co%e2%82%82-emitowane-przez-ludzi-jest-niewykrywalne-bledne-wnioski-w-badaniu/",
+    "https://demagog.org.pl/fake_news/co-bylo-w-podziemnym-tunelu-pod-synagoga-na-brooklynie/",
+    "https://demagog.org.pl/fake_news/covid-19-i-wojne-zaplanowano-w-celu-depopulacji-falsz/",
+    "https://demagog.org.pl/fake_news/covid-19-to-zaplanowana-depopulacja-fake-news/",
+    "https://demagog.org.pl/fake_news/covid-nie-jest-powazna-choroba-a-szczepienia-sa-zbedne-falsz/",
+    "https://demagog.org.pl/fake_news/cykl-sloneczny-i-ruch-galaktyki-czy-to-wina-zmiany-klimatu-sprawdzamy-co-mowi-nauka/",
+    "https://demagog.org.pl/fake_news/czego-uczy-nas-erupcja-cumbre-vieja-to-lekcja-nie-tylko-o-wulkanach/",
+    "https://demagog.org.pl/fake_news/czipsy-z-muchomorow-czerwonych-to-nie-jest-dobry-pomysl-na-posilek/",
+    "https://demagog.org.pl/fake_news/czy-dieta-keto-i-glodowka-to-sposob-na-raka-uwaga-na-niesprawdzone-metody/",
+    "https://demagog.org.pl/fake_news/czy-graffiti-pokazuje-uscisk-dloni-putina-i-zelenskiego-uwaga-to-fotomontaz/",
+    "https://demagog.org.pl/fake_news/czy-leki-na-pasozyty-moga-pokonac-raka-sprawdzamy-wypowiedzi-mela-gibsona/",
+    "https://demagog.org.pl/fake_news/czy-pfizer-ujawnil-liste-skutkow-ubocznych-szczepionki-na-covid-19-wyjasniamy/",
+    "https://demagog.org.pl/fake_news/czy-samoloty-beda-bronia-pogodowa-przygladamy-sie-pracy-naukowej/",
+    "https://demagog.org.pl/fake_news/czy-szczepionki-wywolaly-fale-turbo-rakow-sprawdzamy/",
+    "https://demagog.org.pl/fake_news/czy-szczepionki-zwiekszaja-ryzyko-udaru-o-240-proc-sprawdzamy-fake-newsa/",
+    "https://demagog.org.pl/fake_news/czy-tabletki-sa-umieszczane-w-ciastkach-dla-dzieci-to-zamanipulowany-film/",
+    "https://demagog.org.pl/fake_news/czy-usaid-sfinansowalo-wizyte-bena-stillera-w-ukrainie-sprawdzamy-fake-newsa/",
+    "https://demagog.org.pl/fake_news/czy-wiceprzewodniczaca-ukrainskiego-parlamentu-wzywa-polske-do-wojny-wyjasniamy/",
+    "https://demagog.org.pl/fake_news/czy-wykonywanie-usg-w-czasie-ciazy-jest-bezpieczne-wyjasniamy/",
+    "https://demagog.org.pl/fake_news/czyste-niebo-nad-polska-nawet-wokol-tego-powstaja-teorie-spiskowe/",
+    "https://demagog.org.pl/fake_news/dowody-na-szkodliwosc-chemtrails-i-haarp-w-telewizji-falsz/",
+    "https://demagog.org.pl/fake_news/drgawki-goraczkowe-u-dzieci-leczy-sie-czyszczac-im-mozg-falsz/",
+    "https://demagog.org.pl/fake_news/dzieci-salutuja-czolgistom-fotografia-pochodzi-z-2016-roku/",
+    "https://demagog.org.pl/fake_news/dzieci-z-przedszkola-kochaja-tuska-to-przerobka-ai/",
+    "https://demagog.org.pl/fake_news/eksport-paliwa-do-ukrainy-orlen-nie-sprzedaje-go-taniej-niz-w-polsce/",
+    "https://demagog.org.pl/fake_news/emir-kataru-zapowiedzial-odciecie-dostaw-gazu-do-europy-falsz/",
+    "https://demagog.org.pl/fake_news/fake-newsy-o-szczepieniach-i-witaminach-w-wideo-jerzego-zieby/",
+    "https://demagog.org.pl/fake_news/fakty-o-ukrainie-o-ktorych-sie-nie-mowi-to-glownie-falsze-i-manipulacje/",
+    "https://demagog.org.pl/fake_news/fala-uderzeniowa-wyleczy-raka-moze-zaszkodzic/",
+    "https://demagog.org.pl/fake_news/falszywe-informacje-dotyczace-kariery-politycznej-fransa-timmermansa/",
+    "https://demagog.org.pl/fake_news/falszywe-tresci-z-apelu-naukowcow-i-lekarzy-z-2020-roku-znow-w-sieci/",
+    "https://demagog.org.pl/fake_news/fluor-w-pastach-uposledza-inteligencje-stezenie-jest-bezpieczne/",
+    "https://demagog.org.pl/fake_news/globalisci-usa-i-nato-odpowiedzialni-za-wojne-w-ukrainie-fake-news/",
+    "https://demagog.org.pl/fake_news/grupe-o-idze-swiatek-przejal-spam-fake-newsow-o-politykach/",
+    "https://demagog.org.pl/fake_news/hamowanie-transmisji-czy-pfizer-musial-to-sprawdzic-w-badaniu/",
+    "https://demagog.org.pl/fake_news/j-kaczynski-opowiedzial-sie-przeciw-dolaczeniu-do-nato-fake-news/",
+    "https://demagog.org.pl/fake_news/jak-co2-wplywa-na-klimat-i-na-rozwoj-roslin-wyjasniamy/",
+    "https://demagog.org.pl/fake_news/japonia-zakazala-szczepien-przeciw-covid-19-to-nieprawda/",
+    "https://demagog.org.pl/fake_news/jemioluszki-lezaly-bo-byly-pijane-nie-leza-bo-nie-zyja/",
+    "https://demagog.org.pl/fake_news/kara-smierci-za-podawanie-szczepionek-przeciw-covid-19-fake-news/",
+    "https://demagog.org.pl/fake_news/koalicja-obywatelska-likwiduje-ulge-dla-mlodych-fake-news/",
+    "https://demagog.org.pl/fake_news/kryzys-zywnosciowy-wywolywany-przez-swiatowa-elite-falsz/",
+    "https://demagog.org.pl/fake_news/ksiadz-swieci-drut-kolczasty-na-granicy-fotomontaz/",
+    "https://demagog.org.pl/fake_news/kwasne-mleko-zamiast-lekow-i-badan-falszywe-tezy-jaskowskiego/",
+    "https://demagog.org.pl/fake_news/leczenie-rozpuszczalnikiem-i-suplami-w-dawkach-dla-slonia/",
+    "https://demagog.org.pl/fake_news/leki-na-nadkwasnosc-zmienia-watrobe-w-galarete-falsz/",
+    "https://demagog.org.pl/fake_news/leki-to-trzecia-najczestsza-przyczyna-zgonow-falsz/",
+    "https://demagog.org.pl/fake_news/lody-z-ukrainy-w-biedronce-siec-odpowiada-na-informacje-o-marletto/",
+    "https://demagog.org.pl/fake_news/manipulacja-przekazem-o-pogodzie-i-klimacie-te-mapy-to-nie-dowod/",
+    "https://demagog.org.pl/fake_news/mapa-wycinek-w-polskich-lasach-kontrowersje-i-niejasnosci/",
+    "https://demagog.org.pl/fake_news/meksykanska-zawodniczka-to-mezczyzna-fake-news-napedza-hejt/",
+    "https://demagog.org.pl/fake_news/mezczyzna-zawalczy-z-szeremeta-lin-yu-ting-to-kobieta/",
+    "https://demagog.org.pl/fake_news/miedzynarodowa-stacja-kosmiczna-nie-istnieje-fake-news/",
+    "https://demagog.org.pl/fake_news/mutacje-i-warianty-sars-cov-2-co-o-nich-wiemy/",
+    "https://demagog.org.pl/fake_news/nie-ma-dowodow-na-to-ze-amantadyna-leczy-covid-19/",
+    "https://demagog.org.pl/fake_news/nie-szczepionki-nie-maja-nic-wspolnego-z-autyzmem/",
+    "https://demagog.org.pl/fake_news/nie-szczepionki-nie-sa-celowo-zaburzone-szkodliwymi-substancjami/",
+    "https://demagog.org.pl/fake_news/nie-upal-w-kuwejcie-nie-roztapia-plastikowych-czesci-karoserii/",
+    "https://demagog.org.pl/fake_news/nieprawdziwe-informacje-w-tekscie-jana-bodakowskiego/",
+    "https://demagog.org.pl/fake_news/nowa-rosyjska-szczepionka-przeciw-nowotworom-czy-jest-gotowa-i-dziala/",
+    "https://demagog.org.pl/fake_news/nowe-zasady-prywatnosci-facebooka-to-lancuszek-internetowy/",
+    "https://demagog.org.pl/fake_news/nowy-sposob-na-zarabianie-pieniedzy-to-metoda-by-je-stracic/",
+    "https://demagog.org.pl/fake_news/osobom-zaszczepionym-nadaje-sie-identyfikator-mac-falsz/",
+    "https://demagog.org.pl/fake_news/ostatnie-zorze-w-polsce-to-efekt-haarp-powrot-fake-newsa/",
+    "https://demagog.org.pl/fake_news/pandemia-grubymi-nicmi-szyta-to-teoria-spiskowa/",
+    "https://demagog.org.pl/fake_news/pandemia-homoseksualizmu-dezinformacja-i-dyskryminacja/",
+    "https://demagog.org.pl/fake_news/pandemia-swinskiej-grypy-zostala-zaplanowana-fake-news/",
+    "https://demagog.org.pl/fake_news/peruwianski-sad-nie-orzekl-ze-miliarderzy-zapoczatkowali-pandemie/",
+    "https://demagog.org.pl/fake_news/pies-uratowal-dziecko-przed-wilkiem-ta-historia-wygladala-inaczej/",
+    "https://demagog.org.pl/fake_news/pis-stworzyl-polin-nie-ta-umowa-dotyczy-rent-i-emerytur/",
+    "https://demagog.org.pl/fake_news/pogrzeb-dzieci-zabitych-w-iranie-uwaga-na-wygenerowany-obraz/",
+    "https://demagog.org.pl/fake_news/pozar-w-operze-w-sydney-to-obrazy-wygenerowane-przez-ai/",
+    "https://demagog.org.pl/fake_news/pozar-w-zabkach-byl-spowodowany-przez-fotowoltaike-to-nieprawda/",
+    "https://demagog.org.pl/fake_news/pozary-elektrykow-grozniejsze-niz-zwyklych-aut-manipulacja/",
+    "https://demagog.org.pl/fake_news/pozary-w-hiszpanii-i-francji-uwazaj-na-falszywe-informacje-o-celowych-podpaleniach/",
+    "https://demagog.org.pl/fake_news/prawda-o-operacji-militarnej-to-falszywe-informacje-o-ukrainie/",
+    "https://demagog.org.pl/fake_news/prl-owska-legitymacja-pawla-kukiza-fake-news/",
+    "https://demagog.org.pl/fake_news/programista-w-mam-talent-czyli-kolejny-sposob-na-internetowe-oszustwo/",
+    "https://demagog.org.pl/fake_news/przechorowanie-covid-19-niekoniecznie-musi-dawac-wysoka-odpornosc/",
+    "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/",
+    "https://demagog.org.pl/fake_news/rafal-brzoska-i-scamy-na-facebooku-falszywe-reklamy-wciaz-aktywne/",
+    "https://demagog.org.pl/fake_news/rakieta-spacex-uderzyla-w-kopule-ziemi-to-falszywe-informacje/",
+    "https://demagog.org.pl/fake_news/ronaldo-skazany-na-99-batow-w-iranie-to-falszywa-informacja/",
+    "https://demagog.org.pl/fake_news/rosyjskie-mysliwce-nad-estonia-gdzie-dokladnie-przelecialy/",
+    "https://demagog.org.pl/fake_news/rzad-moze-wyczyscic-polakom-konta-film-pelen-dezinformacji/",
+    "https://demagog.org.pl/fake_news/samoloty-szturmowe-w-charkowie-to-stare-nagranie/",
+    "https://demagog.org.pl/fake_news/sprawdzamy-ile-jest-prawdy-w-wypowiedziach-na-temat-szczepien-hpv/",
+    "https://demagog.org.pl/fake_news/swiatowe-elity-podpalaja-lasy-i-wywoluja-katastrofy-falsz/",
+    "https://demagog.org.pl/fake_news/symbol-koronawirusa-i-wiezy-5g-na-brytyjskim-banknocie-falsz/",
+    "https://demagog.org.pl/fake_news/szczepienia-izolacja-i-testy-pcr-nie-dzialaja-to-fake-news/",
+    "https://demagog.org.pl/fake_news/szczepienia-kobiet-w-ciazy-i-dzieci-na-covid-19-wyjasniamy-watpliwosci/",
+    "https://demagog.org.pl/fake_news/szczepienia-powoduja-cukrzyce-i-uszkadzaja-mozg-weryfikujemy/",
+    "https://demagog.org.pl/fake_news/szczepienie-na-covid-19-zagraza-dzieciom-falszywe-informacje/",
+    "https://demagog.org.pl/fake_news/szczepionka-przeciw-hpv-wyniszcza-dunki-wyjasniamy/",
+    "https://demagog.org.pl/fake_news/szczepionki-nie-sa-przyczyna-smiertelnych-zachorowan-na-covid-19/",
+    "https://demagog.org.pl/fake_news/szczepionki-niszcza-zdrowie-i-eliminuja-osoby-wierzace-falsz/",
+    "https://demagog.org.pl/fake_news/szczepionki-to-trucizna-dla-dzieci-film-z-nieprawdziwymi-informacjami/",
+    "https://demagog.org.pl/fake_news/szokujace-fakty-medyczne-z-nagrania-okazaly-sie-falszem/",
+    "https://demagog.org.pl/fake_news/telefon-niszczy-dna-i-powoduje-raka-sprawdzamy-co-mowi-nauka/",
+    "https://demagog.org.pl/fake_news/teorie-spiskowe-lacza-katastrofe-samolotu-ze-szczepieniami/",
+    "https://demagog.org.pl/fake_news/testy-oceniajace-jakosc-zywnosci-to-dezinformacja/",
+    "https://demagog.org.pl/fake_news/the-court-of-public-opinion-podaje-fake-newsy-i-teorie-spiskowe/",
+    "https://demagog.org.pl/fake_news/tusk-uwaza-ze-polskosc-to-nienormalnosc-manipulacja/",
+    "https://demagog.org.pl/fake_news/tym-razem-to-zuckerberg-pomaga-w-zarabianiu-to-scam/",
+    "https://demagog.org.pl/fake_news/ukraincy-bez-kwalifikacji-w-szkolach-i-na-uczelniach-dezinformacja/",
+    "https://demagog.org.pl/fake_news/ukraincy-podpalili-blok-i-uciekli-policja-dementuje/",
+    "https://demagog.org.pl/fake_news/ukrainscy-uchodzcy-nie-sa-przesiedlencami/",
+    "https://demagog.org.pl/fake_news/ulaskawienia-joe-bidena-czy-automatyczne-podpisy-sa-niewazne/",
+    "https://demagog.org.pl/fake_news/upada-jeden-z-wiekszych-szpitali-w-polsce-ministerstwo-zdrowia-dementuje/",
+    "https://demagog.org.pl/fake_news/usg-ct-mri-to-mnozenie-bytow-i-to-samo-badanie-to-falsz/",
+    "https://demagog.org.pl/fake_news/w-zycie-nie-weszly-nowe-przepisy-zakazujace-spuszczania-psa-ze-smyczy/",
+    "https://demagog.org.pl/fake_news/wiecej-co%e2%82%82-to-wiecej-roslin-wyjasniamy-zjawisko-zielenienia-pustyn/",
+    "https://demagog.org.pl/fake_news/wieczne-chemikalia-powaznie-szkodza-zdrowiu-manipulacja/",
+    "https://demagog.org.pl/fake_news/wirusolodzy-nie-wierza-w-skutecznosc-masek-manipulacja/",
+    "https://demagog.org.pl/fake_news/woda-podgrzana-w-mikrofalowce-zabija-rosliny-fake-news/",
+    "https://demagog.org.pl/fake_news/wojna-w-ukrainie-to-konflikt-rosji-i-stanow-zjednoczonych-falsz/",
+    "https://demagog.org.pl/fake_news/wybuch-wulkanu-wplywa-na-klimat-tak-samo-jak-czlowiek-falsz/",
+    "https://demagog.org.pl/fake_news/wychodzenie-z-domu-bez-filtra-jest-bezpieczne-falsz/",
+    "https://demagog.org.pl/fake_news/wygenerowane-wybuchy-i-wyjete-z-kontekstu-filmy-fake-newsy-o-iranie-nie-ustaja/",
+    "https://demagog.org.pl/fake_news/wyrzucajac-pestki-owocow-gdzie-popadnie-nie-pomozesz-przyrodzie/",
+    "https://demagog.org.pl/fake_news/zachod-klamie-o-specjalnej-operacji-rosyjska-propaganda/",
+    "https://demagog.org.pl/fake_news/zamach-na-donalda-trumpa-zaplanowany-przez-antife-fake-news/",
+    "https://demagog.org.pl/fake_news/zaszczepieni-maja-powody-do-obaw-falszywe-informacje/",
+    "https://demagog.org.pl/fake_news/zdjecia-rafala-trzaskowskiego-z-kobietami-na-imprezie-uwazaj-te-grafiki-stworzylo-ai/",
+    "https://demagog.org.pl/fake_news/zestrzelenie-rosyjskiego-mysliwca-to-symulacja-komputerowa/",
+    "https://demagog.org.pl/fake_news/zimowe-igrzyska-olimpijskie-czy-znicz-zawiera-szatanska-symbolike/",
+    "https://demagog.org.pl/fake_news/zostan-inwestorem-projektu-baltic-pipe-uwaga-na-scam/",
+    "https://demagog.org.pl/fake_news/zydzi-sprawuja-wladze-a-hebrajski-to-jezyk-urzedowy-falsz/",
+    "https://demagog.org.pl/wypowiedzi/2-proc-pkb-na-wojsko-ktore-panstwa-nato-osiagnely-cel/",
+    "https://demagog.org.pl/wypowiedzi/50-proc-mam-nie-wraca-do-pracy-po-macierzynskim-sprawdzamy/",
+    "https://demagog.org.pl/wypowiedzi/atak-z-maczeta-w-sosnowcu-jakiej-narodowosci-byl-sprawca/",
+    "https://demagog.org.pl/wypowiedzi/atom-w-polsce-pol-miliona-wydatkow-zanim-wybrano-lokalizacje/",
+    "https://demagog.org.pl/wypowiedzi/autobusy-elektryczne-we-wroclawiu-ile-ich-jest/",
+    "https://demagog.org.pl/wypowiedzi/ceny-paliw-na-stacjach-benzynowych-manipulacja-posla-kuzmiuka/",
+    "https://demagog.org.pl/wypowiedzi/ceny-zboza-rok-temu-byly-nizsze-niz-teraz-falsz-prezydenta-dudy/",
+    "https://demagog.org.pl/wypowiedzi/co-o-swojej-dymisji-mowil-minister-szumowski-zanim-zrezygnowal-z-urzedu/",
+    "https://demagog.org.pl/wypowiedzi/co-orzekl-sad-w-opolu-ws-ograniczenia-prawa-prowadzenia-dzialalnosci-gospodarczej/",
+    "https://demagog.org.pl/wypowiedzi/czy-chiny-indie-i-usa-odpowiadaja-za-50-proc-globalnej-emisji-co2/",
+    "https://demagog.org.pl/wypowiedzi/czy-gdansk-jest-najwiekszym-beneficjentem-funduszu-inwestycji-lokalnych-na-pomorzu/",
+    "https://demagog.org.pl/wypowiedzi/czy-istnieje-w-polskim-prawie-definicja-rolnika/",
+    "https://demagog.org.pl/wypowiedzi/czy-jan-pawel-ii-potepial-pedofilie-sprawdzamy-prawo-koscielne-2/",
+    "https://demagog.org.pl/wypowiedzi/czy-polowa-mieszkancow-stolicy-popiera-zwezanie-ulic-w-warszawie/",
+    "https://demagog.org.pl/wypowiedzi/czy-polska-na-forum-wto-blokuje-zawieszenie-prawa-patentowego/",
+    "https://demagog.org.pl/wypowiedzi/czy-trybunal-stanu-nie-zadzialal-ani-razu-po-1989-roku/",
+    "https://demagog.org.pl/wypowiedzi/czy-w-chinach-placi-sie-podatek-od-drugiego-dziecka/",
+    "https://demagog.org.pl/wypowiedzi/czy-wlosi-dostali-od-niemiec-odszkodowania-za-ii-wojne-swiatowa/",
+    "https://demagog.org.pl/wypowiedzi/czy-wyroki-europejskiego-trybunalu-praw-czlowieka-wywoluja-skutki-prawne/",
+    "https://demagog.org.pl/wypowiedzi/dalsze-losy-cpk-czy-inwestycje-przejely-wegry/",
+    "https://demagog.org.pl/wypowiedzi/demograficzny-cud-jak-wzrosl-wskaznik-dzietnosci-w-czechach/",
+    "https://demagog.org.pl/wypowiedzi/dlaczego-coraz-wiecej-pieszych-ginie-na-przejsciach/",
+    "https://demagog.org.pl/wypowiedzi/dlug-publiczny-polski-wiekszy-niz-ukrainy-uwaga-na-manipulacje/",
+    "https://demagog.org.pl/wypowiedzi/europa-zakazuje-hulajnog-elektrycznych-minister-myli-sie-co-do-miast/",
+    "https://demagog.org.pl/wypowiedzi/farmy-wiatrowe-w-polsce-jak-na-tle-konkurencji-wypada-ikea/",
+    "https://demagog.org.pl/wypowiedzi/fundusze-norweskie-dla-polski-jak-wspiera-nas-norwegia/",
+    "https://demagog.org.pl/wypowiedzi/ile-osob-ginie-w-wypadkach-powodowanych-przez-pijanych-kierowcow/",
+    "https://demagog.org.pl/wypowiedzi/ile-osob-umiera-na-covid-w-polsce-i-hiszpanii-na-milion-mieszkancow/",
+    "https://demagog.org.pl/wypowiedzi/ile-osob-zginelo-na-polskich-drogach-w-2022-roku/",
+    "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/",
+    "https://demagog.org.pl/wypowiedzi/ile-pieniedzy-panstwowych-trafilo-do-instytucji-zwiazanych-z-o-tadeuszem-rydzykiem/",
+    "https://demagog.org.pl/wypowiedzi/ile-pradu-wytwarza-polska-z-energii-slonecznej/",
+    "https://demagog.org.pl/wypowiedzi/ile-projektow-ws-liberalizacji-prawa-aborcyjnego-przeprowadzono-glosami-sld/",
+    "https://demagog.org.pl/wypowiedzi/ile-stanowisk-ambasadorow-jest-nieobsadzonych-sprawdzamy/",
+    "https://demagog.org.pl/wypowiedzi/ile-wynosi-swiadczenie-dla-opiekuna-doroslej-osoby-niepelnosprawnej/",
+    "https://demagog.org.pl/wypowiedzi/ilu-jest-geriatrow-w-polsce/",
+    "https://demagog.org.pl/wypowiedzi/ilu-studentow-mieszcza-akademiki-w-krakowie-i-innych-miastach/",
+    "https://demagog.org.pl/wypowiedzi/jak-glosowal-robert-biedron-w-sprawie-podwyzszenia-wieku-emerytalnego/",
+    "https://demagog.org.pl/wypowiedzi/jak-trzaskowski-glosowal-w-sprawie-obnizenia-wieku-emerytalnego/",
+    "https://demagog.org.pl/wypowiedzi/jak-wybierani-sa-senatorowie-woch-przypomina-pakt-senacki/",
+    "https://demagog.org.pl/wypowiedzi/jak-wyglada-imigracja-do-kanady-obowiazuja-limity-osob/",
+    "https://demagog.org.pl/wypowiedzi/jak-wzrosly-rachunki-za-prad-w-unii-europejskiej/",
+    "https://demagog.org.pl/wypowiedzi/jak-zmienila-sie-liczba-miejsc-na-studiach-medycznych-na-przestrzeni-lat/",
+    "https://demagog.org.pl/wypowiedzi/jaka-czesc-pkb-wytwarzaja-w-polsce-male-i-srednie-firmy/",
+    "https://demagog.org.pl/wypowiedzi/jaka-kwote-przeznaczyl-trybunal-konstytucyjny-na-premie-dla-pracownikow/",
+    "https://demagog.org.pl/wypowiedzi/jaka-kwote-wyplacono-poszkodowanym-w-zwiazku-z-upadkiem-skok/",
+    "https://demagog.org.pl/wypowiedzi/jaka-liczbe-samobojstw-odnotowuje-sie-rocznie-w-polsce/",
+    "https://demagog.org.pl/wypowiedzi/jaki-byl-stosunek-polakow-do-ue-w-czasie-kryzysu-uchodzczego-w-2017-roku/",
+    "https://demagog.org.pl/wypowiedzi/jaki-koszt-stanowi-jeden-miesiac-calkowitego-odpuszczenia-skladek-zus/",
+    "https://demagog.org.pl/wypowiedzi/janosikowe-ile-sopot-placi-na-rzecz-innych-gmin-i-powiatow/",
+    "https://demagog.org.pl/wypowiedzi/kobiety-w-organizacjach-sportowych-polska-odstaje-od-ue/",
+    "https://demagog.org.pl/wypowiedzi/koszty-kancelarii-premiera-wzrosly-12-krotnie-sprawdzamy/",
+    "https://demagog.org.pl/wypowiedzi/ktore-panstwo-ma-najwyzsza-dzietnosc-w-europie-to-nie-islandia/",
+    "https://demagog.org.pl/wypowiedzi/ktore-spolki-skarbu-panstwa-zanotowaly-spadki-na-gieldzie/",
+    "https://demagog.org.pl/wypowiedzi/lex-tusk-ustanawia-komisje-taka-sama-jak-w-innych-krajach/",
+    "https://demagog.org.pl/wypowiedzi/lista-szanghajska-czyli-najlepsze-uniwersytety-na-swiecie-ktore/",
+    "https://demagog.org.pl/wypowiedzi/na-ktorym-miejscu-w-ue-plasuje-sie-polska-pod-wzgledem-lesistosci/",
+    "https://demagog.org.pl/wypowiedzi/naukowcy-bez-funduszy-polska-finansuje-mniejszy-procent-badan-niz-sasiedzi/",
+    "https://demagog.org.pl/wypowiedzi/o-ile-wzrosly-kursy-euro-i-dolara-w-ciagu-ostatnich-dwoch-lat/",
+    "https://demagog.org.pl/wypowiedzi/opinie-komisji-weneckiej-polska-nie-jest-wyjatkiem/",
+    "https://demagog.org.pl/wypowiedzi/podatek-od-samochodu-spalinowego-rzad-tuska-wprowadzil-zmiany/",
+    "https://demagog.org.pl/wypowiedzi/polska-z-najwyzej-opodatkowana-energie-w-calej-ue-dane/",
+    "https://demagog.org.pl/wypowiedzi/polska-z-zapasem-wegla-na-200-lat-co-faktycznie-mowia-szacunki/",
+    "https://demagog.org.pl/wypowiedzi/polski-sejm-jest-mezczyzna-sprawdzamy-ilu-mamy-poslow/",
+    "https://demagog.org.pl/wypowiedzi/powszechny-pobor-do-wojska-w-ktorych-panstwach-nadal-istnieje/",
+    "https://demagog.org.pl/wypowiedzi/przemoc-na-tle-plci-za-ponad-1-3-morderstw-kobiet-odpowiadaja-partnerzy/",
+    "https://demagog.org.pl/wypowiedzi/przez-inflacje-kupujemy-mniej-kanapek-w-mcdonalds-manipulacja/",
+    "https://demagog.org.pl/wypowiedzi/przymus-i-eksperyment-medyczny-na-czym-polega-obowiazek-szczepien/",
+    "https://demagog.org.pl/wypowiedzi/rzad-gotowy-przyjac-zbrodniarzy-wojennych-trzech-odbywa-juz-wyrok/",
+    "https://demagog.org.pl/wypowiedzi/skladki-zus-w-2026-roku-ile-wyniosa-i-dlaczego-rosna/",
+    "https://demagog.org.pl/wypowiedzi/skutecznosc-leczenia-chorob-nowotworowych/",
+    "https://demagog.org.pl/wypowiedzi/spor-o-finansowanie-nauki-jezyka-niemieckiego-w-polsce/",
+    "https://demagog.org.pl/wypowiedzi/trzaskowski-zbudowal-wiecej-mieszkan-niz-pis-to-falsz/",
+    "https://demagog.org.pl/wypowiedzi/unia-przekaze-ukrainie-zyski-z-rosyjskich-aktywow-zajaczkowska-byla-przeciw/",
+    "https://demagog.org.pl/wypowiedzi/w-gdyni-nie-bedzie-wigilii-przez-dzieci-z-ukrainy-szkola-i-kuratorium-dementuja/",
+    "https://demagog.org.pl/wypowiedzi/w-ilu-polskich-gminach-znajdziemy-zlobek/",
+    "https://demagog.org.pl/wypowiedzi/w-ilu-posiedzeniach-rbn-w-czasie-prezydentury-b-komorowskiego-wzial-udzial-prezes-pis/",
+    "https://demagog.org.pl/wypowiedzi/wplyw-reformy-sektora-emerytalnego-na-dlug-publiczny-w-latach-1999-2013/",
+    "https://demagog.org.pl/wypowiedzi/wschodnia-polska-wylaczona-z-obrony-przed-rosja-falsz-nawrockiego/",
+    "https://demagog.org.pl/wypowiedzi/wybor-sedziow-w-niemczech-jaka-jest-rola-sedziow/",
+    "https://demagog.org.pl/wypowiedzi/zakaz-pomp-ciepla-od-2026-posiadacze-pomp-sa-bezpieczni/",
+    "https://demagog.org.pl/wypowiedzi/zarobki-nauczycieli-ktory-rzad-podniosl-im-pensje/",
+    "https://demagog.org.pl/wypowiedzi/zdzislaw-krasnodebski-o-wyborach-w-bawarii/"
+  ],
+  "quarantined": {
+    "main": [
+      "dmg-2b18d7475488",
+      "dmg-6a5fc38f8ae0",
+      "dmg-8cca2c7557e1",
+      "dmg-efd556480311"
+    ],
+    "reference": [],
+    "exploratory": [
+      "dmg-2666d1d1f07b"
+    ]
+  },
+  "clean": {
+    "main": {
+      "claims": 117,
+      "articles": 117,
+      "group_sizes": {
+        "1": 117
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 15,
+        "ekologia_regulacyjna": 11,
+        "instytucje_europejskie": 20,
+        "procesy_wyborcze": 3,
+        "ratownictwo_kryzysowe": 4,
+        "zdrowie_publiczne": 64
+      },
+      "verdicts": {
+        "falsz": 89,
+        "prawda": 28
+      },
+      "mapped_verdicts": {
+        "obalone": 89,
+        "potwierdzone": 28
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "falsz": 12,
+          "prawda": 3
+        },
+        "ekologia_regulacyjna": {
+          "falsz": 6,
+          "prawda": 5
+        },
+        "instytucje_europejskie": {
+          "falsz": 17,
+          "prawda": 3
+        },
+        "procesy_wyborcze": {
+          "falsz": 2,
+          "prawda": 1
+        },
+        "ratownictwo_kryzysowe": {
+          "falsz": 4
+        },
+        "zdrowie_publiczne": {
+          "falsz": 48,
+          "prawda": 16
+        }
+      }
+    },
+    "reference": {
+      "claims": 52,
+      "articles": 52,
+      "group_sizes": {
+        "1": 52
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 8,
+        "ekologia_regulacyjna": 8,
+        "instytucje_europejskie": 13,
+        "nadzor_finansowy": 1,
+        "procesy_wyborcze": 3,
+        "ratownictwo_kryzysowe": 2,
+        "zdrowie_publiczne": 17
+      },
+      "verdicts": {
+        "prawda": 52
+      },
+      "mapped_verdicts": {
+        "potwierdzone": 52
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "prawda": 8
+        },
+        "ekologia_regulacyjna": {
+          "prawda": 8
+        },
+        "instytucje_europejskie": {
+          "prawda": 13
+        },
+        "nadzor_finansowy": {
+          "prawda": 1
+        },
+        "procesy_wyborcze": {
+          "prawda": 3
+        },
+        "ratownictwo_kryzysowe": {
+          "prawda": 2
+        },
+        "zdrowie_publiczne": {
+          "prawda": 17
+        }
+      }
+    },
+    "exploratory": {
+      "claims": 25,
+      "articles": 25,
+      "group_sizes": {
+        "1": 25
+      },
+      "largest_group": 1,
+      "domains": {
+        "bezpieczenstwo_panstwa": 2,
+        "ekologia_regulacyjna": 8,
+        "instytucje_europejskie": 4,
+        "nadzor_finansowy": 1,
+        "zdrowie_publiczne": 10
+      },
+      "verdicts": {
+        "brak_kontekstu": 2,
+        "czesciowa_prawda": 3,
+        "manipulacja": 20
+      },
+      "mapped_verdicts": {
+        "exploratory": 25
+      },
+      "domain_by_verdict": {
+        "bezpieczenstwo_panstwa": {
+          "manipulacja": 2
+        },
+        "ekologia_regulacyjna": {
+          "czesciowa_prawda": 3,
+          "manipulacja": 5
+        },
+        "instytucje_europejskie": {
+          "manipulacja": 4
+        },
+        "nadzor_finansowy": {
+          "manipulacja": 1
+        },
+        "zdrowie_publiczne": {
+          "brak_kontekstu": 2,
+          "manipulacja": 8
+        }
+      }
+    }
+  },
+  "proposal": {
+    "status": "approved",
+    "seed": 20260906,
+    "rng": "random.Random/MT19937/shuffle",
+    "python": "3.14.2",
+    "rule": "largest-remainder verdict quotas, smallest reachable whole-group count >= quota",
+    "quotas": {
+      "obalone": 30,
+      "potwierdzone": 10
+    },
+    "ids": {
+      "main_development": [
+        "dmg-0f2466747f1b",
+        "dmg-12b3873aa0a9",
+        "dmg-1455467494b0",
+        "dmg-17a6e8f8524f",
+        "dmg-17dad0d96b7a",
+        "dmg-1d4904f4086f",
+        "dmg-1fda01d5834b",
+        "dmg-3ded972219b3",
+        "dmg-45be48a98172",
+        "dmg-481063cbfe26",
+        "dmg-48cc88d9a99d",
+        "dmg-4cd9f5c0dee1",
+        "dmg-51c7a87cd792",
+        "dmg-563ec2614c9e",
+        "dmg-5bf3e11b0711",
+        "dmg-61226bd66bec",
+        "dmg-622215921502",
+        "dmg-63fcab98c96a",
+        "dmg-6615f213ec86",
+        "dmg-683b1c26ce58",
+        "dmg-6d40adb46d5b",
+        "dmg-7c20864cb936",
+        "dmg-7eaff8c90d43",
+        "dmg-801bec4861bd",
+        "dmg-88ecb6f8d64e",
+        "dmg-8dc922acda28",
+        "dmg-99adfa23a4ca",
+        "dmg-a06db55a92b7",
+        "dmg-b3053d5c4a99",
+        "dmg-b911c9885437",
+        "dmg-cf08b21096f7",
+        "dmg-d5caf2bceb6b",
+        "dmg-e0af1b563e49",
+        "dmg-e7c89db819b9",
+        "dmg-efb5d04c13c6",
+        "dmg-f0d0b71bd16b",
+        "dmg-f54a6204c701",
+        "dmg-f5d6275daa91",
+        "dmg-f83f686c67bb",
+        "dmg-fa1402c3d7bd"
+      ],
+      "main_test": [
+        "dmg-016fa9d7814b",
+        "dmg-056f2bb7def4",
+        "dmg-06bc274cb130",
+        "dmg-07670ec17bdf",
+        "dmg-08daf8865560",
+        "dmg-0ba37dc58fa2",
+        "dmg-1421ae11e933",
+        "dmg-207c4d24590a",
+        "dmg-2425183e43c4",
+        "dmg-24761a8eef62",
+        "dmg-25a772e9ba7d",
+        "dmg-2603552c5ef0",
+        "dmg-2652fc063161",
+        "dmg-27b4bbe2baf7",
+        "dmg-2852af5272ee",
+        "dmg-2be7be73d72e",
+        "dmg-2c86ae0c2251",
+        "dmg-2d6e4f105b13",
+        "dmg-3040e452d29d",
+        "dmg-323ada7b94c9",
+        "dmg-36b3d48ca216",
+        "dmg-3d006a468d0e",
+        "dmg-3ef66cc00456",
+        "dmg-42cbfffd7bae",
+        "dmg-46b406e4170d",
+        "dmg-4798de986629",
+        "dmg-4a4e15ccf7ff",
+        "dmg-4c132f42e887",
+        "dmg-4dca34316cd9",
+        "dmg-4f1e955c0902",
+        "dmg-53a831c54046",
+        "dmg-562eb508e36c",
+        "dmg-5643226a6ef8",
+        "dmg-62bf114bbfdf",
+        "dmg-688013cbb3a4",
+        "dmg-69c7623a6f87",
+        "dmg-6d005ee52816",
+        "dmg-711959ae701e",
+        "dmg-7a9b934d57b1",
+        "dmg-8af3da1071b2",
+        "dmg-8f21928a34d6",
+        "dmg-91c9dc30fec9",
+        "dmg-92c0b7accab7",
+        "dmg-93d2fbe56000",
+        "dmg-a1ffb0ce40e4",
+        "dmg-a57c38984be5",
+        "dmg-a5ed54db33be",
+        "dmg-a6adfb5c068d",
+        "dmg-a78e57c9e318",
+        "dmg-aa7fc76b21cd",
+        "dmg-ab74fd3c837a",
+        "dmg-ae26f01beca7",
+        "dmg-af34f7d71a32",
+        "dmg-bbd9e7514f27",
+        "dmg-bdd55729c52b",
+        "dmg-bf98cc0f58c2",
+        "dmg-c120ba98df5a",
+        "dmg-c50373271b78",
+        "dmg-c9034522278f",
+        "dmg-d421fd926ef4",
+        "dmg-d83e322f5aa7",
+        "dmg-dbd19a027d8b",
+        "dmg-dece76a99449",
+        "dmg-e03a3a6085df",
+        "dmg-e16c3cca011a",
+        "dmg-e1e866aaa623",
+        "dmg-e39db0c9c71f",
+        "dmg-eb07212b7313",
+        "dmg-eb7bb2bfa43d",
+        "dmg-ede0a7d619ff",
+        "dmg-ede72ad8f861",
+        "dmg-f163307bf812",
+        "dmg-f2fcf3b00662",
+        "dmg-f4d6ab4b5baa",
+        "dmg-f6aab7418ffe",
+        "dmg-f7f9348cdac6",
+        "dmg-fb67b532c6cc"
+      ],
+      "reference_development": [],
+      "reference_test": [
+        "dmg-0dfafe53fd12",
+        "dmg-0ee9f0c366f6",
+        "dmg-147c0815cc2a",
+        "dmg-20a9482cefa1",
+        "dmg-23ee5427ff92",
+        "dmg-2420f0db236c",
+        "dmg-248484ea109a",
+        "dmg-266d1e103208",
+        "dmg-2d190ddbd41a",
+        "dmg-37f8d28baba5",
+        "dmg-3c2c807e1bc8",
+        "dmg-407ed0ecdbb0",
+        "dmg-41a0e32a2270",
+        "dmg-46ec7c78994d",
+        "dmg-58448c34b826",
+        "dmg-5c1dcbda44da",
+        "dmg-5d3bdf1b8b66",
+        "dmg-5db3dcd8b06d",
+        "dmg-5e50506d7f6c",
+        "dmg-6066fadaf2ec",
+        "dmg-6add425aee52",
+        "dmg-6fe5b7cbafc7",
+        "dmg-7210abf99b3f",
+        "dmg-789a1a037e37",
+        "dmg-7bf6ba687e61",
+        "dmg-8341e75922b3",
+        "dmg-87bd3d64f079",
+        "dmg-8e38a587632a",
+        "dmg-91f61bb4972d",
+        "dmg-9944d4f65379",
+        "dmg-9c8558885876",
+        "dmg-9e7c17e77c44",
+        "dmg-9ea7231118d9",
+        "dmg-aa2a91cb6618",
+        "dmg-ab378394e6af",
+        "dmg-acadde394d3d",
+        "dmg-adc0dc5d2961",
+        "dmg-b5b23a286153",
+        "dmg-bb3e28b82534",
+        "dmg-ce08948a4db3",
+        "dmg-cf1e29816542",
+        "dmg-d4c66e8ffe34",
+        "dmg-def44feb94fd",
+        "dmg-e02e7854d87c",
+        "dmg-e11157776a01",
+        "dmg-e8ae45ed1a62",
+        "dmg-eb1903a43e21",
+        "dmg-eb626f1d6a4b",
+        "dmg-eed6e74db013",
+        "dmg-f3ca8e11bbc1",
+        "dmg-f49713943652",
+        "dmg-faa80e47a08f"
+      ],
+      "exploratory_development": [],
+      "exploratory_test": [
+        "dmg-0ac5a7d31526",
+        "dmg-191bf45bd50a",
+        "dmg-253eb86528bf",
+        "dmg-33afdd714df3",
+        "dmg-413eaad7369e",
+        "dmg-43c346f1abe3",
+        "dmg-49f8720972aa",
+        "dmg-57d670a7ea67",
+        "dmg-78607ba2082c",
+        "dmg-808625d1bf5f",
+        "dmg-88fcce39c208",
+        "dmg-9b5e55d57e28",
+        "dmg-9c5525c4971c",
+        "dmg-ad1d34fb4e50",
+        "dmg-b2bab5a0cddf",
+        "dmg-ba58c7e6132c",
+        "dmg-c105e44fa175",
+        "dmg-c6aac9c89936",
+        "dmg-cc0c2fe475dc",
+        "dmg-d8ed6296d436",
+        "dmg-e646f821d356",
+        "dmg-ed76aaa5f345",
+        "dmg-f6abadca3ffa",
+        "dmg-f7a4ecf18e59",
+        "dmg-ff5a89b1f39c"
+      ]
+    },
+    "summaries": {
+      "main_development": {
+        "claims": 40,
+        "articles": 40,
+        "group_sizes": {
+          "1": 40
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 5,
+          "ekologia_regulacyjna": 2,
+          "instytucje_europejskie": 7,
+          "procesy_wyborcze": 2,
+          "ratownictwo_kryzysowe": 1,
+          "zdrowie_publiczne": 23
+        },
+        "verdicts": {
+          "falsz": 30,
+          "prawda": 10
+        },
+        "mapped_verdicts": {
+          "obalone": 30,
+          "potwierdzone": 10
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "falsz": 4,
+            "prawda": 1
+          },
+          "ekologia_regulacyjna": {
+            "falsz": 1,
+            "prawda": 1
+          },
+          "instytucje_europejskie": {
+            "falsz": 7
+          },
+          "procesy_wyborcze": {
+            "falsz": 2
+          },
+          "ratownictwo_kryzysowe": {
+            "falsz": 1
+          },
+          "zdrowie_publiczne": {
+            "falsz": 15,
+            "prawda": 8
+          }
+        }
+      },
+      "main_test": {
+        "claims": 77,
+        "articles": 77,
+        "group_sizes": {
+          "1": 77
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 10,
+          "ekologia_regulacyjna": 9,
+          "instytucje_europejskie": 13,
+          "procesy_wyborcze": 1,
+          "ratownictwo_kryzysowe": 3,
+          "zdrowie_publiczne": 41
+        },
+        "verdicts": {
+          "falsz": 59,
+          "prawda": 18
+        },
+        "mapped_verdicts": {
+          "obalone": 59,
+          "potwierdzone": 18
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "falsz": 8,
+            "prawda": 2
+          },
+          "ekologia_regulacyjna": {
+            "falsz": 5,
+            "prawda": 4
+          },
+          "instytucje_europejskie": {
+            "falsz": 10,
+            "prawda": 3
+          },
+          "procesy_wyborcze": {
+            "prawda": 1
+          },
+          "ratownictwo_kryzysowe": {
+            "falsz": 3
+          },
+          "zdrowie_publiczne": {
+            "falsz": 33,
+            "prawda": 8
+          }
+        }
+      },
+      "reference_development": {
+        "claims": 0,
+        "articles": 0,
+        "group_sizes": {},
+        "largest_group": 0,
+        "domains": {},
+        "verdicts": {},
+        "mapped_verdicts": {},
+        "domain_by_verdict": {}
+      },
+      "reference_test": {
+        "claims": 52,
+        "articles": 52,
+        "group_sizes": {
+          "1": 52
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 8,
+          "ekologia_regulacyjna": 8,
+          "instytucje_europejskie": 13,
+          "nadzor_finansowy": 1,
+          "procesy_wyborcze": 3,
+          "ratownictwo_kryzysowe": 2,
+          "zdrowie_publiczne": 17
+        },
+        "verdicts": {
+          "prawda": 52
+        },
+        "mapped_verdicts": {
+          "potwierdzone": 52
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "prawda": 8
+          },
+          "ekologia_regulacyjna": {
+            "prawda": 8
+          },
+          "instytucje_europejskie": {
+            "prawda": 13
+          },
+          "nadzor_finansowy": {
+            "prawda": 1
+          },
+          "procesy_wyborcze": {
+            "prawda": 3
+          },
+          "ratownictwo_kryzysowe": {
+            "prawda": 2
+          },
+          "zdrowie_publiczne": {
+            "prawda": 17
+          }
+        }
+      },
+      "exploratory_development": {
+        "claims": 0,
+        "articles": 0,
+        "group_sizes": {},
+        "largest_group": 0,
+        "domains": {},
+        "verdicts": {},
+        "mapped_verdicts": {},
+        "domain_by_verdict": {}
+      },
+      "exploratory_test": {
+        "claims": 25,
+        "articles": 25,
+        "group_sizes": {
+          "1": 25
+        },
+        "largest_group": 1,
+        "domains": {
+          "bezpieczenstwo_panstwa": 2,
+          "ekologia_regulacyjna": 8,
+          "instytucje_europejskie": 4,
+          "nadzor_finansowy": 1,
+          "zdrowie_publiczne": 10
+        },
+        "verdicts": {
+          "brak_kontekstu": 2,
+          "czesciowa_prawda": 3,
+          "manipulacja": 20
+        },
+        "mapped_verdicts": {
+          "exploratory": 25
+        },
+        "domain_by_verdict": {
+          "bezpieczenstwo_panstwa": {
+            "manipulacja": 2
+          },
+          "ekologia_regulacyjna": {
+            "czesciowa_prawda": 3,
+            "manipulacja": 5
+          },
+          "instytucje_europejskie": {
+            "manipulacja": 4
+          },
+          "nadzor_finansowy": {
+            "manipulacja": 1
+          },
+          "zdrowie_publiczne": {
+            "brak_kontekstu": 2,
+            "manipulacja": 8
+          }
+        }
+      }
+    },
+    "article_overlap_development_test": 0,
+    "overlap_earlier_articles": 0,
+    "exact_text_overlap_with_earlier": {
+      "main": [],
+      "reference": [],
+      "exploratory": []
+    },
+    "exact_text_overlap_dev_test": [],
+    "event_equivalence_review": "not_established_by_URL_or_exact_text_checks"
+  },
+  "repeat": {
+    "status": "approved",
+    "frame": "all_900",
+    "count": 30,
+    "seed": 20260906,
+    "minimum_24h_confirmed": false,
+    "output": "data/pilot/powtorka_30_z_900_v3.csv"
+  },
+  "inputs_sha256": {
+    "config/audyt_zbioru.yaml": "63a725e2f39e1e543975fdab9a18df5d45d2c9e6a0eac576994fb5c1d2db01d1",
+    "config/domeny_demagog.yaml": "86d031b14b25af6516ef046626137ab1f5a39e255a2c0393ac201c40b7386e96",
+    "config/zbior.yaml": "3ed140fc5e78334358e2c6769102dec51f5ea7469ea40073a3cf3f88ed2328e8",
+    "data/corpus/demagog_records.jsonl": "06ff54c3baf2a517d9123097666e11309be7cca1fbf1d07df8160e5147da8f72",
+    "data/evidence/dowody-kontrolny-001.jsonl": "e8c95cfd20e6657f70725e4e3e2fa8a38ea0974efe9428afc588f103c8256d87",
+    "data/pilot/klasyfikacja_1200.csv": "52f364eec938cd2cf1aa2844bd997553622368a5a96c59f952a8899e71a34c8a",
+    "data/pilot/klucz_kodowanie_reczne_400_czesc3.csv": "31d9ef9f5c60ab05780dfbe43dd4c9cbf6f60f2b9fce6c1d931f9fa01433b379",
+    "data/pilot/klucz_kodowanie_reczne_500_czesc1.csv": "646f2f75855635bf50b7cf5b96306017ca67903c2578560bc1921dc8ce2e8e9d",
+    "data/pilot/klucz_kodowanie_reczne_500_czesc2.csv": "905964e669b1a510f0444585eff36370e4157df4354cce7bdf00a56a0dd92a2e",
+    "data/pilot/kodowanie_kodowanie_reczne_400_czesc3_p1.csv": "c2b36f062aeedb97d70603bf23f4a624253fe9cb897fcb7198155f07bb9d54ba",
+    "data/pilot/kodowanie_kodowanie_reczne_500_czesc1_p1.csv": "df2e3141f981e9c242b3c7e392be239f1073aeca9b1b4cc9879f421326c6570c",
+    "data/pilot/kodowanie_kodowanie_reczne_500_czesc2_p1.csv": "7d49a9d4b3279e2aefd1d7da39137f845777fc84d885af2dfdcb40239e2077e1",
+    "data/pilot/kodowanie_reczne_400_czesc3.csv": "91d6dea56b99ed53ba569f7db6cc35fdf6b104b67eafe84043e4de81008e64c7",
+    "data/pilot/kodowanie_reczne_500_czesc1.csv": "f30482a5f01e3f2a7a88139a975e7c6045969786fd6643420ecac547fe28c76a",
+    "data/pilot/kodowanie_reczne_500_czesc2.csv": "4c6a0331ab288184f03c37b0fc60648acdf2739032fb499fd9a92bc9b1dd55c5",
+    "data/pilot/odrzucone_30.csv": "25fbd97ed43c2748c0fdfedae92820a36572395b574a192d8f26490250e49305",
+    "data/pilot/probka_30.csv": "724d1d3c443cfdb37ae2c7c6272879eeb8d7ce16de22505c98312bf1859b31a1",
+    "data/pilot/walidacja_120.csv": "126ec42ad2a5b9f22b60b6cbb9464fc7bc5ecbd0d3b81456d7479ee9819b9433",
+    "data/runs/h3-probe-20260908/journal.jsonl": "a48d3c3b679586edfe68aae28681429c135d17949eb7fd1fdd5757e8fe65eb66",
+    "data/runs/kontrolny-001.jsonl": "8bd0892ad5fe7698e39e6fe1dc673f5d6539aee5ce951733c62ff753188f39e0",
+    "data/runs/kontrolny-dowody-001.jsonl": "a30c5b381e25c0edd9a325570945655ea696419bf57a06c9e48b9c01ed0ed514",
+    "data/runs/kontrolny-v2-001.jsonl": "20095cf5faf5fbbb7b93f1e6ff94c4c9d9c01adabe6b257fc5a48c53a7c097dc",
+    "data/runs/kontrolny-v3-001.jsonl": "c7a19ff5bee2045a4eac284729becde345a356bafe2a899fafa9a55caafef574",
+    "data/runs/kontrolny-wejscie.jsonl": "40eeab32a3069ae92d91973fb8677fd457bb5664797fcdca6e8af6c297ad148f",
+    "docs/decyzje.md": "57dad077ff0420a622868b28d0d7790ea383f98a710108a8f6b4985f44a51218",
+    "docs/kodeks_kwalifikacji.md": "e0059f20149296b03e24f92637c7e9c13a6ee52e5b6c098ff2f1499d438b6ffd",
+    "src/index/kontrola.py": "9ca5adc34255ab674286355a3fc4d706057290572f0d0da29608be447f037cd4"
+  },
+  "implementation_sha256": {
+    "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/src/evaluation/audyt_zbioru.py": "f13a0647ce096ce9cd7f615697d895b4b106e1409499e6bbcaaa90bb75f437b9",
+    "src/evaluation/koder.py": "f76bdc60a5d8240ecd35a2eacfc8277611d3ce8c2130468edc9ad311c2222a5a",
+    "src/evaluation/zbior.py": "26cdf7cb73d68af9ea043b60db631bf8c12f7c78f6987e898de258c8a132cceb"
+  }
+}

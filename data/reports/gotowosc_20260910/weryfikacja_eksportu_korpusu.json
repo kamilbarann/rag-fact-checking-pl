@@ -1,0 +1,52 @@
+{
+  "verified_at_utc": "2026-09-11T10:38:31.775881+00:00",
+  "elapsed_seconds": 20.96356020803796,
+  "status": "verified",
+  "method": "all_export_rows_vs_server_scroll_no_sampling",
+  "limitation": "Read-only comparison without a server snapshot lock; no writes were performed by this verification.",
+  "source_script_sha256": "f0f06164d9c5214582315030e619ce0a56dfb097f9b2d08127ab1691ecfa7877",
+  "export_path": "data/index/eksport",
+  "manifest_sha256": "1752645607916d6a0944a78f9d4fbf2995fcdf03373a3e5d43af763e1b12e13c",
+  "version": "qdrant-export-175264560791",
+  "file_sha256": {
+    "manifest.json": "1752645607916d6a0944a78f9d4fbf2995fcdf03373a3e5d43af763e1b12e13c",
+    "wektory.npy": "a157e829cdf82d3f96079ba6e97d6cdbf814ee8acd7e4d09ffeaaf57ba3e8bde",
+    "ladunki.jsonl.gz": "6d45accdd278bd8589bf748fa3f8a7b09d9f32eba235b1e137adfc710f4662a5"
+  },
+  "manifest": {
+    "kolekcja": "korpus",
+    "punktow": 122754,
+    "wymiar": 1024,
+    "typ": "float32",
+    "id_min": 0,
+    "id_max": 122753,
+    "id_ciagle": true,
+    "norma_min": 0.9999998807907104,
+    "norma_max": 1.0000001192092896,
+    "suma_ladunkow_sha256": "3825626e4316dd170aac0a3e2074dcbfd6880db07e40c7ec5ec2b49f3e460b7f",
+    "wektory_sha256": "d977b2f1156649adaa7ea119399ca0d2f6e064150d9b8bcad14e6bbe040a0202"
+  },
+  "server": "http://127.0.0.1:6333",
+  "server_version": "1.19.1",
+  "collection": "korpus",
+  "points_before": 122754,
+  "points_after": 122754,
+  "points_verified": 122754,
+  "exact_float32_vectors": true,
+  "exact_payload_objects": true,
+  "payload_content_sha256": "3825626e4316dd170aac0a3e2074dcbfd6880db07e40c7ec5ec2b49f3e460b7f",
+  "server_vectors_sha256": "d977b2f1156649adaa7ea119399ca0d2f6e064150d9b8bcad14e6bbe040a0202",
+  "hnsw": {
+    "m": 16,
+    "ef_construct": 100,
+    "full_scan_threshold": 10000,
+    "max_indexing_threads": 0,
+    "on_disk": false
+  },
+  "status_before": "green",
+  "status_after": "green",
+  "config_sha256": {
+    "config/indeks.yaml": "caf6c52b0c3d59d2124e3a133e593a8d39b4ecd3ebcefb75cbcf481f072bc8a2",
+    "config/wyszukiwanie.yaml": "1508dccfd5238abd189e88e5fd309acf280a3d323796d749b9ec4a93bb064f69"
+  }
+}

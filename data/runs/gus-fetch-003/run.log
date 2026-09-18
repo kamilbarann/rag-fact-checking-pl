@@ -1,0 +1,37 @@
+Command: ['/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/.venv/bin/python', '-u', '-m', 'src.corpus.gov', 'fetch', '--config', '/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/gus-fetch-003/config.yaml', '--institution', 'gus', '--output-dir', 'data/corpus/gus-dated']
+  Fetch progress: 25 HTML pages; {'cached': 25, 'pdf_cached': 29}
+  Fetch progress: 50 HTML pages; {'cached': 50, 'pdf_cached': 77}
+  Fetch progress: 75 HTML pages; {'cached': 75, 'pdf_cached': 124}
+  Fetch progress: 100 HTML pages; {'cached': 100, 'pdf_cached': 146}
+  Fetch progress: 125 HTML pages; {'cached': 125, 'pdf_cached': 171}
+  Fetch progress: 150 HTML pages; {'cached': 150, 'pdf_cached': 191}
+  Fetch progress: 175 HTML pages; {'cached': 175, 'pdf_cached': 216}
+  Fetch progress: 200 HTML pages; {'cached': 200, 'pdf_cached': 241}
+  Fetch progress: 225 HTML pages; {'cached': 225, 'pdf_cached': 266}
+  Fetch progress: 250 HTML pages; {'cached': 250, 'pdf_cached': 291}
+  Fetch progress: 275 HTML pages; {'cached': 275, 'pdf_cached': 316}
+  Fetch progress: 300 HTML pages; {'cached': 300, 'pdf_cached': 341}
+  Fetch progress: 325 HTML pages; {'cached': 325, 'pdf_cached': 366}
+  Fetch progress: 350 HTML pages; {'cached': 350, 'pdf_cached': 391}
+  Fetch progress: 375 HTML pages; {'cached': 375, 'pdf_cached': 416}
+  Fetch progress: 400 HTML pages; {'cached': 400, 'pdf_cached': 441}
+  Fetch progress: 425 HTML pages; {'cached': 425, 'pdf_cached': 466}
+  Fetch progress: 450 HTML pages; {'cached': 450, 'pdf_cached': 491}
+  Fetch progress: 475 HTML pages; {'cached': 475, 'pdf_cached': 516}
+  Fetch progress: 500 HTML pages; {'cached': 500, 'pdf_cached': 541}
+  Fetch progress: 525 HTML pages; {'cached': 525, 'pdf_cached': 566}
+  Fetch progress: 550 HTML pages; {'cached': 550, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 23}
+  Fetch progress: 575 HTML pages; {'cached': 575, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 48}
+  Fetch progress: 600 HTML pages; {'cached': 600, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 73}
+  Fetch progress: 625 HTML pages; {'cached': 625, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 98}
+  !! https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/ze-wzgledu-na-termin-dostepnosci-danych-dotyczacych-systemu-wag-dane-dostepne-sa-w-marcu-wstepny-eksperymentalny-szybki-szacunek-cen-konsumpcyjnych-nie-bedzie-publikowany-,8,26.html: HTTPError: 404 Client Error: Not Found for url: https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/ze-wzgledu-na-termin-dostepnosci-danych-dotyczacych-systemu-wag-dane-dostepne-sa-w-marcu-wstepny-eksperymentalny-szybki-szacunek-cen-konsumpcyjnych-nie-bedzie-publikowany-,8,26.html
+  Fetch progress: 650 HTML pages; {'cached': 649, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 122, 'failed': 1}
+  Fetch progress: 675 HTML pages; {'cached': 674, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 147, 'failed': 1}
+  Fetch progress: 700 HTML pages; {'cached': 699, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 172, 'failed': 1}
+  Fetch progress: 725 HTML pages; {'cached': 724, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 197, 'failed': 1}
+  Fetch progress: 750 HTML pages; {'cached': 749, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 222, 'failed': 1}
+  Fetch progress: 775 HTML pages; {'cached': 774, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 247, 'failed': 1}
+  Fetch progress: 800 HTML pages; {'cached': 799, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 272, 'failed': 1}
+  Fetch progress: 825 HTML pages; {'cached': 824, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 291, 'failed': 1}
+  Fetch progress: 850 HTML pages; {'cached': 849, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 316, 'failed': 1}
+Fetch: {'cached': 860, 'pdf_cached': 568, 'pdf_not_pdf': 1, 'pdf_fetched': 318, 'failed': 1}

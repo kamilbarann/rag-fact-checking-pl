@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 75449.62it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 9601.25it/s]
+dmg-f83046e70ea0 1/2: ok
+dmg-d045519d30fe 1/2: ok
+dmg-872b6041c51a 1/2: ok
+dmg-9a6965258be5 1/2: ok
+dmg-8fc390f42d9c 1/2: ok
+dmg-f83046e70ea0 2/2: interrupted
+{"closed_measurements": 5, "outcomes": {"ok": 5, "interrupted": 1}, "warmups_excluded": 1, "stage_medians_ms": {"kodowanie": 498.8735000079032, "wyszukiwanie": 138.6758330045268, "reranking": 2855.2482500090264, "generowanie": 51150.68083300139, "razem": 54677.646625001216}}

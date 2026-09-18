@@ -1,0 +1,27 @@
+# Dedicated latency experiment; do not point this at an evaluation journal.
+run_id: h3-bielik-001
+claims_file: data/evaluation/h3_candidates.jsonl
+fields:
+  id: id_twierdzenia
+  text: tekst_twierdzenia
+  domain: domena
+  group: grupa
+claim_count: 40
+repetitions: 5
+warmup_calls: 1
+seed: 42
+threshold_ms: 10000
+device: cuda:0
+encoder_batch_size: 1
+reranker_batch_size: 1
+cache_prompt: false
+prompt_cache_control:
+  policy: clear_context_per_request
+  min_relative_median_drop: 0.20
+  familywise_alpha: 0.01
+generation_config: config/generation.yaml
+retrieval_config: config/wyszukiwanie.yaml
+statistics_config: config/statystyka.yaml
+freeze_manifest: data/runs/freezes/konfiguracja-testowa-v2/manifest.json
+journal: data/runs/h3-bielik-001.jsonl
+report: data/runs/h3-bielik-001

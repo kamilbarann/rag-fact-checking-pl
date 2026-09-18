@@ -1,0 +1,9 @@
+{
+  "run_id": "gus-fetch-002",
+  "runner_pid": 90427,
+  "stage": "fetch",
+  "state": "stopped_to_exclude_undated_pages",
+  "child_pid": 90429,
+  "updated_at": "2026-09-06T16:55:46.603765+00:00",
+  "caffeinate_pid": 90428
+}

@@ -1,0 +1,5 @@
+# Prepare only after the approved export; retrieval parameters are unchanged.
+id_dowodow: dowody-odniesienia-001
+claims_file: data/eval/grupa_odniesienia.jsonl
+plik: data/evidence/dowody-odniesienia-001.jsonl
+wyszukiwanie: config/wyszukiwanie.yaml

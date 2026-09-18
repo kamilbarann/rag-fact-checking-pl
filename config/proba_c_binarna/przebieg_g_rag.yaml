@@ -1,0 +1,18 @@
+# Proba techniczna C, trzy stare twierdzenia z binarna referencja.
+run_id: proba-c-binarna-20260910-g_rag
+configuration_name: G-RAG
+generation_config: config/proba_c_binarna/generation_g_rag.yaml
+claims_file: data/runs/proba-c-binarna-20260910/twierdzenia.jsonl
+journal: data/runs/proba-c-binarna-20260910/g_rag.jsonl
+corpus:
+  version: technical-pilot-C-unfrozen
+  manifest_sha256: null
+retrieval:
+  enabled: true
+  backend_id: dowody-odtworzenie
+  top_k_candidates: 20
+  top_k_prompt: 5
+  max_chunks_per_document: 2
+  dowody: data/evidence/dowody-proba-c-binarna-20260910.jsonl
+  dowody_sha256: 439bb8aff1598260b5aeb51971a70976b1c5f31e54cc349b19f33bde9f0e1a9a
+  wariant: gesty_reranking

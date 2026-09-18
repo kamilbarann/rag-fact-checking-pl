@@ -1,0 +1,105 @@
+# Parametry pobierania i parsowania archiwum Demagoga. Etap 1, sekcja 3.3.1.
+
+run_id: demagog-001
+
+zrodlo:
+  host: https://demagog.org.pl
+  sitemap_index: https://demagog.org.pl/sitemap_index.xml
+  # Rodziny map strony odpowiadajace dwiem czesciom archiwum. Nazwa rodziny jest
+  # drugim potwierdzeniem przynaleznosci opracowania, obok segmentu adresu.
+  rodziny:
+    fake_news: analizy falszywych tresci
+    wypowiedzi: oceny wypowiedzi osob publicznych
+
+pobieranie:
+  namespace: demagog
+  delay: 2.0                 # sekundy miedzy zapytaniami, zasada z sekcji 3.2.1
+  timeout: 30
+  max_retries: 4
+  respect_robots: true
+
+zakres_dat:
+  od: "2020-01-01"
+  # DATA ZAMKNIECIA ZBIORU. Stala, ZAMROZONA, nie do przeliczania z biezacej daty
+  # i nie do podnoszenia przy kolejnych przebiegach. Odpowiada dniowi enumeracji
+  # archiwum, czyli momentowi jego utrwalenia. Liczby lejka kwalifikacji sa tabela
+  # w sekcji 3.3.1, wiec ruchoma granica oznaczalaby, ze tabela przestaje sie
+  # odtwarzac z dnia na dzien. Zmiana tej wartosci wymaga ponownego przebiegu
+  # calego lejka i podmiany liczb w tekscie pracy.
+  # Pozycja "3.3.1 caly lejek kwalifikacji" w docs/rejestr.md czeka na podmiane
+  # tej daty w sekcji 3.3.1, gdzie widnieje wartosc robocza 3 sierpnia 2026.
+  do: "2026-09-06"
+  # `lastmod` z mapy strony to data modyfikacji, nie publikacji, wiec sluzy tylko
+  # jednostronnemu odsianiu przed pobraniem. Wlasciwa data pochodzi z JSON-LD.
+  odsiej_po_lastmod: true
+
+parsowanie:
+  # Hosty wystepujace w tresci uzasadnienia jako element staly serwisu, nie jako
+  # zrodlo przywolane przez redakcje. Ustalone na probie rozpoznawczej: patronite.pl
+  # wystapil w 19 z 20 zbadanych opracowan.
+  hosty_boilerplate:
+    - patronite.pl
+    - demagog.org.pl
+  # Odrzucamy twierdzenia napisane w jezyku innym niz polski. Kontrola opiera sie
+  # na tresci twierdzenia, nie na alfabecie ani adresie: archiwum zawiera
+  # opracowania rosyjsko-, ukrainsko- i angielskojezyczne pod polska sciezka,
+  # bez prefiksu /en/ ani /ua/, za to z atrybutem lang="pl-PL".
+  odrzuc_obce_jezyki: true
+
+# Slownik ocen portalu. Klucz kanoniczny -> warianty zapisu spotykane w archiwum.
+# Dla ocen wypowiedzi kluczem jest slug ikony werdyktu, sprawdzony jako stabilny
+# od 2014 do 2026 roku. Dla analiz falszywych tresci portal nie ma pola oceny,
+# wiec jedynym zrodlem jest wolny tekst reviewRating.alternateName z JSON-LD,
+# ktory bywa sklejony z pierwszym zdaniem uzasadnienia i wymaga normalizacji.
+werdykty:
+  warianty:
+    prawda:            ["prawda"]
+    falsz:             ["falsz", "fałsz"]
+    # Sekcja 3.3.1 wymaga sprowadzenia obu nazw do jednej etykiety przy zachowaniu
+    # oryginalnego brzmienia w metadanych rekordu.
+    czesciowa_prawda:  ["czesciowa prawda", "częściowa prawda", "czesciowy falsz", "częściowy fałsz",
+                        "czesciowo falszywe", "częściowo fałszywe"]
+    manipulacja:       ["manipulacja", "manipulacja kontekstem"]
+    nieweryfikowalne:  ["nieweryfikowalne"]
+    # Warianty opisowe zamiast etykiety, spotykane wylacznie w analizach
+    # falszywych tresci, gdzie werdykt jest wolnym tekstem. Odpowiadaja ocenie
+    # "przerobka" z tabeli 2.1, wiec trafiaja do puli eksploracyjnej i nie
+    # zmieniaja skladu czesci glownej.
+    przerobka:         ["przerobka", "przeróbka",
+                        "przerobione zdjecie", "przerobione zdjęcie",
+                        "przerobiony film",
+                        "przerobione wideo",
+                        "przerobione nagranie",
+                        "przerobiony obraz",
+                        "fotomontaz", "fotomontaż",
+                        "zdjecie jest fotomontazem", "zdjęcie jest fotomontażem"]
+    brak_kontekstu:    ["brak kontekstu", "brakujacy kontekst", "brakujący kontekst"]
+    satyra:            ["satyra"]
+
+  # Odwzorowanie na skale werdyktow systemu, tabela 2.1 z sekcji 2.2.2.
+  # `null` oznacza brak mapowania, czyli pule eksploracyjna.
+  mapowanie:
+    prawda:            potwierdzone
+    falsz:             obalone
+    czesciowa_prawda:  null
+    manipulacja:       null
+    przerobka:         null
+    brak_kontekstu:    null
+    satyra:            null
+    nieweryfikowalne:  wykluczone
+
+domeny_plik: config/domeny_demagog.yaml
+
+# Krok pierwszy kwalifikacji, sekcja 3.3.1. Poza droga podstawowa, czyli tagiem
+# tematycznym wskazujacym ktorakolwiek z siedmiu domen kryterium A, sa dwie drogi
+# dodatkowe. Kazdy rekord ma zapisane, ktora droga wszedl, w polu `admission_route`.
+krok_pierwszy:
+  # Znacznik sygnalu C3, nie kryterium A. Sekcja 1.1 definiuje alarmistyczne
+  # twierdzenia jako odnoszace sie przede wszystkim do teorii spiskowych, wiec
+  # filtr wykluczajacy te kategorie budowalby zbior ubogi w rdzen zjawiska.
+  # Rekord z tym tagiem wchodzi do kroku drugiego niezaleznie od tagow tematycznych,
+  # a domene kryterium A dostaje recznie albo odpada.
+  slugi_wpuszczajace: [teorie-spiskowe]
+  # Rekord bez zadnego tagu nie daje krokowi pierwszemu zadnej informacji,
+  # wiec odrzucenie go byloby rozstrzygnieciem bez przeslanki.
+  wpuszczaj_bez_tagow: true

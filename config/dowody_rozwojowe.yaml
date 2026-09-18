@@ -1,0 +1,5 @@
+# Prepare only after the approved export; retrieval parameters are unchanged.
+id_dowodow: dowody-rozwojowy-001
+claims_file: data/eval/twierdzenia_rozwojowe.jsonl
+plik: data/evidence/dowody-rozwojowy-001.jsonl
+wyszukiwanie: config/wyszukiwanie.yaml

@@ -1,0 +1,24 @@
+  przebieg proba-c-binarna-20260910-b_rag, konfiguracja B-RAG
+  dowody:   data/evidence/dowody-proba-c-binarna-20260910.jsonl  (3 twierdzen, wariant gesty_reranking)
+  SHA-256:  439bb8aff1598260b5aeb51971a70976b1c5f31e54cc349b19f33bde9f0e1a9a
+  dziennik: data/runs/proba-c-binarna-20260910/b_rag.jsonl
+
+  dmg-d045519d30fe  obalone
+  dmg-872b6041c51a  structural_error
+  dmg-f83046e70ea0  potwierdzone
+
+  podsumowanie:
+    obalone                  1
+    potwierdzone             1
+    structural_error         1
+  przebieg proba-c-binarna-20260910-b_llm, konfiguracja B-LLM
+  bez retrievalu: model nie dostaje fragmentow
+  dziennik: data/runs/proba-c-binarna-20260910/b_llm.jsonl
+
+  dmg-d045519d30fe  potwierdzone
+  dmg-872b6041c51a  nierozstrzygnięte
+  dmg-f83046e70ea0  potwierdzone
+
+  podsumowanie:
+    nierozstrzygnięte        1
+    potwierdzone             2

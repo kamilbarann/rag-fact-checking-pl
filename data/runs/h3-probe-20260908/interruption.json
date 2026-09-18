@@ -1,0 +1,10 @@
+{
+  "signal": "SIGINT",
+  "pid": 14096,
+  "at": "2026-09-08T08:01:36.387272+00:00",
+  "closed_before_signal": 5,
+  "claim": "dmg-f83046e70ea0",
+  "repetition": 2,
+  "delay_after_observing_active_seconds": 10,
+  "command": ".venv/bin/python -u -m src.experiments.h3_probe data/runs/h3-probe-20260908"
+}

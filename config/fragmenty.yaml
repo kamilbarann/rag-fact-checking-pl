@@ -1,0 +1,18 @@
+# Segmentacja dokumentow korpusu na fragmenty wyszukiwania (spec 3.2.2).
+# Wartosci ustalone w CLAUDE.md, nie zmieniac bez pytania.
+
+tokenizator: "BAAI/bge-m3"
+
+# Dlugosc mierzona tokenizatorem modelu embeddingow, nie znakami ani slowami:
+# tylko taki pomiar odpowiada rzeczywistemu ograniczeniu wejscia modelu.
+rozmiar_tokenow: 512
+zakladka_tokenow: 64
+
+# Fragment koncowy krotszy niz tyle dolacza sie do poprzedniego, chyba ze caly
+# dokument jest od niego krotszy (spec 3.2.2).
+min_tokenow: 64
+
+pliki_dokumentow:
+  - "data/corpus/wikipedia_documents.jsonl"
+  - "data/corpus/gov_documents.jsonl"
+  - "data/corpus/gus-dated/gov_documents.jsonl"

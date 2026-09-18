@@ -1,0 +1,63 @@
+# Audit and proposal only. Neither approval nor elapsed time is inferred by code.
+records: data/corpus/demagog_records.jsonl
+domains: config/domeny_demagog.yaml
+codebook: docs/kodeks_kwalifikacji.md
+parts:
+  - name: czesc1
+    expected: 250
+    sample: data/pilot/kodowanie_reczne_500_czesc1.csv
+    key: data/pilot/klucz_kodowanie_reczne_500_czesc1.csv
+    coding: data/pilot/kodowanie_kodowanie_reczne_500_czesc1_p1.csv
+  - name: czesc2
+    expected: 250
+    sample: data/pilot/kodowanie_reczne_500_czesc2.csv
+    key: data/pilot/klucz_kodowanie_reczne_500_czesc2.csv
+    coding: data/pilot/kodowanie_kodowanie_reczne_500_czesc2_p1.csv
+  - name: czesc3
+    expected: 400
+    sample: data/pilot/kodowanie_reczne_400_czesc3.csv
+    key: data/pilot/klucz_kodowanie_reczne_400_czesc3.csv
+    coding: data/pilot/kodowanie_kodowanie_reczne_400_czesc3_p1.csv
+provenance:
+  assessment_origin: researcher_independent
+  basis: 'Author declaration, 2026-09-10: Wszystkie samodzielnie'
+  codebook_version: 3
+  codebook_version_confirmed: true
+  review_history: not_recorded
+prior_samples:
+  - data/pilot/probka_30.csv
+  - data/pilot/walidacja_120.csv
+  - data/pilot/odrzucone_30.csv
+prior_journal_globs:
+  - data/runs/kontrolny*.jsonl
+  - data/runs/h3-probe-*/journal.jsonl
+  - data/evidence/dowody-kontrolny*.jsonl
+ann_reconstruction:
+  sample: data/pilot/klasyfikacja_1200.csv
+  count: 50
+  rule: evenly_spaced_v1
+  evidence: docs/decyzje.md
+  # The documented run has no preserved ID list: exclude conservatively in the proposal.
+  include_in_exclusions: true
+proposal:
+  status: approved
+  reference_policy: main_priority
+  development_minimum: 40
+  seed: 20260906
+  # A draft artifact is not an authorization for final dataset export.
+  final_export_approved: false
+repeat:
+  status: approved
+  frame: all_900
+  count: 30
+  seed: 20260906
+  minimum_24h_confirmed: true
+  output: data/pilot/powtorka_30_z_900_v3.csv
+report: data/reports/audyt_zbioru_900_20260910.json
+outputs:
+  development: data/eval/twierdzenia_rozwojowe.jsonl
+  test: data/eval/twierdzenia_testowe.jsonl
+  reference: data/eval/grupa_odniesienia.jsonl
+  exploratory: data/eval/twierdzenia_eksploracyjne.jsonl
+  split: data/eval/podzial.json
+  h3: data/evaluation/h3_candidates.jsonl

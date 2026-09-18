@@ -1,0 +1,197 @@
+
+Starting rozwojowe: 2026-09-11T12:41:37+0200
+  dowody dowody-rozwojowy-001  ->  data/evidence/dowody-rozwojowy-001.jsonl
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 61113.21it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 9183.33it/s]
+  dmg-0f2466747f1b  20 kandydatow
+  dmg-12b3873aa0a9  20 kandydatow
+  dmg-1455467494b0  20 kandydatow
+  dmg-17a6e8f8524f  20 kandydatow
+  dmg-17dad0d96b7a  20 kandydatow
+  dmg-1d4904f4086f  20 kandydatow
+  dmg-1fda01d5834b  20 kandydatow
+  dmg-3ded972219b3  20 kandydatow
+  dmg-45be48a98172  20 kandydatow
+  dmg-481063cbfe26  20 kandydatow
+  dmg-48cc88d9a99d  20 kandydatow
+  dmg-4cd9f5c0dee1  20 kandydatow
+  dmg-51c7a87cd792  20 kandydatow
+  dmg-563ec2614c9e  20 kandydatow
+  dmg-5bf3e11b0711  20 kandydatow
+  dmg-61226bd66bec  20 kandydatow
+  dmg-622215921502  20 kandydatow
+  dmg-63fcab98c96a  20 kandydatow
+  dmg-6615f213ec86  20 kandydatow
+  dmg-683b1c26ce58  20 kandydatow
+  dmg-6d40adb46d5b  20 kandydatow
+  dmg-7c20864cb936  20 kandydatow
+  dmg-7eaff8c90d43  20 kandydatow
+  dmg-801bec4861bd  20 kandydatow
+  dmg-88ecb6f8d64e  20 kandydatow
+  dmg-8dc922acda28  20 kandydatow
+  dmg-99adfa23a4ca  20 kandydatow
+  dmg-a06db55a92b7  20 kandydatow
+  dmg-b3053d5c4a99  20 kandydatow
+  dmg-b911c9885437  20 kandydatow
+  dmg-cf08b21096f7  20 kandydatow
+  dmg-d5caf2bceb6b  20 kandydatow
+  dmg-e0af1b563e49  20 kandydatow
+  dmg-e7c89db819b9  20 kandydatow
+  dmg-efb5d04c13c6  20 kandydatow
+  dmg-f0d0b71bd16b  20 kandydatow
+  dmg-f54a6204c701  20 kandydatow
+  dmg-f5d6275daa91  20 kandydatow
+  dmg-f83f686c67bb  20 kandydatow
+  dmg-fa1402c3d7bd  20 kandydatow
+
+  twierdzen: 40
+  SHA-256:   436b55d919ea3eab208c929d194cae81b4146ee4beb5a87f763441cab3a6fe10
+  Ten skrot wchodzi do zamrozenia konfiguracji (config/zamrozenie.yaml).
+
+Starting testowe: 2026-09-11T12:44:12+0200
+  dowody dowody-testowy-001  ->  data/evidence/dowody-testowy-001.jsonl
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 54088.81it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 9760.84it/s]
+  dmg-016fa9d7814b  20 kandydatow
+  dmg-056f2bb7def4  20 kandydatow
+  dmg-06bc274cb130  20 kandydatow
+  dmg-07670ec17bdf  20 kandydatow
+  dmg-08daf8865560  20 kandydatow
+  dmg-0ba37dc58fa2  20 kandydatow
+  dmg-1421ae11e933  20 kandydatow
+  dmg-207c4d24590a  20 kandydatow
+  dmg-2425183e43c4  20 kandydatow
+  dmg-24761a8eef62  20 kandydatow
+  dmg-25a772e9ba7d  20 kandydatow
+  dmg-2603552c5ef0  20 kandydatow
+  dmg-2652fc063161  20 kandydatow
+  dmg-27b4bbe2baf7  20 kandydatow
+  dmg-2852af5272ee  20 kandydatow
+  dmg-2be7be73d72e  20 kandydatow
+  dmg-2c86ae0c2251  20 kandydatow
+  dmg-2d6e4f105b13  20 kandydatow
+  dmg-3040e452d29d  20 kandydatow
+  dmg-323ada7b94c9  20 kandydatow
+  dmg-36b3d48ca216  20 kandydatow
+  dmg-3d006a468d0e  20 kandydatow
+  dmg-3ef66cc00456  20 kandydatow
+  dmg-42cbfffd7bae  20 kandydatow
+  dmg-46b406e4170d  20 kandydatow
+  dmg-4798de986629  20 kandydatow
+  dmg-4a4e15ccf7ff  20 kandydatow
+  dmg-4c132f42e887  20 kandydatow
+  dmg-4dca34316cd9  20 kandydatow
+  dmg-4f1e955c0902  20 kandydatow
+  dmg-53a831c54046  20 kandydatow
+  dmg-562eb508e36c  20 kandydatow
+  dmg-5643226a6ef8  20 kandydatow
+  dmg-62bf114bbfdf  20 kandydatow
+  dmg-688013cbb3a4  20 kandydatow
+  dmg-69c7623a6f87  20 kandydatow
+  dmg-6d005ee52816  20 kandydatow
+  dmg-711959ae701e  20 kandydatow
+  dmg-7a9b934d57b1  20 kandydatow
+  dmg-8af3da1071b2  20 kandydatow
+  dmg-8f21928a34d6  20 kandydatow
+  dmg-91c9dc30fec9  20 kandydatow
+  dmg-92c0b7accab7  20 kandydatow
+  dmg-93d2fbe56000  20 kandydatow
+  dmg-a1ffb0ce40e4  20 kandydatow
+  dmg-a57c38984be5  20 kandydatow
+  dmg-a5ed54db33be  20 kandydatow
+  dmg-a6adfb5c068d  20 kandydatow
+  dmg-a78e57c9e318  20 kandydatow
+  dmg-aa7fc76b21cd  20 kandydatow
+  dmg-ab74fd3c837a  20 kandydatow
+  dmg-ae26f01beca7  20 kandydatow
+  dmg-af34f7d71a32  20 kandydatow
+  dmg-bbd9e7514f27  20 kandydatow
+  dmg-bdd55729c52b  20 kandydatow
+  dmg-bf98cc0f58c2  20 kandydatow
+  dmg-c120ba98df5a  20 kandydatow
+  dmg-c50373271b78  20 kandydatow
+  dmg-c9034522278f  20 kandydatow
+  dmg-d421fd926ef4  20 kandydatow
+  dmg-d83e322f5aa7  20 kandydatow
+  dmg-dbd19a027d8b  20 kandydatow
+  dmg-dece76a99449  20 kandydatow
+  dmg-e03a3a6085df  20 kandydatow
+  dmg-e16c3cca011a  20 kandydatow
+  dmg-e1e866aaa623  20 kandydatow
+  dmg-e39db0c9c71f  20 kandydatow
+  dmg-eb07212b7313  20 kandydatow
+  dmg-eb7bb2bfa43d  20 kandydatow
+  dmg-ede0a7d619ff  20 kandydatow
+  dmg-ede72ad8f861  20 kandydatow
+  dmg-f163307bf812  20 kandydatow
+  dmg-f2fcf3b00662  20 kandydatow
+  dmg-f4d6ab4b5baa  20 kandydatow
+  dmg-f6aab7418ffe  20 kandydatow
+  dmg-f7f9348cdac6  20 kandydatow
+  dmg-fb67b532c6cc  20 kandydatow
+
+  twierdzen: 77
+  SHA-256:   8abf39b98e543298dc1f1c058f8e7e3b8fb70b4e30827c8860fdf494594741ed
+  Ten skrot wchodzi do zamrozenia konfiguracji (config/zamrozenie.yaml).
+
+Starting odniesienia: 2026-09-11T12:49:55+0200
+  dowody dowody-odniesienia-001  ->  data/evidence/dowody-odniesienia-001.jsonl
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 70312.68it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 8959.36it/s]
+  dmg-0dfafe53fd12  20 kandydatow
+  dmg-0ee9f0c366f6  20 kandydatow
+  dmg-147c0815cc2a  20 kandydatow
+  dmg-20a9482cefa1  20 kandydatow
+  dmg-23ee5427ff92  20 kandydatow
+  dmg-2420f0db236c  20 kandydatow
+  dmg-248484ea109a  20 kandydatow
+  dmg-266d1e103208  20 kandydatow
+  dmg-2d190ddbd41a  20 kandydatow
+  dmg-37f8d28baba5  20 kandydatow
+  dmg-3c2c807e1bc8  20 kandydatow
+  dmg-407ed0ecdbb0  20 kandydatow
+  dmg-41a0e32a2270  20 kandydatow
+  dmg-46ec7c78994d  20 kandydatow
+  dmg-58448c34b826  20 kandydatow
+  dmg-5c1dcbda44da  20 kandydatow
+  dmg-5d3bdf1b8b66  20 kandydatow
+  dmg-5db3dcd8b06d  20 kandydatow
+  dmg-5e50506d7f6c  20 kandydatow
+  dmg-6066fadaf2ec  20 kandydatow
+  dmg-6add425aee52  20 kandydatow
+  dmg-6fe5b7cbafc7  20 kandydatow
+  dmg-7210abf99b3f  20 kandydatow
+  dmg-789a1a037e37  20 kandydatow
+  dmg-7bf6ba687e61  20 kandydatow
+  dmg-8341e75922b3  20 kandydatow
+  dmg-87bd3d64f079  20 kandydatow
+  dmg-8e38a587632a  20 kandydatow
+  dmg-91f61bb4972d  20 kandydatow
+  dmg-9944d4f65379  20 kandydatow
+  dmg-9c8558885876  20 kandydatow
+  dmg-9e7c17e77c44  20 kandydatow
+  dmg-9ea7231118d9  20 kandydatow
+  dmg-aa2a91cb6618  20 kandydatow
+  dmg-ab378394e6af  20 kandydatow
+  dmg-acadde394d3d  20 kandydatow
+  dmg-adc0dc5d2961  20 kandydatow
+  dmg-b5b23a286153  20 kandydatow
+  dmg-bb3e28b82534  20 kandydatow
+  dmg-ce08948a4db3  20 kandydatow
+  dmg-cf1e29816542  20 kandydatow
+  dmg-d4c66e8ffe34  20 kandydatow
+  dmg-def44feb94fd  20 kandydatow
+  dmg-e02e7854d87c  20 kandydatow
+  dmg-e11157776a01  20 kandydatow
+  dmg-e8ae45ed1a62  20 kandydatow
+  dmg-eb1903a43e21  20 kandydatow
+  dmg-eb626f1d6a4b  20 kandydatow
+  dmg-eed6e74db013  20 kandydatow
+  dmg-f3ca8e11bbc1  20 kandydatow
+  dmg-f49713943652  20 kandydatow
+  dmg-faa80e47a08f  20 kandydatow
+
+  twierdzen: 52
+  SHA-256:   d1162c60aa1c0f0d1b3d0d0c24b74eb7fe0ad5a60f1a3fde81f6883db1ead6e1
+  Ten skrot wchodzi do zamrozenia konfiguracji (config/zamrozenie.yaml).
+{"export_status_sha256": "77d5d95d93d1d386acac3e66cd1d02605e888d61c4cc814d8511b55645db4caa", "resources": {"development": {"claims": 40, "pairs": 800, "claims_file": "data/eval/twierdzenia_rozwojowe.jsonl", "claims_sha256": "5db1af4faeac45689a8d410b60caca74b94f655f78b5a2f4c6f19e76136e303f", "evidence_file": "data/evidence/dowody-rozwojowy-001.jsonl", "evidence_sha256": "436b55d919ea3eab208c929d194cae81b4146ee4beb5a87f763441cab3a6fe10", "retrieval_config": "config/wyszukiwanie.yaml", "retrieval_sha256": "1508dccfd5238abd189e88e5fd309acf280a3d323796d749b9ec4a93bb064f69"}, "test": {"claims": 77, "pairs": 1540, "claims_file": "data/eval/twierdzenia_testowe.jsonl", "claims_sha256": "78df9db5a4b1538fd9b94f32247b87667b29fe230ecc5e3ead41ece36a75b9c2", "evidence_file": "data/evidence/dowody-testowy-001.jsonl", "evidence_sha256": "8abf39b98e543298dc1f1c058f8e7e3b8fb70b4e30827c8860fdf494594741ed", "retrieval_config": "config/wyszukiwanie.yaml", "retrieval_sha256": "1508dccfd5238abd189e88e5fd309acf280a3d323796d749b9ec4a93bb064f69"}, "reference": {"claims": 52, "pairs": 1040, "claims_file": "data/eval/grupa_odniesienia.jsonl", "claims_sha256": "2125e608b26feee4b134e81c938af0e0a5216ec144b3bf15dc252a40be534317", "evidence_file": "data/evidence/dowody-odniesienia-001.jsonl", "evidence_sha256": "d1162c60aa1c0f0d1b3d0d0c24b74eb7fe0ad5a60f1a3fde81f6883db1ead6e1", "retrieval_config": "config/wyszukiwanie.yaml", "retrieval_sha256": "1508dccfd5238abd189e88e5fd309acf280a3d323796d749b9ec4a93bb064f69"}}}

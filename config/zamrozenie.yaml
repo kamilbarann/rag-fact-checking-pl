@@ -1,0 +1,50 @@
+# Local model revisions verified from the Hugging Face cache on 2026-09-08.
+# This prepares the metadata; it does not create a freeze or a test run.
+tag: konfiguracja-testowa-v2
+output_directory: data/runs/freezes/konfiguracja-testowa-v2
+collection:
+  tryb: serwer
+  url: http://127.0.0.1:6333
+  name: korpus
+# Plik dowodow: fragmenty, ktore faktycznie trafily do promptow. Przypinany
+# suma kontrolna tak samo jak korpus, bo przebudowany plik to inny eksperyment
+# nawet przy niezmienionym korpusie: wyszukiwanie przyblizone moze zwrocic inna
+# pule dla tego samego zapytania.
+dowody:
+  plik: data/evidence/dowody-testowy-001.jsonl
+models:
+  embedding:
+    config: config/fragmenty.yaml
+    name_key: tokenizator
+    version_kind: hf_commit
+    revision: 5617a9f61b028005a4858fdac845db406aefb181
+  reranker:
+    config: config/wyszukiwanie.yaml
+    name_key: reranking.model
+    version_kind: hf_commit
+    revision: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+  bielik:
+    config: config/generation.yaml
+    name_key: models.bielik.model
+    version_kind: sha256
+    revision_key: models.bielik.deployment.weights_sha256
+  openai:
+    config: config/generation.yaml
+    name_key: models.openai.model
+    version_kind: provider_model_id
+    revision_key: models.openai.model
+  anthropic:
+    config: config/generation.yaml
+    name_key: models.anthropic.model
+    version_kind: provider_model_id
+    revision_key: models.anthropic.model
+  gemini_generator:
+    config: config/generation.yaml
+    name_key: models.gemini.model
+    version_kind: provider_model_id
+    revision_key: models.gemini.model
+  judge:
+    config: config/ewaluacja.yaml
+    name_key: sedzia.nazwa
+    version_kind: provider_model_id
+    revision_key: sedzia.nazwa

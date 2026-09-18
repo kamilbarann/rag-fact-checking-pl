@@ -1,0 +1,10 @@
+{
+  "run_id": "gov-001",
+  "runner_pid": 10806,
+  "caffeinate_pid": 1,
+  "stage": "enumerate",
+  "state": "stopped_for_mapping_review",
+  "child_pid": 10808,
+  "updated_at": "2026-09-06T11:27:03.077645+00:00",
+  "reason": "GUS section-to-domains filter requires researcher approval; source schema is being updated"
+}

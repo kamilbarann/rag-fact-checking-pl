@@ -1,0 +1,95 @@
+# Korpus: sześć instytucji gov.pl z sekcji 3.2.1 oraz GUS.
+# Limit obejmuje unikalne strony HTML, także zapisane w cache i nieudane pobrania.
+# PDF-y GUS powiązane z wybranymi stronami pobieramy dodatkowo, bez ekstrakcji.
+# Dla sześciu instytucji gov.pl domena jest stała dla całej instytucji.
+# GUS: stałe odwzorowanie sekcji na trzy domeny z tabeli 3.4.
+# Kolejność map/sekcji określa wybór po osiągnięciu sufitu; nie jest to próbka losowa.
+run_id: gov-001
+pobieranie:
+  namespace: gov
+  cache_root: data/raw
+  delay: 2.0
+  timeout: 30
+  max_retries: 4
+  respect_robots: true
+  max_pages_per_institution: 1500
+  max_discovery_pages_per_institution: 200
+  pdf_institutions:
+  - gus
+parsowanie:
+  min_chars: 200
+output_dir: data/corpus
+instytucje:
+  mz:
+    name: Ministerstwo Zdrowia
+    sitemaps:
+    - https://www.gov.pl/web/zdrowie/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/zdrowie/wiadomosci
+      domain: zdrowie_publiczne
+    - url: https://www.gov.pl/web/zdrowie/komunikatyzdrowie
+      domain: zdrowie_publiczne
+    - url: https://www.gov.pl/web/zdrowie/zdrowie-i-profilaktyka
+      domain: zdrowie_publiczne
+  gis:
+    name: Główny Inspektorat Sanitarny
+    sitemaps:
+    - https://www.gov.pl/web/gis/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/gis/wiadomosci
+      domain: zdrowie_publiczne
+    - url: https://www.gov.pl/web/gis/ostrzezenia
+      domain: zdrowie_publiczne
+    - url: https://www.gov.pl/web/gis/choroby-zakazne2
+      domain: zdrowie_publiczne
+    - url: https://www.gov.pl/web/gis/profilaktyka
+      domain: zdrowie_publiczne
+  mswia:
+    name: Ministerstwo Spraw Wewnętrznych i Administracji
+    sitemaps:
+    - https://www.gov.pl/web/mswia/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/mswia/aktualnosci
+      domain: bezpieczenstwo_panstwa
+    - url: https://www.gov.pl/web/mswia/sluzby-i-bezpieczenstwo
+      domain: bezpieczenstwo_panstwa
+  rcb:
+    name: Rządowe Centrum Bezpieczeństwa
+    sitemaps:
+    - https://www.gov.pl/web/rcb/mapa-strony
+    sections:
+    - url: https://www.gov.pl/web/rcb/komunikaty
+      domain: ratownictwo_kryzysowe
+    - url: https://www.gov.pl/web/rcb/zarzadzanie-kryzysowe
+      domain: ratownictwo_kryzysowe
+    - url: https://www.gov.pl/web/rcb/poradnik-bezpiecznych-zachowan
+      domain: ratownictwo_kryzysowe
+  pkw:
+    name: Państwowa Komisja Wyborcza
+    sitemaps:
+    - https://pkw.gov.pl/sitemaps/sitemap_1.xml
+    sections:
+    - url: https://pkw.gov.pl/aktualnosci/informacje
+      domain: procesy_wyborcze
+    - url: https://pkw.gov.pl/aktualnosci/wyjasnienia-stanowiska-komunikaty
+      domain: procesy_wyborcze
+  knf:
+    name: Komisja Nadzoru Finansowego
+    sitemaps:
+    - https://www.knf.gov.pl/sitemap.xml
+    sections:
+    - url: https://www.knf.gov.pl/komunikacja/komunikaty
+      domain: nadzor_finansowy
+  gus:
+    name: Główny Urząd Statystyczny
+    sitemaps:
+    - https://stat.gov.pl/mapa-strony/
+    sections:
+    - url: https://stat.gov.pl/obszary-tematyczne/zdrowie/zdrowie/
+      domain: zdrowie_publiczne
+    - url: https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-finansowe/
+      domain: nadzor_finansowy
+    - url: https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/srodowisko/
+      domain: ekologia_regulacyjna
+    - url: https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/energia/
+      domain: ekologia_regulacyjna

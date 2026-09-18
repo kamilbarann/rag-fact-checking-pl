@@ -1,0 +1,16 @@
+{
+  "src/generation/responses.py": "641c1755d319da815a2d3b10325ea46195614784b129e4458e4d10fda0b7adee",
+  "src/generation/journal.py": "f0c89d9a0beb0eeb05cd5521025d0ec37103efb9c2f2709cc5065c6ce02486be",
+  "src/generation/config.py": "39b5af0e68fcfe7572307fc8f46e68d319d21c00bd086740ec92889c3f5ee781",
+  "src/generation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/generation/pomiar_bielika.py": "43deef4c247800dca40abeb55e18c86026967d6ee00f981f7ddf1c9c26bf434a",
+  "src/generation/prompts.py": "b244e8f544ce93756218d4be1e7c00a12a0d9ee642a5c8ae072ac35abaceb0cf",
+  "src/generation/verdict.py": "4a039998d1bf2d43b886651fd9a6d2d09e30f1b21aabf82e32f89c2fb5006981",
+  "src/generation/adapters.py": "34316394a23b6e2ae7f6dee4cc4d59c8eb2e27bf0b8eb53098c2aed78b74752a",
+  "src/experiments/h3.py": "9740b3da5257ffa46451af135282e1445f4c3789aaa9da3cbb75f5f856e91f86",
+  "src/experiments/h3_probe.py": "17e7ae96a4fde31a5eb723d96a821a0ee0ecea4f31186c1cded8e8bf0a9e6c09",
+  "src/pipeline/contracts.py": "b37aa10e94c2d91c73c9e189ec2db8239e7408013b542fec09be174ae2e690c6",
+  "src/pipeline/journal.py": "42f8e9136cabec8cb77215092648d5dcf1c8e75ebe66588f662bae24cab2b5ee",
+  "src/retrieval/wyszukiwanie.py": "a01e5b6a10c72142a6d2ed11cdb1ca39ab150bc9f0a1e3a1d82a481c2ef9890e",
+  "src/index/buduj.py": "f6177f38a589f7badf288b6995b61717bb8cd2845f445fcd6a622ea75e93a254"
+}

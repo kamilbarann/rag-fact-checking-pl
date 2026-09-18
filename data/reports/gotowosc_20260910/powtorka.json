@@ -1,0 +1,306 @@
+{
+  "expected": 30,
+  "present": true,
+  "complete": true,
+  "first_count": 30,
+  "second_count": 30,
+  "minimum_24h_confirmed": true,
+  "origin": {
+    "assessment_origin": "researcher_independent",
+    "basis": "Author declaration, 2026-09-10: Wszystkie samodzielnie",
+    "codebook_version": 3,
+    "codebook_version_confirmed": true,
+    "review_history": "not_recorded"
+  },
+  "reference_sha256": "14fc4af083297014d597f4277ec33e812bb1fbaea9f08a3614aa3e5050e75054",
+  "acceptance_threshold": null,
+  "second_sha256": "58128dbd577e96e0dd06733cbf828a5e8ab29c66bed7b6ccf845178da59ff2ad",
+  "missing_count": 0,
+  "unexpected_count": 0,
+  "validation_error_count": 0,
+  "missing_times": 0,
+  "agreement": {
+    "wynik": {
+      "kappa": 0.6363636363636365,
+      "observed_agreement": 0.8666666666666667,
+      "n": 30,
+      "both_blank": 0,
+      "only_first_nonempty": 0,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "nie_spelnia": 24,
+        "spelnia": 6
+      },
+      "second_marginal": {
+        "nie_spelnia": 22,
+        "graniczne": 1,
+        "spelnia": 7
+      },
+      "contingency": [
+        {
+          "first": "nie_spelnia",
+          "second": "graniczne",
+          "count": 1
+        },
+        {
+          "first": "nie_spelnia",
+          "second": "nie_spelnia",
+          "count": 21
+        },
+        {
+          "first": "nie_spelnia",
+          "second": "spelnia",
+          "count": 2
+        },
+        {
+          "first": "spelnia",
+          "second": "nie_spelnia",
+          "count": 1
+        },
+        {
+          "first": "spelnia",
+          "second": "spelnia",
+          "count": 5
+        }
+      ],
+      "disagreements": 4
+    },
+    "A": {
+      "kappa": 0.9295774647887324,
+      "observed_agreement": 0.9666666666666667,
+      "n": 30,
+      "both_blank": 0,
+      "only_first_nonempty": 0,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "tak": 19,
+        "nie": 11
+      },
+      "second_marginal": {
+        "tak": 18,
+        "nie": 12
+      },
+      "contingency": [
+        {
+          "first": "nie",
+          "second": "nie",
+          "count": 11
+        },
+        {
+          "first": "tak",
+          "second": "nie",
+          "count": 1
+        },
+        {
+          "first": "tak",
+          "second": "tak",
+          "count": 18
+        }
+      ],
+      "disagreements": 1
+    },
+    "B": {
+      "kappa": null,
+      "observed_agreement": 1.0,
+      "n": 18,
+      "both_blank": 11,
+      "only_first_nonempty": 1,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "tak": 18
+      },
+      "second_marginal": {
+        "tak": 18
+      },
+      "contingency": [
+        {
+          "first": "tak",
+          "second": "tak",
+          "count": 18
+        }
+      ],
+      "disagreements": 0
+    },
+    "C1": {
+      "kappa": 0.7749999999999999,
+      "observed_agreement": 0.9444444444444444,
+      "n": 18,
+      "both_blank": 11,
+      "only_first_nonempty": 1,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "0": 16,
+        "1": 2
+      },
+      "second_marginal": {
+        "0": 15,
+        "?": 1,
+        "1": 2
+      },
+      "contingency": [
+        {
+          "first": "0",
+          "second": "0",
+          "count": 15
+        },
+        {
+          "first": "0",
+          "second": "?",
+          "count": 1
+        },
+        {
+          "first": "1",
+          "second": "1",
+          "count": 2
+        }
+      ],
+      "disagreements": 1
+    },
+    "C2": {
+      "kappa": 0.6170212765957445,
+      "observed_agreement": 0.8888888888888888,
+      "n": 18,
+      "both_blank": 11,
+      "only_first_nonempty": 1,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "0": 16,
+        "1": 2
+      },
+      "second_marginal": {
+        "0": 14,
+        "?": 1,
+        "1": 3
+      },
+      "contingency": [
+        {
+          "first": "0",
+          "second": "0",
+          "count": 14
+        },
+        {
+          "first": "0",
+          "second": "1",
+          "count": 1
+        },
+        {
+          "first": "0",
+          "second": "?",
+          "count": 1
+        },
+        {
+          "first": "1",
+          "second": "1",
+          "count": 2
+        }
+      ],
+      "disagreements": 2
+    },
+    "C3": {
+      "kappa": 0.608695652173913,
+      "observed_agreement": 0.8888888888888888,
+      "n": 18,
+      "both_blank": 11,
+      "only_first_nonempty": 1,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "0": 16,
+        "1": 2
+      },
+      "second_marginal": {
+        "0": 14,
+        "1": 4
+      },
+      "contingency": [
+        {
+          "first": "0",
+          "second": "0",
+          "count": 14
+        },
+        {
+          "first": "0",
+          "second": "1",
+          "count": 2
+        },
+        {
+          "first": "1",
+          "second": "1",
+          "count": 2
+        }
+      ],
+      "disagreements": 2
+    },
+    "C4": {
+      "kappa": 1.0,
+      "observed_agreement": 1.0,
+      "n": 18,
+      "both_blank": 11,
+      "only_first_nonempty": 1,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "0": 16,
+        "1": 2
+      },
+      "second_marginal": {
+        "0": 16,
+        "1": 2
+      },
+      "contingency": [
+        {
+          "first": "0",
+          "second": "0",
+          "count": 16
+        },
+        {
+          "first": "1",
+          "second": "1",
+          "count": 2
+        }
+      ],
+      "disagreements": 0
+    },
+    "domena": {
+      "kappa": 1.0,
+      "observed_agreement": 1.0,
+      "n": 18,
+      "both_blank": 11,
+      "only_first_nonempty": 1,
+      "only_second_nonempty": 0,
+      "first_marginal": {
+        "instytucje_europejskie": 2,
+        "ekologia_regulacyjna": 4,
+        "zdrowie_publiczne": 10,
+        "bezpieczenstwo_panstwa": 2
+      },
+      "second_marginal": {
+        "instytucje_europejskie": 2,
+        "ekologia_regulacyjna": 4,
+        "zdrowie_publiczne": 10,
+        "bezpieczenstwo_panstwa": 2
+      },
+      "contingency": [
+        {
+          "first": "bezpieczenstwo_panstwa",
+          "second": "bezpieczenstwo_panstwa",
+          "count": 2
+        },
+        {
+          "first": "ekologia_regulacyjna",
+          "second": "ekologia_regulacyjna",
+          "count": 4
+        },
+        {
+          "first": "instytucje_europejskie",
+          "second": "instytucje_europejskie",
+          "count": 2
+        },
+        {
+          "first": "zdrowie_publiczne",
+          "second": "zdrowie_publiczne",
+          "count": 10
+        }
+      ],
+      "disagreements": 0
+    }
+  }
+}

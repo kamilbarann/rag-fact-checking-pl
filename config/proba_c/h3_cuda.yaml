@@ -1,0 +1,10 @@
+# Only the three old pilot claims; no formal H3 inference or freeze.
+purpose: h3_cuda_technical_probe
+base_config: config/h3.yaml
+claims_file: data/runs/proba-c-20260910/twierdzenia.jsonl
+pilot_file: data/pilot/probka_30.csv
+pilot_key: data/pilot/klucz_30.csv
+claim_count: 3
+repetitions: 2
+required_gpu: L4
+output_directory: data/runs/proba-c-h3-cuda-20260910

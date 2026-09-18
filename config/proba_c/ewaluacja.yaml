@@ -1,0 +1,59 @@
+# Proba techniczna C na starym pilotazu; bez wnioskowania koncowego.
+czesc: pilotaz_techniczny_C
+konfiguracja_zamrozona: false
+twierdzenia: data/runs/proba-c-20260910/twierdzenia.jsonl
+rekordy: data/corpus/demagog_records.jsonl
+sedzia:
+  dostawca: google
+  nazwa: gemini-2.5-flash
+  temperatura: 0
+  max_tokenow: 6000
+odstep_sekund: 0.2
+odstep_po_limicie: 30
+statystyka: config/statystyka.yaml
+raporty:
+  werdykty: data/reports/proba-c-20260910/werdykty
+  hit: data/reports/proba-c-20260910/hit
+  wiernosc: data/reports/proba-c-20260910/wiernosc
+zadania:
+  hit:
+    id_przebiegu: proba-c-20260910-sedzia-hit
+    prompt: prompts/sedzia_hit_v1.md
+    wejscie: data/evidence/dowody-proba-c-20260910.jsonl
+    dziennik: data/runs/proba-c-20260910/sedzia-hit.jsonl
+    fragmentow_na_wywolanie: 5
+  wiernosc:
+    id_przebiegu: proba-c-20260910-sedzia-wiernosc
+    prompt: prompts/sedzia_wiernosc_v1.md
+    dziennik: data/runs/proba-c-20260910/sedzia-wiernosc.jsonl
+    konfiguracje:
+    - B-RAG
+    - G-RAG
+konfiguracje:
+  B-RAG:
+    dziennik: data/runs/proba-c-20260910/b_rag.jsonl
+    id_przebiegu: proba-c-20260910-b_rag
+    schemat: pipeline_v1
+    config: config/proba_c/przebieg_b_rag.yaml
+    dowody: data/evidence/dowody-proba-c-20260910.jsonl
+  B-LLM:
+    dziennik: data/runs/proba-c-20260910/b_llm.jsonl
+    id_przebiegu: proba-c-20260910-b_llm
+    schemat: pipeline_v1
+    config: config/proba_c/przebieg_b_llm.yaml
+    dowody: null
+  G-RAG:
+    dziennik: data/runs/proba-c-20260910/g_rag.jsonl
+    id_przebiegu: proba-c-20260910-g_rag
+    schemat: pipeline_v1
+    config: config/proba_c/przebieg_g_rag.yaml
+    dowody: data/evidence/dowody-proba-c-20260910.jsonl
+  G-LLM:
+    dziennik: data/runs/proba-c-20260910/g_llm.jsonl
+    id_przebiegu: proba-c-20260910-g_llm
+    schemat: pipeline_v1
+    config: config/proba_c/przebieg_g_llm.yaml
+    dowody: null
+porownanie_glowne:
+- B-RAG
+- B-LLM

@@ -1,0 +1,99 @@
+{
+  "purpose": "h3_apparatus_check",
+  "prepared_at": "2026-09-08T07:55:48.452815+00:00",
+  "config": {
+    "run_id": "h3-probe-20260908",
+    "claims_file": "data/pilot/probka_30.csv",
+    "fields": {
+      "id": "id_twierdzenia",
+      "text": "tekst_twierdzenia",
+      "domain": "domena",
+      "group": "grupa"
+    },
+    "claim_count": 5,
+    "repetitions": 2,
+    "warmup_calls": 1,
+    "seed": 42,
+    "threshold_ms": 10000,
+    "device": "mps",
+    "encoder_batch_size": 1,
+    "reranker_batch_size": 1,
+    "cache_prompt": false,
+    "generation_config": "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/generation.yaml",
+    "retrieval_config": "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/retrieval.yaml",
+    "statistics_config": "config/statystyka.yaml",
+    "journal": "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/journal.jsonl",
+    "report": "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/report"
+  },
+  "claims": [
+    {
+      "id": "dmg-8fc390f42d9c",
+      "text": "Korzystanie z telefonów komórkowych zwiększa ryzyko zachorowania na raka.",
+      "domain": "zdrowie_publiczne",
+      "group": "https://demagog.org.pl/fake_news/telefon-niszczy-dna-i-powoduje-raka-sprawdzamy-co-mowi-nauka/"
+    },
+    {
+      "id": "dmg-d045519d30fe",
+      "text": "Polska odcięła dostawy gazu przez gazociąg Jamał-Europa.",
+      "domain": "bezpieczenstwo_panstwa|instytucje_europejskie|ratownictwo_kryzysowe",
+      "group": "https://demagog.org.pl/fake_news/putin-i-carlson-falszywie-informacje-o-polsce-w-trakcie-wywiadu/"
+    },
+    {
+      "id": "dmg-872b6041c51a",
+      "text": "Te nagrania przedstawiają efekty odwetowych ataków Iranu na Izrael.",
+      "domain": "instytucje_europejskie",
+      "group": "https://demagog.org.pl/fake_news/wygenerowane-wybuchy-i-wyjete-z-kontekstu-filmy-fake-newsy-o-iranie-nie-ustaja/"
+    },
+    {
+      "id": "dmg-f83046e70ea0",
+      "text": "70 tys. pielęgniarek i położnych pracuje mimo uzyskania uprawnień emerytalnych, tzn. ukończenia 60 lat.",
+      "domain": "zdrowie_publiczne",
+      "group": "https://demagog.org.pl/wypowiedzi/ile-pielegniarek-i-poloznych-pracuje-mimo-przekroczenia-wieku-emerytalnego/"
+    },
+    {
+      "id": "dmg-9a6965258be5",
+      "text": "Drgawki gorączkowe pojawiają się tylko u dzieci z „uszkodzeniami neurologicznymi”.",
+      "domain": "zdrowie_publiczne",
+      "group": "https://demagog.org.pl/fake_news/drgawki-goraczkowe-u-dzieci-leczy-sie-czyszczac-im-mozg-falsz/"
+    }
+  ],
+  "reference": {
+    "collection": {
+      "tryb": "serwer",
+      "url": "http://127.0.0.1:6333",
+      "name": "korpus",
+      "points_count": 122754,
+      "hnsw": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10000,
+        "max_indexing_threads": 0,
+        "on_disk": false
+      }
+    },
+    "models": {
+      "embedding": {
+        "version": "5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      "reranker": {
+        "version": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+      }
+    }
+  },
+  "provenance": {
+    "purpose": "h3_apparatus_check",
+    "frozen": false,
+    "commit": "6274f6829d6922602b4415949f557f238bc77740",
+    "selection": "first_five_rows_of_pilot_30_no_verdict_selection",
+    "input_sha256": {
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/retrieval.yaml": "db0ba450943476c74e0f59b10b1674e9a0645e6c2dcb6821d7fa7906174b3471",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/generation.yaml": "ff5de3047fadc0d9599e7529661dfa42a453643740a5075f93a71846b6ca6b74",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/verdict_rag_v1.md": "350df20a2ff04f87c48e566c630946d676b87d152c9b8447ad7ce21144b2c34e",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/verdict_repair_v1.md": "b6ce991b9a27ae28438cc0ac3a51483f453d215e9e662f1b7241d0754f7c476d",
+      "/Users/kamilbaran/Repositories/Projects/rag-fact-checking-pl/data/runs/h3-probe-20260908/verdict_no_retrieval_v1.md": "6cad1164d37478cd34aa692438d6977d3aa7bcb8f81acd2e6cfa13bbd608695f",
+      "data/pilot/probka_30.csv": "724d1d3c443cfdb37ae2c7c6272879eeb8d7ce16de22505c98312bf1859b31a1",
+      "data/pilot/klucz_30.csv": "d2689056abaad9d07a4012424642fc43c0f8bcaf358590a1bf061e0677a2c1e3"
+    },
+    "h3_source_sha256": "9740b3da5257ffa46451af135282e1445f4c3789aaa9da3cbb75f5f856e91f86"
+  }
+}

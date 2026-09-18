@@ -1,0 +1,407 @@
+# Kategorie nasienne polskojezycznej Wikipedii dla siedmiu domen kryterium A
+# (sekcja 2.1.2 metodologii), wraz ze slowami kluczowymi zawezajacymi.
+#
+# STATUS: ZATWIERDZONE przez badacza 6 wrzesnia 2026.
+#
+# UWAGA CO DO ODCZYTU. Kategoria nasienna nie jest definicja domeny. Jest
+# punktem wejscia do drzewa kategorii, z ktorego przejscie w glab zbiera
+# kandydatow. O przynaleznosci artykulu do korpusu domeny rozstrzyga dopiero
+# drugi etap selekcji, czyli slowa kluczowe sprawdzane w tytule i pierwszym
+# akapicie (spec 3.2.1). Kategorie sa celowo szersze niz domena, slowa kluczowe
+# celowo wezsze; dopiero ich zlozenie odwzorowuje zakres domeny.
+#
+# UWAGA CO DO LICZBY NASION. Spec 3.2.1 przewiduje od czterech do siedmiu
+# kategorii wyjsciowych na domene. Zdrowie publiczne dostaje siedem, czyli
+# maksimum, bo dwie trzecie zbioru ewaluacyjnego to ta domena i ona potrzebuje
+# najgestszego pokrycia. Pozostale dostaja od czterech do pieciu.
+#
+# UWAGA CO DO SLOW KLUCZOWYCH. Dopasowanie jest zakotwiczone na granicy slowa,
+# wiec slowo mozna zapisac tematem: `szczepion` obejmuje szczepionke i
+# szczepionkowy, ale nie dopasuje sie w srodku dluzszego wyrazu. Obie strony
+# porownania sa skladane do postaci bez znakow diakrytycznych, wiec brak ogonka
+# w konfiguracji nie unieważnia slowa.
+
+domeny:
+
+  zdrowie_publiczne:
+    nazwa: "Zdrowie publiczne"
+    zakres: "szczepienia, leki, pandemie, polityka zdrowotna"
+    kategorie_nasienne:
+      - "Zdrowie publiczne"
+      - "Choroby zakaźne"
+      - "Choroby"
+      - "Farmakologia"
+      - "Pandemia COVID-19"
+      - "Leki"
+      - "Zdrowie"
+    slowa_kluczowe:
+      - szczepion
+      - szczepien
+      - wakcyn
+      - epidemi
+      - pandemi
+      - zakaźn
+      - zakaże
+      - wirus
+      - bakteri
+      - patogen
+      - odporność
+      - immun
+      - lek            # lek, leki, lekarz, lekarstwo, lekarski
+      - farmaceut
+      - farmakolog
+      - terapi
+      - chorob
+      - zdrowi
+      - zdrowotn
+      - sanitarn
+      - szpital
+      - pacjent
+      - śmiertelność
+      - zachorow
+      - zgon
+      - profilaktyk
+      - diagnostyk
+      - koronawirus
+      - covid
+      - grypa
+      - odra
+      - gruźlic
+      - hiv
+      - nowotwor
+      - nowotwór
+      - antybiotyk
+
+      # Uzupelnienie z definicji domeny: czlon "leki" wymaga slownictwa
+      # farmakologicznego i toksykologicznego, czlon "polityka zdrowotna"
+      # slownictwa instytucjonalnego, czlon "pandemie" slownictwa
+      # przeciwepidemicznego.
+      - dawk
+      - toksy
+      - zatruc
+      - niepożądan
+      - skutki uboczne
+      - przeciwwskazan
+      - substancja czynna
+      - badanie kliniczne
+      - placebo
+      - powikłani
+      - refundacj
+      - nfz
+      - sanepid
+      - ministerstwo zdrowia
+      - świadczeni
+      - kwarantann
+      - izolacj
+      - obostrzeni
+      - transmisj
+      - higien
+      - dezynfekcj
+      - umieralnoś
+
+  bezpieczenstwo_panstwa:
+    nazwa: "Bezpieczenstwo panstwa"
+    zakres: "sluzby specjalne, wojsko, sytuacje kryzysowe"
+    kategorie_nasienne:
+      - "Bezpieczeństwo narodowe"
+      - "Służby specjalne"
+      - "Struktura organizacyjna Wojska Polskiego"
+      - "Siły Zbrojne Rzeczypospolitej Polskiej"
+      - "Policja"
+    slowa_kluczowe:
+      - bezpieczeństw
+      - obronn
+      - obrona
+      - obrony
+      - wojsk
+      - armi
+      - zbrojn
+      - służb
+      - wywiad
+      - kontrwywiad
+      - policj
+      - żandarmeri
+      - straż
+      - granicz
+      - terroryz
+      - sabotaż
+      - dywersj
+      - militarn
+      - mobilizacj
+      - nato
+      - sojusz
+      - abw
+      - sztab
+      - garnizon
+      - poligon
+
+      # Uzupelnienie z definicji domeny: czlon "sytuacje kryzysowe" oraz
+      # wspolczesne formy dzialania sluzb specjalnych.
+      - wojn
+      - konflikt
+      - szpiegostw
+      - dezinformacj
+      - cyberatak
+      - cyberbezpieczeństw
+      - infrastruktura krytyczna
+      - stan wojenny
+      - stan wyjątkowy
+      - zagrożeni
+      - skw
+      - sww
+      - cba
+      - obrona terytorialna
+      - pobór
+      - incydent
+
+  procesy_wyborcze:
+    nazwa: "Procesy wyborcze"
+    zakres: "organizacja wyborow, liczenie glosow, integralnosc procesu"
+    kategorie_nasienne:
+      - "Wybory"
+      - "Prawo wyborcze"
+      - "Wybory w Polsce"
+      - "Oszustwa wyborcze"
+    slowa_kluczowe:
+      - wybor          # wybory, wyborczy, wyborca
+      - wybór
+      - głosowani
+      - głos
+      - referend
+      - kandydat
+      - okręg
+      - ordynacj
+      - frekwencj
+      - urna
+      - elektorat
+      - kampani
+      - mandat
+      - pkw
+      - komisja wyborcza
+      - plebiscyt
+
+      # Uzupelnienie z definicji domeny: czlony "liczenie glosow"
+      # i "integralnosc procesu".
+      - obwodow
+      - lokal wyborczy
+      - karta do głosowania
+      - spis wyborców
+      - cisza wyborcza
+      - fałszerstw
+      - unieważnieni
+      - protest wyborczy
+      - komitet wyborczy
+      - protokół
+      - liczenie głosów
+      - obserwator
+
+  nadzor_finansowy:
+    nazwa: "Nadzor finansowy"
+    zakres: "dzialalnosc NBP, KNF, stabilnosc systemu bankowego"
+    kategorie_nasienne:
+      - "Bankowość"
+      - "Banki centralne"
+      - "Narodowy Bank Polski"
+      - "Finanse publiczne"
+      - "Pieniądz"
+    slowa_kluczowe:
+      - bank
+      - nadzor
+      - nadzór
+      - knf
+      - nbp
+      - pieniądz
+      - pieniężn
+      - walut
+      - kurs
+      - inflacj
+      - deflacj
+      - stopa procentowa
+      - stopy procentowe
+      - depozyt
+      - kredyt
+      - płatnicz
+      - rezerw
+      - emisj
+      - złoty
+      - euro
+      - bankructw
+      - upadłoś
+      - wypłacalnoś
+      - gwarancj
+      - bfg
+      - kapitał
+      - giełd
+      - obligacj
+      - budżet
+
+      # Uzupelnienie z definicji domeny: czlon "stabilnosc systemu
+      # bankowego" oraz organy wymienione w definicji.
+      - stabilnoś
+      - płynnoś
+      - rpp
+      - rada polityki pieniężnej
+      - ksf
+      - restrukturyzacj
+      - pranie pieniędzy
+      - piramida finansowa
+      - lichw
+      - zadłużeni
+      - dług publiczny
+      - rezerwy walutowe
+      - licencj
+      - sankcj
+
+  instytucje_europejskie:
+    nazwa: "Instytucje europejskie i miedzynarodowe"
+    zakres: "Unia Europejska, WHO, NATO"
+    kategorie_nasienne:
+      - "Unia Europejska"
+      - "Instytucje Unii Europejskiej"
+      - "NATO"
+      - "Organizacje międzynarodowe"
+      - "Organizacja Narodów Zjednoczonych"
+    slowa_kluczowe:
+      - unia
+      - unii
+      - unijn
+      - europejsk
+      - komisja europejska
+      - parlament europejski
+      - rada europejska
+      - traktat
+      - dyrektyw
+      - rozporządzeni
+      - nato
+      - sojusz
+      - who
+      - onz
+      - narodów zjednoczonych
+      - międzynarodow
+      - organizacj
+      - konwencj
+      - członkostw
+      - akcesj
+      - schengen
+      - eurostat
+      - trybunał sprawiedliwości
+
+      # Uzupelnienie z definicji domeny: organy i instrumenty trzech
+      # organizacji wymienionych w definicji.
+      - bruksel
+      - strefa euro
+      - ebc
+      - europejski bank centralny
+      - frontex
+      - europol
+      - komisarz
+      - weto
+      - ratyfikacj
+      - fundusze europejskie
+      - polityka spójności
+      - mfw
+      - bank światowy
+      - unesco
+      - wto
+      - rada europy
+
+  ratownictwo_kryzysowe:
+    nazwa: "Ratownictwo i zarzadzanie kryzysowe"
+    zakres: "Rzadowe Centrum Bezpieczenstwa, sluzby ratunkowe"
+    kategorie_nasienne:
+      - "Ratownictwo"
+      - "Straż pożarna"
+      - "Klęski żywiołowe"
+      - "Zarządzanie kryzysowe"
+    slowa_kluczowe:
+      - ratown
+      - ratunkow
+      - kryzys
+      - katastrof
+      - klęsk
+      - żywiołow
+      - powodz
+      - powódź
+      - pożar
+      - ewakuacj
+      - alarm
+      - ostrzeżeni
+      - pogotowi
+      - ambulans
+      - rcb
+      - obrona cywilna
+      - stan wyjątkowy
+      - susza
+      - trzęsienie ziemi
+      - huragan
+      - lawina
+      - awari
+
+      # Uzupelnienie z definicji domeny: RCB oraz nazwane sluzby ratunkowe.
+      - alert
+      - zarządzanie kryzysow
+      - sztab kryzysowy
+      - pierwsza pomoc
+      - ratownictwo medyczne
+      - państwowa straż pożarna
+      - ochotnicza straż
+      - gopr
+      - wopr
+      - numer alarmowy
+      - wichur
+      - podtopieni
+      - skażeni
+      - poszukiwawcz
+      - stan klęski
+
+  ekologia_regulacyjna:
+    nazwa: "Ekologia w wymiarze regulacyjnym"
+    zakres: "Europejski Zielony Lad, polityka klimatyczna"
+    kategorie_nasienne:
+      - "Ochrona środowiska"
+      - "Zmiany klimatu"
+      - "Polityka klimatyczna"
+      - "Energetyka"
+      - "Zanieczyszczenie środowiska"
+    slowa_kluczowe:
+      - klimat
+      - emisj
+      - dwutlenek węgla
+      - cieplarnian
+      - ocieplenie
+      - dekarbonizacj
+      - zielony ład
+      - środowisk
+      - ekologi
+      - zanieczyszcz
+      - smog
+      - odnawialn
+      - energetyk
+      - energi
+      - węgiel
+      - węgla
+      - elektrowni
+      - fotowoltaik
+      - wiatrow
+      - jądrow
+      - recykling
+      - odpad
+      - porozumienie paryskie
+      - ets
+      - neutralność klimatyczna
+      # Uzupelnienie z definicji domeny: instrumenty regulacyjne
+      # Europejskiego Zielonego Ladu i polityki klimatycznej.
+      - transformacja energetyczna
+      - handel emisjami
+      - taksonomi
+      - paliw
+      - spalin
+      - pył zawieszony
+      - kopalni
+      - pompa ciepła
+      - bioróżnorodnoś
+      - natura 2000
+      - protokół z kioto
+      - fit for 55
+      - cbam
+      - norma emisyjna

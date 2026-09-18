@@ -1,0 +1,26 @@
+{
+  "at": "2026-09-08T07:58:03.055131+00:00",
+  "status": {
+    "models": [
+      {
+        "name": "bielik-v3-q4k-ctx8192:latest",
+        "model": "bielik-v3-q4k-ctx8192:latest",
+        "size": 8440260853,
+        "digest": "778839938d015f4ea3f04b6fd713791b2791526d8f7c61313a240dd4a59f2567",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama"
+          ],
+          "parameter_size": "11.2B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-09-08T10:01:50.612582+02:00",
+        "size_vram": 8440260853,
+        "context_length": 8192
+      }
+    ]
+  }
+}

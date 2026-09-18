@@ -1,0 +1,31 @@
+# Readiness only; no generation, judging or freeze is performed by this command.
+audit_config: config/audyt_zbioru.yaml
+repeat_reference: data/pilot/powtorka_30_z_900_v3_p1_referencja.csv
+repeat_second: data/pilot/kodowanie_powtorka_30_z_900_v3_p2.csv
+repeat_expected: 30
+repeat_report: data/reports/gotowosc_20260910/powtorka.json
+repeat_text_report: data/reports/gotowosc_20260910/powtorka.md
+scope_review: article_url_scope_limitation_accepted
+export_authorized_conditionally: true
+expected_resources:
+  main_development: 40
+  main_test: 77
+  reference_development: 0
+  reference_test: 52
+  exploratory_development: 0
+  exploratory_test: 25
+export_status: data/reports/gotowosc_20260910/eksport.json
+evidence_manifest: data/evidence/przygotowanie-001.manifest.json
+evidence_resources:
+  - evaluation: config/ewaluacja.yaml
+    build: config/dowody_rozwojowe.yaml
+    output_key: development
+    expected: 40
+  - evaluation: config/ewaluacja_testowa.yaml
+    build: config/dowody_testowe.yaml
+    output_key: test
+    expected: 77
+  - evaluation: config/ewaluacja_odniesienia.yaml
+    build: config/dowody_odniesienia.yaml
+    output_key: reference
+    expected: 52
