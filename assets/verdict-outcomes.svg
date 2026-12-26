@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="424" viewBox="0 0 1100 424" role="img" aria-labelledby="title description">
+  <title id="title">Verdicts on 77 Polish claims per run</title>
+  <desc id="description">Bielik No RAG. 57 correct, 14 wrong, 6 abstained, 0 missing citation. Bielik RAG. 35 correct, 12 wrong, 11 abstained, 19 missing citation. GPT No RAG. 48 correct, 3 wrong, 26 abstained, 0 missing citation. GPT RAG. 13 correct, 4 wrong, 60 abstained, 0 missing citation. Always refute. 59 correct, 18 wrong, 0 abstained, 0 missing citation.</desc>
+  <rect x="1" y="1" width="1098" height="422" rx="14" fill="#FFFFFF" stroke="#D8E0E7" stroke-width="2"/>
+  <path d="M1 65H1099 M28 199H1072 M28 335H1072" stroke="#D8E0E7" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172C42">
+    <text x="30" y="41" font-size="21" font-weight="700" text-anchor="start" fill="#172C42">77 claims per run</text>
+    <rect x="246" y="25" width="17" height="17" rx="3" fill="#0C7266"/>
+    <text x="272" y="41" font-size="19" font-weight="400" text-anchor="start" fill="#172C42">Correct</text>
+    <rect x="386" y="25" width="17" height="17" rx="3" fill="#BA4827"/>
+    <text x="412" y="41" font-size="19" font-weight="400" text-anchor="start" fill="#172C42">Wrong</text>
+    <rect x="518" y="25" width="17" height="17" rx="3" fill="#D1DEEF"/>
+    <text x="544" y="41" font-size="19" font-weight="400" text-anchor="start" fill="#172C42">Abstained</text>
+    <rect x="697" y="25" width="17" height="17" rx="3" fill="#69439C"/>
+    <text x="723" y="41" font-size="19" font-weight="400" text-anchor="start" fill="#172C42">Missing citation</text>
+    <text x="1070" y="41" font-size="20" font-weight="700" text-anchor="end" fill="#172C42">Accuracy</text>
+    <g id="B-LLM">
+    <text x="30" y="109" font-size="22" font-weight="700" text-anchor="start" fill="#172C42">Bielik</text>
+    <text x="126" y="109" font-size="20" font-weight="400" text-anchor="start" fill="#435871">No RAG</text>
+    <rect x="246" y="80" width="513" height="44" fill="#0C7266"/>
+    <text x="502.5" y="109" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">57</text>
+    <rect x="759" y="80" width="126" height="44" fill="#BA4827"/>
+    <text x="822" y="109" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">14</text>
+    <rect x="885" y="80" width="54" height="44" fill="#D1DEEF"/>
+    <text x="912" y="109" font-size="21" font-weight="700" text-anchor="middle" fill="#172C42">6</text>
+    <text x="1070" y="110" font-size="24" font-weight="700" text-anchor="end" fill="#172C42">74.0%</text>
+    </g>
+    <g id="B-RAG">
+    <text x="30" y="167" font-size="22" font-weight="700" text-anchor="start" fill="#172C42">Bielik</text>
+    <text x="126" y="167" font-size="20" font-weight="400" text-anchor="start" fill="#435871">RAG</text>
+    <rect x="246" y="138" width="315" height="44" fill="#0C7266"/>
+    <text x="403.5" y="167" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">35</text>
+    <rect x="561" y="138" width="108" height="44" fill="#BA4827"/>
+    <text x="615" y="167" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">12</text>
+    <rect x="669" y="138" width="99" height="44" fill="#D1DEEF"/>
+    <text x="718.5" y="167" font-size="21" font-weight="700" text-anchor="middle" fill="#172C42">11</text>
+    <rect x="768" y="138" width="171" height="44" fill="#69439C"/>
+    <text x="853.5" y="167" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">19</text>
+    <text x="1070" y="168" font-size="24" font-weight="700" text-anchor="end" fill="#172C42">45.5%</text>
+    </g>
+    <g id="G-LLM">
+    <text x="30" y="245" font-size="22" font-weight="700" text-anchor="start" fill="#172C42">GPT</text>
+    <text x="126" y="245" font-size="20" font-weight="400" text-anchor="start" fill="#435871">No RAG</text>
+    <rect x="246" y="216" width="432" height="44" fill="#0C7266"/>
+    <text x="462" y="245" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">48</text>
+    <rect x="678" y="216" width="27" height="44" fill="#BA4827"/>
+    <text x="691.5" y="245" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+    <rect x="705" y="216" width="234" height="44" fill="#D1DEEF"/>
+    <text x="822" y="245" font-size="21" font-weight="700" text-anchor="middle" fill="#172C42">26</text>
+    <text x="1070" y="246" font-size="24" font-weight="700" text-anchor="end" fill="#172C42">62.3%</text>
+    </g>
+    <g id="G-RAG">
+    <text x="30" y="303" font-size="22" font-weight="700" text-anchor="start" fill="#172C42">GPT</text>
+    <text x="126" y="303" font-size="20" font-weight="400" text-anchor="start" fill="#435871">RAG</text>
+    <rect x="246" y="274" width="117" height="44" fill="#0C7266"/>
+    <text x="304.5" y="303" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">13</text>
+    <rect x="363" y="274" width="36" height="44" fill="#BA4827"/>
+    <text x="381" y="303" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">4</text>
+    <rect x="399" y="274" width="540" height="44" fill="#D1DEEF"/>
+    <text x="669" y="303" font-size="21" font-weight="700" text-anchor="middle" fill="#172C42">60</text>
+    <text x="1070" y="304" font-size="24" font-weight="700" text-anchor="end" fill="#172C42">16.9%</text>
+    </g>
+    <g id="baseline">
+    <text x="30" y="381" font-size="22" font-weight="700" text-anchor="start" fill="#172C42">Always refute</text>
+    <rect x="246" y="352" width="531" height="44" fill="#0C7266"/>
+    <text x="511.5" y="381" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">59</text>
+    <rect x="777" y="352" width="162" height="44" fill="#BA4827"/>
+    <text x="858" y="381" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">18</text>
+    <text x="1070" y="382" font-size="24" font-weight="700" text-anchor="end" fill="#172C42">76.6%</text>
+    </g>
+  </g>
+</svg>
