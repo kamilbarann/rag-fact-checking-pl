@@ -1,15 +1,28 @@
 # Fact-checking Polish claims with RAG
 
-Does a language model make better fact-checking decisions when it has to cite evidence? For my master's thesis at AGH, I tested Bielik and GPT on the same **77 Polish claims** from the Demagog fact-checking archive. Each model ran twice, once using its own knowledge and once using only five retrieved passages.
+Does a language model make better fact-checking decisions when it has to cite evidence? This master's thesis at AGH compares Bielik and GPT on the same **77 Polish claims** from the Demagog fact-checking archive. Each model ran twice, once using its own knowledge and once using only five retrieved passages.
 
-**Both models returned fewer correct verdicts with retrieval.** Bielik went from 57 to 35 correct answers (−28.6 percentage points). GPT went from 48 to 13 (−45.5 points).
+**Both models returned fewer correct verdicts under the evidence and citation rules.** Bielik went from 57 to 35 correct answers (−28.6 percentage points). GPT went from 48 to 13 (−45.5 points).
 
-![Verdict counts for each run. Bielik with RAG had 19 missing citations. GPT with RAG abstained 60 times.](assets/verdict-outcomes.svg)
+**Class balance matters.** Demagog refuted 59 claims and supported 18. Always predicting “refuted” scores **59/77 (76.6%)** and misses every supported claim. All four runs fell below this baseline on overall accuracy. The test set is small and 41 claims concern public health. The results describe this sample of alarmist claims.
+
+The [RAG prompt](prompts/verdict_rag_v1.md) restricts answers to the supplied evidence and requires citations. The [direct prompt](prompts/verdict_no_retrieval_v1.md) allows prior knowledge. The experiment measures the combined effect of those choices.
+
+![Overall accuracy on 77 claims. The four runs scored between 16.9% and 74.0%, below the 76.6% majority baseline.](assets/rys_4_1_poprawnosc_ogolna.png)
+
+*Figure 4.1 from the thesis. B and G denote Bielik and GPT. LLM denotes a direct answer, RAG an answer based on retrieved evidence. The dashed line marks the majority baseline. [Figure source](src/figures/rys_4_1_poprawnosc.py)*
+
+### What happened to the remaining claims?
+
+| Run | Correct | Wrong | Abstained | Missing citation |
+|---|---:|---:|---:|---:|
+| Bielik · direct | 57 | 14 | 6 | 0 |
+| Bielik · RAG | 35 | 12 | 11 | 19 |
+| GPT · direct | 48 | 3 | 26 | 0 |
+| GPT · RAG | 13 | 4 | 60 | 0 |
 
 - **Bielik** made 19 decisions without a required citation. The [response validator](src/generation/responses.py#L141-L143) rejected all 19. On 18 of those claims, Bielik had answered correctly without retrieval.
 - **GPT** abstained on 60 claims with RAG, up from 26 without it. It gave only four wrong verdicts with RAG, but made just 17 decisions in total.
-
-The [RAG prompt](prompts/verdict_rag_v1.md) restricts the model to the supplied evidence. The [direct prompt](prompts/verdict_no_retrieval_v1.md) allows prior knowledge. The comparison measures the combined effect of retrieval, instructions and citation requirements. It cannot isolate the effect of the retriever alone.
 
 ## Check the results offline
 
@@ -34,8 +47,6 @@ The script checks file hashes against the [verdict report](data/reports/werdykty
 | [Bielik · RAG](data/runs/testowy-b-rag-001.jsonl) | 35/77 · **45.5%** | 33.8–57.1% | 35/47 · 74.5% |
 | [GPT · direct](data/runs/testowy-g-llm-001.jsonl) | 48/77 · **62.3%** | 51.9–72.7% | 48/51 · 94.1% |
 | [GPT · RAG](data/runs/testowy-g-rag-001.jsonl) | 13/77 · **16.9%** | 9.1–26.0% | 13/17 · 76.5% |
-
-**Class balance matters.** Demagog refuted 59 claims and supported 18. Always predicting “refuted” scores **59/77 (76.6%)** and misses every supported claim. All four runs fell below this baseline on overall accuracy. The test set is small and 41 claims concern public health. The results describe this sample of alarmist claims.
 
 <details>
 <summary>Paired comparisons and the separate reference set</summary>
